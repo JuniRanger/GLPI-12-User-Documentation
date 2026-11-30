@@ -1,4 +1,4 @@
-> Para ver el índice completo de la documentación, consulte [llms.txt](https://help.glpi-project.org/llms.txt). Las versiones en Markdown de las páginas de documentación están disponibles agregando `.md` a las URL de las páginas; esta página está disponible como [Markdown](https://help.glpi-project.org/glpi-12/management/contacts.md). Los agentes también pueden buscar y leer esta documentación a través de su [servidor MCP](https://help.glpi-project.org/~gitbook/mcp).
+> Para ver el índice completo de la documentación, consulte [llms.txt](https://help.glpi-project.org/llms.txt). Las versiones en Markdown de las páginas de documentación están disponibles agregando `.md` a las URL de las páginas; esta página está disponible como [Markdown](contacts.md). Los agentes también pueden buscar y leer esta documentación a través de su [servidor MCP](https://help.glpi-project.org/~gitbook/mcp).
 
 # Contactos
 
@@ -17,7 +17,7 @@ Un contacto se caracteriza por su información de identidad habitual, así como 
 
 La pestaña *Proveedores* se utiliza para mostrar o agregar proveedores vinculados.
 
-<a href="https://help.glpi-project.org/glpi-12/management/suppliers.md" class="button secondary">Ir a Proveedores</a>
+<a href="../../management/suppliers.md" class="button secondary">Ir a Proveedores</a>
 
 ***
 
@@ -25,7 +25,7 @@ La pestaña *Proveedores* se utiliza para mostrar o agregar proveedores vinculad
 
 La pestaña de documentos permite vincular diferentes tipos de archivos a un material (PDF, txt, png, etc.). Puede adjuntar un documento que ya se haya subido a GLPI o agregar uno nuevo directamente desde esta pestaña.
 
-<a href="https://help.glpi-project.org/glpi-12/tabs/documents.md" class="button secondary">Ir a Documentos</a>
+<a href="../../tabs/documents.md" class="button secondary">Ir a Documentos</a>
 
 ***
 
@@ -33,7 +33,7 @@ La pestaña de documentos permite vincular diferentes tipos de archivos a un mat
 
 Los enlaces ofrecen varias posibilidades. Enviar el archivo de objeto de GLPI a otra URL de su elección, o generar un archivo RDP, por ejemplo.
 
-<a href="https://help.glpi-project.org/glpi-12/assets/tabs/links.md" class="button secondary">Ir a Enlaces</a>
+<a href="../../assets/tabs/links.md" class="button secondary">Ir a Enlaces</a>
 
 ***
 

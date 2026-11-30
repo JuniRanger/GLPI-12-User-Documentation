@@ -1,5 +1,3 @@
-[Para ver el índice completo de la documentación, consulte ](llms.txthttps://help.glpi-project.org/llms.txt)[. Las versiones Markdown de las páginas de documentación están disponibles añadiendo ]( a las URL de la página; esta página está disponible como https://help.glpi-project.org/glpi-12/setup/service-levels.mdMarkdown)[](. Los agentes también pueden buscar y leer esta documentación a través de https://help.glpi-project.org/~gitbook/mcpServidor MCP)`.md`> .
-
 # Niveles de servicio
 
 ## Entendiendo los niveles de servicio
@@ -214,7 +212,7 @@ La acción automática denominada `slaticket``Configuration``Automatic Actions` 
 
 <figure><img src="https://304570660-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fuys4bnfAs7Oe2yWUUh3p%2Fuploads%2Fgit-blob-466ad37f776562f888e0ed311271fd08f0ffd46c%2Fsla-automatic-actions.png?alt=media" alt=""><figcaption><p>Configuración automática de acciones para Slaticket</p></figcaption></figure>
 
-Para instancias locales, también debe <a href="https://help.glpi-project.org/glpi-12/setup/crontasks.md#configure-cli-mode" class="button secondary">asegurar que la tarea cron del servidor esté correctamente configurada</a>, de lo contrario, las acciones automáticas no se ejecutarán, incluso si parecen estar configuradas correctamente en la interfaz.
+Para instancias locales, también debe <a href="../../setup/crontasks.md#configure-cli-mode" class="button secondary">asegurar que la tarea cron del servidor esté correctamente configurada</a>, de lo contrario, las acciones automáticas no se ejecutarán, incluso si parecen estar configuradas correctamente en la interfaz.
 
 **Ver la configuración de cron de GLPI**
 

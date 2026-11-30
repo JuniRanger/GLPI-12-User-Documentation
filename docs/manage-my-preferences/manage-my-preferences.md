@@ -1,4 +1,4 @@
-> Para ver el índice completo de la documentación, consulte [llms.txt](https://help.glpi-project.org/llms.txt). Las versiones en Markdown de las páginas de documentación están disponibles agregando `.md` a las URL de las páginas; esta página está disponible como [Markdown](https://help.glpi-project.org/glpi-12/manage-my-preferences/manage-my-preferences.md). Los agentes también pueden buscar y leer esta documentación a través de su [servidor MCP](https://help.glpi-project.org/~gitbook/mcp).
+> Para ver el índice completo de la documentación, consulte [llms.txt](https://help.glpi-project.org/llms.txt). Las versiones en Markdown de las páginas de documentación están disponibles agregando `.md` a las URL de las páginas; esta página está disponible como [Markdown](manage-my-preferences.md). Los agentes también pueden buscar y leer esta documentación a través de su [servidor MCP](https://help.glpi-project.org/~gitbook/mcp).
 
 # Administrar mis preferencias
 
@@ -7,7 +7,7 @@ Las preferencias de usuario son accesibles desde la pestaña `Preferences` del f
 Cada usuario autenticado tiene la capacidad de modificar sus preferencias si cuenta con el derecho de actualización `Customize` en su Perfil.
 
 !!! info
-    Estas opciones anulan las opciones predeterminadas definidas en la configuración general. Para obtener más información sobre las opciones disponibles, consulte la [documentación de configuración general](https://help.glpi-project.org/glpi-12/setup/general/general_configuration.md).
+    Estas opciones anulan las opciones predeterminadas definidas en la configuración general. Para obtener más información sobre las opciones disponibles, consulte la [documentación de configuración general](../setup/general/general_configuration.md).
 
 ***
 

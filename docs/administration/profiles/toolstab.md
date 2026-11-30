@@ -1,10 +1,10 @@
-> Para ver el índice completo de la documentación, consulte [llms.txt](https://help.glpi-project.org/llms.txt). Las versiones en Markdown de las páginas de documentación están disponibles agregando `.md` a las URL de las páginas; esta página está disponible como [Markdown](https://help.glpi-project.org/glpi-12/administration/profiles/toolstab.md). Los agentes también pueden buscar y leer esta documentación a través de su [servidor MCP](https://help.glpi-project.org/~gitbook/mcp).
+> Para ver el índice completo de la documentación, consulte [llms.txt](https://help.glpi-project.org/llms.txt). Las versiones en Markdown de las páginas de documentación están disponibles agregando `.md` a las URL de las páginas; esta página está disponible como [Markdown](toolstab.md). Los agentes también pueden buscar y leer esta documentación a través de su [servidor MCP](https://help.glpi-project.org/~gitbook/mcp).
 
 # Pestaña Herramientas
 
 ## Permisos de herramientas
 
-Los 7 permisos estándar no se enumerarán (consulte [Descripciones de permisos](https://help.glpi-project.org/glpi-12/administration/profiles/profiles.md)).
+Los 7 permisos estándar no se enumerarán (consulte [Descripciones de permisos](profiles.md)).
 
 ### Interfaz simplificada
 
@@ -15,8 +15,8 @@ Los 7 permisos estándar no se enumerarán (consulte [Descripciones de permisos]
 * **Reservación:**
     * **Leer:** puede listar activos de reservación;
   * **Hacer una reservación**: reservar un activo;
-* [**Recordatorios**](https://help.glpi-project.org/glpi-12/tools/reminders.md): puede leer recordatorios
-* [**Feed RSS**](https://help.glpi-project.org/glpi-12/tools/rssfeed.md): puede leer el Feed RSS
+* [**Recordatorios**](../../tools/reminders.md): puede leer recordatorios
+* [**Feed RSS**](../../tools/rssfeed.md): puede leer el Feed RSS
 
 ### Interfaz estándar
 
@@ -32,11 +32,11 @@ Los campos comunes con la interfaz simplificada no se detallarán.
 
 **Búsquedas guardadas públicas**:
 
-* **gestionar personal**: permite agregar/actualizar/eliminar [búsquedas guardadas de personal](https://help.glpi-project.org/glpi-12/search/saved-searches.md)
+* **gestionar personal**: permite agregar/actualizar/eliminar [búsquedas guardadas de personal](../../search/saved-searches.md)
 
 **Reporte**:
 
-* **leer**: puede leer y exportar [reportes](https://help.glpi-project.org/glpi-12/tools/reports.md)
+* **leer**: puede leer y exportar [reportes](../../tools/reports.md)
 
 #### Permisos de Proyectos
 

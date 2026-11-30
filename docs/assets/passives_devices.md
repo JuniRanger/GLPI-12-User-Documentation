@@ -1,4 +1,4 @@
-> Para ver el índice completo de la documentación, consulte [llms.txt](https://help.glpi-project.org/llms.txt). Las versiones en Markdown de las páginas de documentación están disponibles agregando `.md` a las URL de las páginas; esta página está disponible como [Markdown](https://help.glpi-project.org/glpi-12/assets/passives_devices.md). Los agentes también pueden buscar y leer esta documentación a través de su [servidor MCP](https://help.glpi-project.org/~gitbook/mcp).
+> Para ver el índice completo de la documentación, consulte [llms.txt](https://help.glpi-project.org/llms.txt). Las versiones en Markdown de las páginas de documentación están disponibles agregando `.md` a las URL de las páginas; esta página está disponible como [Markdown](passives_devices.md). Los agentes también pueden buscar y leer esta documentación a través de su [servidor MCP](https://help.glpi-project.org/~gitbook/mcp).
 
 # Dispositivos pasivos
 
@@ -8,21 +8,21 @@ Los dispositivos pasivos enumeran equipos que no procesan datos activamente, per
     Los dispositivos pasivos no se pueden agregar al inventario automático.
 
 !!! info
-    Es posible utilizar [plantillas con dispositivos pasivos](https://help.glpi-project.org/glpi-12/overview/template-management-in-glpi.md).
+    Es posible utilizar [plantillas con dispositivos pasivos](../overview/template-management-in-glpi.md).
 
 En un formulario de dispositivo pasivo, está disponible la siguiente información:
 
 * Nombre
-* [Ubicación](https://help.glpi-project.org/glpi-12/tabs/common_fields/location.md)
-* [Técnico a cargo](https://help.glpi-project.org/glpi-12/tabs/common_fields/technician_in_charge.md)
-* [Modelo](https://help.glpi-project.org/glpi-12/tabs/common_fields/model.md)
-* [Número de inventario](https://help.glpi-project.org/glpi-12/tabs/common_fields/inventory_number.md)
-* [Comentarios](https://help.glpi-project.org/glpi-12/tabs/common_fields/comments.md)
-* [Estado](https://help.glpi-project.org/glpi-12/tabs/common_fields/status.md)
-* [Tipo de dispositivo pasivo](https://help.glpi-project.org/glpi-12/tabs/common_fields/asset_type.md)
-* [Fabricante](https://help.glpi-project.org/glpi-12/tabs/common_fields/manufacturer.md)
-* [Número de serie](https://help.glpi-project.org/glpi-12/tabs/common_fields/serial_number.md)
-* [Usuario](https://help.glpi-project.org/glpi-12/tabs/common_fields/user.md)
+* [Ubicación](../tabs/common_fields/location.md)
+* [Técnico a cargo](../tabs/common_fields/technician_in_charge.md)
+* [Modelo](../tabs/common_fields/model.md)
+* [Número de inventario](../tabs/common_fields/inventory_number.md)
+* [Comentarios](../tabs/common_fields/comments.md)
+* [Estado](../tabs/common_fields/status.md)
+* [Tipo de dispositivo pasivo](../tabs/common_fields/asset_type.md)
+* [Fabricante](../tabs/common_fields/manufacturer.md)
+* [Número de serie](../tabs/common_fields/serial_number.md)
+* [Usuario](../tabs/common_fields/user.md)
 
 ![Passive devices details view](https://304570660-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fuys4bnfAs7Oe2yWUUh3p%2Fuploads%2Fgit-blob-725edb2234cb693f91d0eb2cd8aaa5bedf491878%2Fpassive-devices.png?alt=media)
 
@@ -32,9 +32,9 @@ En un formulario de dispositivo pasivo, está disponible la siguiente informaci�
 
 Los puertos son la lista de puertos físicos presentes en el hardware. Estos puertos pueden ser Ethernet, USB, HDMI, etc. Esta información no puede ser devuelta por el inventario automático, por lo que debe agregarla manualmente.
 
-Permite conectar el hardware mediante cables. El puerto también está vinculado al objeto [cables](https://help.glpi-project.org/glpi-12/assets/cables.md)
+Permite conectar el hardware mediante cables. El puerto también está vinculado al objeto [cables](cables.md)
 
-<a href="https://help.glpi-project.org/glpi-12/tabs/sockets.md" class="button secondary">Ir a Puertos</a>
+<a href="../../tabs/sockets.md" class="button secondary">Ir a Puertos</a>
 
 ***
 
@@ -42,7 +42,7 @@ Permite conectar el hardware mediante cables. El puerto también está vinculado
 
 Gestión de información financiera y administrativa, esta información es visible en la pestaña 'Gestión' en el formulario de la computadora.
 
-<a href="https://help.glpi-project.org/glpi-12/tabs/management.md" class="button secondary">Ir a Información financiera y administrativa</a>
+<a href="../../tabs/management.md" class="button secondary">Ir a Información financiera y administrativa</a>
 
 ***
 
@@ -57,9 +57,9 @@ La gestión de contratos permite:
 * anticipar y dar seguimiento a la renovación de contratos.
 * Documentos
 
-La pestaña [document](https://help.glpi-project.org/glpi-12/management/documents.md) le permite vincular diferentes tipos de archivos a un material (PDF, txt, png, etc.). Puede adjuntar un documento ya cargado en GLPI o agregar uno nuevo directamente desde esta pestaña.
+La pestaña [document](../management/documents.md) le permite vincular diferentes tipos de archivos a un material (PDF, txt, png, etc.). Puede adjuntar un documento ya cargado en GLPI o agregar uno nuevo directamente desde esta pestaña.
 
-<a href="https://help.glpi-project.org/glpi-12/tabs/contracts-1.md" class="button secondary">Ir a Contactos</a>
+<a href="../../tabs/contracts-1.md" class="button secondary">Ir a Contactos</a>
 
 ***
 
@@ -67,7 +67,7 @@ La pestaña [document](https://help.glpi-project.org/glpi-12/management/document
 
 La pestaña de documentos le permite vincular diferentes tipos de archivos a un material (PDF, txt, png, etc.). Puede adjuntar un documento ya cargado en GLPI o agregar uno nuevo directamente desde esta pestaña.
 
-<a href="https://help.glpi-project.org/glpi-12/tabs/documents.md" class="button secondary">Ir a Documentos</a>
+<a href="../../tabs/documents.md" class="button secondary">Ir a Documentos</a>
 
 ***
 
@@ -75,7 +75,7 @@ La pestaña de documentos le permite vincular diferentes tipos de archivos a un 
 
 Ver todos los ticket vinculados al elemento.
 
-<a href="https://help.glpi-project.org/glpi-12/tabs/tickets-list.md" class="button secondary">Ir a Ticket</a>
+<a href="../../tabs/tickets-list.md" class="button secondary">Ir a Ticket</a>
 
 ***
 
@@ -83,7 +83,7 @@ Ver todos los ticket vinculados al elemento.
 
 Esta pestaña se refiere a todos los problemas relacionados con el hardware. Los Problemas también se pueden vincular a ticket, proyectos, etc. Esto le permite tener un escenario completo cuando sea necesario.
 
-<a href="https://help.glpi-project.org/glpi-12/tabs/problems.md" class="button secondary">Ir a problemas</a>
+<a href="../../tabs/problems.md" class="button secondary">Ir a problemas</a>
 
 ***
 
@@ -91,7 +91,7 @@ Esta pestaña se refiere a todos los problemas relacionados con el hardware. Los
 
 Cambios enumera todos los cambios relacionados con un material. Desde esta pestaña, no puedes vincular un cambio directamente, puedes hacerlo desde **`Assistance`** > **`Changes`** > **`Items`**. Puedes crear un nuevo cambio desde esta página, el cual se vinculará al material que hayas seleccionado.
 
-<a href="https://help.glpi-project.org/glpi-12/tabs/changes.md" class="button secondary">Ir a Cambios</a>
+<a href="../../tabs/changes.md" class="button secondary">Ir a Cambios</a>
 
 ***
 

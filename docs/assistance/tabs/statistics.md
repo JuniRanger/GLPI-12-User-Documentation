@@ -1,4 +1,4 @@
-> Para ver el índice completo de la documentación, consulte [llms.txt](https://help.glpi-project.org/llms.txt). Las versiones en Markdown de las páginas de documentación están disponibles agregando `.md` a las URL de las páginas; esta página está disponible como [Markdown](https://help.glpi-project.org/glpi-12/assistance/tabs/statistics.md). Los agentes también pueden buscar y leer esta documentación a través de su [servidor MCP](https://help.glpi-project.org/~gitbook/mcp).
+> Para ver el índice completo de la documentación, consulte [llms.txt](https://help.glpi-project.org/llms.txt). Las versiones en Markdown de las páginas de documentación están disponibles agregando `.md` a las URL de las páginas; esta página está disponible como [Markdown](statistics.md). Los agentes también pueden buscar y leer esta documentación a través de su [servidor MCP](https://help.glpi-project.org/~gitbook/mcp).
 
 # Estadísticas
 
@@ -21,7 +21,7 @@ Si no se cumplen los SLA, la línea correspondiente (TTO o TTR) se resaltará en
 
 <div align="left"><figure><img src="https://content.gitbook.com/content/uys4bnfAs7Oe2yWUUh3p/blobs/Iufdz9pMi8270pVtAKcJ/statistics_ticket_sla.png" alt=""><figcaption><p>SLA vencido</p></figcaption></figure></div>
 
-También puede obtener estadísticas más exhaustivas (gráficos, ticket por grupo, durante un período determinado, etc.) sobre todos sus tickets utilizando la pestaña [statistics ](https://help.glpi-project.org/glpi-12/assistance/statistics.md) en el módulo **assistance**.
+También puede obtener estadísticas más exhaustivas (gráficos, ticket por grupo, durante un período determinado, etc.) sobre todos sus tickets utilizando la pestaña [statistics ](../statistics.md) en el módulo **assistance**.
 
 
 ---

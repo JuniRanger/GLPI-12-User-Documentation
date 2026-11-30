@@ -1,4 +1,4 @@
-> Para ver el índice completo de la documentación, consulte [llms.txt](https://help.glpi-project.org/llms.txt). Las versiones en Markdown de las páginas de documentación están disponibles añadiendo `.md` a las URL de las páginas; esta página está disponible como [Markdown](https://help.glpi-project.org/glpi-12/management/suppliers.md). Los agentes también pueden buscar y leer esta documentación a través de su [servidor MCP](https://help.glpi-project.org/~gitbook/mcp).
+> Para ver el índice completo de la documentación, consulte [llms.txt](https://help.glpi-project.org/llms.txt). Las versiones en Markdown de las páginas de documentación están disponibles añadiendo `.md` a las URL de las páginas; esta página está disponible como [Markdown](suppliers.md). Los agentes también pueden buscar y leer esta documentación a través de su [servidor MCP](https://help.glpi-project.org/~gitbook/mcp).
 
 # Proveedores
 
@@ -26,7 +26,7 @@ Existe una clara distinción entre un proveedor (que se puede vincular al equipo
 
 Ejemplo: El Sr. Dupont es un asistente de ventas en la empresa Foo. Cree un proveedor llamado Foo. Cree un contacto para el Sr. Dupont. Asigne el tipo "Ventas" a este contacto. Vincule el contacto al proveedor Foo.
 
-<a href="https://help.glpi-project.org/glpi-12/management/contacts.md" class="button secondary">Ir a Contactos</a>
+<a href="../../management/contacts.md" class="button secondary">Ir a Contactos</a>
 
 ***
 
@@ -36,7 +36,7 @@ La pestaña *Contratos* se utiliza para mostrar o añadir contratos vinculados.
 
 Para cada contrato asociado, se enumeran el nombre, el número, el tipo de contrato, el proveedor, la fecha de inicio y la duración inicial del contrato. En el último campo, la fecha de finalización del contrato también se muestra en color rojo si la fecha es anterior a la fecha actual.
 
-<a href="https://help.glpi-project.org/glpi-12/tabs/contracts-1.md" class="button secondary">Ir a Contratos</a>
+<a href="../../tabs/contracts-1.md" class="button secondary">Ir a Contratos</a>
 
 ***
 
@@ -44,7 +44,7 @@ Para cada contrato asociado, se enumeran el nombre, el número, el tipo de contr
 
 Esta pestaña muestra los elementos de GLPI vinculados a este presupuesto, así como su valor.
 
-<a href="https://help.glpi-project.org/glpi-12/tabs/item.md" class="button secondary">Ir a Elementos</a>
+<a href="../../tabs/item.md" class="button secondary">Ir a Elementos</a>
 
 ***
 
@@ -52,7 +52,7 @@ Esta pestaña muestra los elementos de GLPI vinculados a este presupuesto, así 
 
 La pestaña de documentos permite vincular diferentes tipos de archivos a un material (PDF, txt, png, etc.). Puede adjuntar un documento ya cargado en GLPI o agregar uno nuevo directamente desde esta pestaña.
 
-<a href="https://help.glpi-project.org/glpi-12/tabs/documents.md" class="button secondary">Ir a Documentos</a>
+<a href="../../tabs/documents.md" class="button secondary">Ir a Documentos</a>
 
 ***
 
@@ -60,7 +60,7 @@ La pestaña de documentos permite vincular diferentes tipos de archivos a un mat
 
 Permite ver todos los tickets vinculados al elemento.
 
-<a href="https://help.glpi-project.org/glpi-12/tabs/tickets-list.md" class="button secondary">Ir a Tickets</a>
+<a href="../../tabs/tickets-list.md" class="button secondary">Ir a Tickets</a>
 
 ***
 
@@ -68,7 +68,7 @@ Permite ver todos los tickets vinculados al elemento.
 
 Esta pestaña hace referencia a todos los problemas relacionados con el hardware. Los problemas también se pueden vincular a tickets, proyectos, etc. Esto le permite tener un escenario completo cuando sea necesario.
 
-<a href="https://help.glpi-project.org/glpi-12/tabs/problems.md" class="button secondary">Ir a Problemas</a>
+<a href="../../tabs/problems.md" class="button secondary">Ir a Problemas</a>
 
 ***
 
@@ -76,7 +76,7 @@ Esta pestaña hace referencia a todos los problemas relacionados con el hardware
 
 Cambios enumera todos los cambios relacionados con un material. Desde esta pestaña, no puedes vincular un cambio directamente, puedes hacerlo desde **`Assistance`** > **`Changes`** > **`Items`**. Puedes crear un nuevo cambio desde esta página, el cual se vinculará al material que hayas seleccionado.
 
-<a href="https://help.glpi-project.org/glpi-12/tabs/changes.md" class="button secondary">Ir a Cambios</a>
+<a href="../../tabs/changes.md" class="button secondary">Ir a Cambios</a>
 
 ***
 
@@ -84,7 +84,7 @@ Cambios enumera todos los cambios relacionados con un material. Desde esta pesta
 
 Los enlaces ofrecen varias posibilidades. Envía el archivo del objeto GLPI a otra URL de tu elección o genera un archivo RDP, por ejemplo.
 
-<a href="https://help.glpi-project.org/glpi-12/assets/tabs/links.md" class="button secondary">Ir a Enlaces</a>
+<a href="../../assets/tabs/links.md" class="button secondary">Ir a Enlaces</a>
 
 ***
 
@@ -100,7 +100,7 @@ Nota te permite agregar texto enriquecido y adjuntar un documento.
 
 Enumera todos los artículos de la base de conocimiento relacionados con el material.
 
-<a href="https://help.glpi-project.org/glpi-12/tabs/knowledgebase.md" class="button secondary">Ir a Base de conocimiento</a>
+<a href="../../tabs/knowledgebase.md" class="button secondary">Ir a Base de conocimiento</a>
 
 ***
 

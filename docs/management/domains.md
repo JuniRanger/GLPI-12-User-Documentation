@@ -1,4 +1,4 @@
-> Para ver el índice completo de la documentación, consulte [llms.txt](https://help.glpi-project.org/llms.txt). Las versiones en Markdown de las páginas de documentación están disponibles agregando `.md` a las URL de las páginas; esta página está disponible como [Markdown](https://help.glpi-project.org/glpi-12/management/domains.md). Los agentes también pueden buscar y leer esta documentación a través de su [servidor MCP](https://help.glpi-project.org/~gitbook/mcp).
+> Para ver el índice completo de la documentación, consulte [llms.txt](https://help.glpi-project.org/llms.txt). Las versiones en Markdown de las páginas de documentación están disponibles agregando `.md` a las URL de las páginas; esta página está disponible como [Markdown](domains.md). Los agentes también pueden buscar y leer esta documentación a través de su [servidor MCP](https://help.glpi-project.org/~gitbook/mcp).
 
 # Dominios
 
@@ -14,7 +14,7 @@ La gestión de dominios en GLPI permite administrar dominios (es decir, dominios
 !!! info
     El acceso a la lista de dominios `Records` se realiza a través de la lista de `Domains`.
 
-    <a href="https://help.glpi-project.org/glpi-12/management/tabs/domains_records.md" class="button secondary">Ir a los registros de dominios</a>
+    <a href="../../management/tabs/domains_records.md" class="button secondary">Ir a los registros de dominios</a>
 
 ***
 
@@ -30,17 +30,17 @@ Un objeto `Domain` representa un dominio de Internet, con su nombre, fecha de ex
 
 El análisis de impacto permite elaborar un diagrama de infraestructura que muestra las dependencias y los impactos en caso de pérdida de equipos. Este se puede guardar y exportar.
 
-<a href="https://help.glpi-project.org/glpi-12/tabs/impact_analysis.md" class="button secondary">Ir al Análisis de impacto</a>
+<a href="../../tabs/impact_analysis.md" class="button secondary">Ir al Análisis de impacto</a>
 
 ***
 
 ### Registros
 
-Esta pestaña permite crear o seleccionar un registro de dominio para asociarlo con el dominio. Para obtener más información, vaya a [registros de dominios](https://help.glpi-project.org/glpi-12/management/tabs/domains_records.md)
+Esta pestaña permite crear o seleccionar un registro de dominio para asociarlo con el dominio. Para obtener más información, vaya a [registros de dominios](tabs/domains_records.md)
 
 ![List of attached records](https://content.gitbook.com/content/uys4bnfAs7Oe2yWUUh3p/blobs/ixM9GUNyV0U3AqW3xyLt/recordslist-domains.png)
 
-<a href="https://help.glpi-project.org/glpi-12/management/tabs/domains_records.md" class="button secondary">Ir a los registros de dominios</a><br>
+<a href="../../management/tabs/domains_records.md" class="button secondary">Ir a los registros de dominios</a><br>
 
 ***
 
@@ -48,7 +48,7 @@ Esta pestaña permite crear o seleccionar un registro de dominio para asociarlo 
 
 Esta pestaña muestra los elementos de GLPI vinculados a este presupuesto, así como su valor.
 
-<a href="https://help.glpi-project.org/glpi-12/tabs/item.md" class="button secondary">Ir a los elementos</a>
+<a href="../../tabs/item.md" class="button secondary">Ir a los elementos</a>
 
 ***
 
@@ -56,7 +56,7 @@ Esta pestaña muestra los elementos de GLPI vinculados a este presupuesto, así 
 
 Gestión de información financiera y administrativa, esta información es visible en la pestaña 'Gestión' del formulario de la computadora.
 
-<a href="https://help.glpi-project.org/glpi-12/tabs/management.md" class="button secondary">Ir a Información financiera y administrativa</a>
+<a href="../../tabs/management.md" class="button secondary">Ir a Información financiera y administrativa</a>
 
 ***
 
@@ -64,7 +64,7 @@ Gestión de información financiera y administrativa, esta información es visib
 
 Ver todos los tickets vinculados al elemento.
 
-<a href="https://help.glpi-project.org/glpi-12/tabs/tickets-list.md" class="button secondary">Ir a Tickets</a>
+<a href="../../tabs/tickets-list.md" class="button secondary">Ir a Tickets</a>
 
 ***
 
@@ -72,7 +72,7 @@ Ver todos los tickets vinculados al elemento.
 
 Esta pestaña se refiere a todos los problemas relacionados con hardware. Los problemas también se pueden vincular a tickets, proyectos, etc. Esto le permite tener un escenario completo cuando sea necesario.
 
-<a href="https://help.glpi-project.org/glpi-12/tabs/problems.md" class="button secondary">Ir a Problema</a>
+<a href="../../tabs/problems.md" class="button secondary">Ir a Problema</a>
 
 ***
 
@@ -80,7 +80,7 @@ Esta pestaña se refiere a todos los problemas relacionados con hardware. Los pr
 
 Cambio enumera todos los cambios relacionados con un material. Desde esta pestaña no puede vincular un cambio directamente, puede hacerlo desde **`Assistance`** > **`Changes`** > **`Items`**. Puede crear un nuevo cambio desde esta página, el cual se vinculará al material que haya seleccionado.
 
-<a href="https://help.glpi-project.org/glpi-12/tabs/changes.md" class="button secondary">Ir a Cambios</a>
+<a href="../../tabs/changes.md" class="button secondary">Ir a Cambios</a>
 
 ***
 
@@ -95,9 +95,9 @@ La gestión de contratos permite:
 * anticipar y dar seguimiento a la renovación de contratos.
 * Documentos
 
-La pestaña [documento](https://help.glpi-project.org/glpi-12/management/documents.md) le permite vincular diferentes tipos de archivos a un material (PDF, txt, png, etc.). Puede adjuntar un documento ya cargado en GLPI o agregar uno nuevo directamente desde esta pestaña.
+La pestaña [documento](documents.md) le permite vincular diferentes tipos de archivos a un material (PDF, txt, png, etc.). Puede adjuntar un documento ya cargado en GLPI o agregar uno nuevo directamente desde esta pestaña.
 
-<a href="https://help.glpi-project.org/glpi-12/tabs/contracts-1.md" class="button secondary">Ir a Contactos</a>
+<a href="../../tabs/contracts-1.md" class="button secondary">Ir a Contactos</a>
 
 ***
 
@@ -105,7 +105,7 @@ La pestaña [documento](https://help.glpi-project.org/glpi-12/management/documen
 
 La pestaña de documentos le permite vincular diferentes tipos de archivos a un material (PDF, txt, png, etc.). Puede adjuntar un documento ya cargado en GLPI o agregar uno nuevo directamente desde esta pestaña.
 
-<a href="https://help.glpi-project.org/glpi-12/tabs/documents.md" class="button secondary">Ir a Documentos</a>
+<a href="../../tabs/documents.md" class="button secondary">Ir a Documentos</a>
 
 ***
 
@@ -113,7 +113,7 @@ La pestaña de documentos le permite vincular diferentes tipos de archivos a un 
 
 Los enlaces ofrecen varias posibilidades. Enviar el archivo de objeto GLPI a otra URL de su elección, o generar un archivo RDP, por ejemplo.
 
-<a href="https://help.glpi-project.org/glpi-12/assets/tabs/links.md" class="button secondary">Ir a Enlaces</a>
+<a href="../../assets/tabs/links.md" class="button secondary">Ir a Enlaces</a>
 
 ***
 
@@ -121,7 +121,7 @@ Los enlaces ofrecen varias posibilidades. Enviar el archivo de objeto GLPI a otr
 
 Vincule un certificado a su registro. Puede administrar los certificados en **`Management`** > **`Certificates`**
 
-<a href="https://help.glpi-project.org/glpi-12/management/certificates.md" class="button secondary">Ir a Certificados</a>
+<a href="../../management/certificates.md" class="button secondary">Ir a Certificados</a>
 
 ***
 

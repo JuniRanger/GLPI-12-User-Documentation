@@ -1,4 +1,4 @@
-> Para ver el índice completo de la documentación, consulte [llms.txt](https://help.glpi-project.org/llms.txt). Las versiones en Markdown de las páginas de documentación están disponibles agregando `.md` a las URL de las páginas; esta página está disponible como [Markdown](https://help.glpi-project.org/glpi-12/assets/softwares.md). Los agentes también pueden buscar y leer esta documentación a través de su [servidor MCP](https://help.glpi-project.org/~gitbook/mcp).
+> Para ver el índice completo de la documentación, consulte [llms.txt](https://help.glpi-project.org/llms.txt). Las versiones en Markdown de las páginas de documentación están disponibles agregando `.md` a las URL de las páginas; esta página está disponible como [Markdown](softwares.md). Los agentes también pueden buscar y leer esta documentación a través de su [servidor MCP](https://help.glpi-project.org/~gitbook/mcp).
 
 # Software
 
@@ -8,14 +8,14 @@ De forma predeterminada, un software está asociado a una Entidad.
 
 La gestión financiera se realiza a nivel de las licencias; la gestión financiera a nivel de software es solo un modelo para las licencias asociadas a dicho software.
 
-El software se puede importar automáticamente utilizando una herramienta de inventario de terceros; en este caso, se puede utilizar un diccionario para filtrar o limpiar los datos de importación (consulte [Configurar diccionarios de datos](https://help.glpi-project.org/glpi-12/administration/dictionnaries.md)). Los diccionarios se gestionan desde la opción de menú **Administración > Diccionarios**).
+El software se puede importar automáticamente utilizando una herramienta de inventario de terceros; en este caso, se puede utilizar un diccionario para filtrar o limpiar los datos de importación (consulte [Configurar diccionarios de datos](../administration/dictionnaries.md)). Los diccionarios se gestionan desde la opción de menú **Administración > Diccionarios**).
 
 Se recomienda crear primero el software sin un número de versión en el nombre, luego crear las versiones y, por último, crear las licencias.
 
 !!! info
     En el modo multientidad, la lista de software puede volverse larga rápidamente debido a entradas duplicadas (un software por Entidad). Un enfoque mejor puede consistir en agrupar el software idéntico en la misma Entidad (consulte la pestaña *Agrupación* a continuación) y, luego, hacer recursivos los elementos que se puedan hacer recursivos.
 
-Es posible utilizar [plantillas con software](https://help.glpi-project.org/glpi-12/overview/template-management-in-glpi.md).
+Es posible utilizar [plantillas con software](../overview/template-management-in-glpi.md).
 
 ![module assets - software](https://304570660-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fuys4bnfAs7Oe2yWUUh3p%2Fuploads%2Fgit-blob-5d00957f4e47f89fbc643ebb9c1bb74a3e403afc%2Fsoftware.png?alt=media)
 
@@ -25,13 +25,13 @@ Es posible utilizar [plantillas con software](https://help.glpi-project.org/glpi
     Para obtener más información, consulte [bloqueo](https://github.com/glpi-network/gitbook/blob/develop/manual/modules/assets/broken-reference/README.md)
 
 * Nombre
-* [Ubicación](https://help.glpi-project.org/glpi-12/tabs/common_fields/location.md)
-* [Técnico encargado](https://help.glpi-project.org/glpi-12/tabs/common_fields/technician_in_charge.md)
-* [Grupo a cargo](https://help.glpi-project.org/glpi-12/tabs/common_fields/group_in_charge.md)
-* [Usuario](https://help.glpi-project.org/glpi-12/tabs/common_fields/user.md)
-* [Grupo](https://help.glpi-project.org/glpi-12/tabs/common_fields/group.md)
-* [Comentarios](https://help.glpi-project.org/glpi-12/tabs/common_fields/comments.md)
-* [Imágenes](https://help.glpi-project.org/glpi-12/tabs/common_fields/pictures.md)
+* [Ubicación](../tabs/common_fields/location.md)
+* [Técnico encargado](../tabs/common_fields/technician_in_charge.md)
+* [Grupo a cargo](../tabs/common_fields/group_in_charge.md)
+* [Usuario](../tabs/common_fields/user.md)
+* [Grupo](../tabs/common_fields/group.md)
+* [Comentarios](../tabs/common_fields/comments.md)
+* [Imágenes](../tabs/common_fields/pictures.md)
 
 Algunos campos son específicos en el formulario de software:
 
@@ -45,13 +45,13 @@ Algunos campos son específicos en el formulario de software:
 
 Permite elaborar un diagrama de infraestructura, mostrando las dependencias e impactos en caso de pérdida de equipos. Este se puede guardar y exportar.
 
-<a href="https://help.glpi-project.org/glpi-12/tabs/impact_analysis.md" class="button secondary">Ir a Análisis de impacto</a>
+<a href="../../tabs/impact_analysis.md" class="button secondary">Ir a Análisis de impacto</a>
 
 ***
 
 ## Versiones
 
-Una versión de un software es el elemento que se puede instalar en un activo; consulte también la pestaña [Instalaciones](https://help.glpi-project.org/glpi-12/tabs/software.md).
+Una versión de un software es el elemento que se puede instalar en un activo; consulte también la pestaña [Instalaciones](../tabs/software.md).
 
 La vista principal enumera el número de instalaciones de la versión.
 
@@ -81,7 +81,7 @@ Estos son los campos disponibles en esta pestaña:
 * Expiración
 * Estado
 
-<a href="https://help.glpi-project.org/glpi-12/management/licenses.md" class="button secondary">Ir a Licencias</a>
+<a href="../../management/licenses.md" class="button secondary">Ir a Licencias</a>
 
 ***
 
@@ -100,7 +100,7 @@ Para **Desinstalar** una versión de un software, se deben usar acciones masivas
 
 Después de la lista de versiones instaladas, se muestra la lista de licencias asignadas pero no instaladas. Es posible agregar una nueva licencia a la computadora. Las acciones masivas permiten, mediante la acción **Instalar**, instalar una versión de uso de las licencias seleccionadas.
 
-<a href="https://help.glpi-project.org/glpi-12/tabs/software.md" class="button secondary">Ir a Instalaciones</a>
+<a href="../../tabs/software.md" class="button secondary">Ir a Instalaciones</a>
 
 ***
 
@@ -108,7 +108,7 @@ Después de la lista de versiones instaladas, se muestra la lista de licencias a
 
 Gestión de información financiera y administrativa, esta información es visible en la pestaña 'Gestión' en el formulario del software.
 
-<a href="https://help.glpi-project.org/glpi-12/tabs/management.md" class="button secondary">Ir a Gestión</a>
+<a href="../../tabs/management.md" class="button secondary">Ir a Gestión</a>
 
 ***
 
@@ -116,7 +116,7 @@ Gestión de información financiera y administrativa, esta información es visib
 
 La pestaña de documentos le permite vincular diferentes tipos de archivos a un material (PDF, txt, png, etc.). Puede adjuntar un documento ya cargado en GLPI o agregar uno nuevo directamente desde esta pestaña.
 
-<a href="https://help.glpi-project.org/glpi-12/management/documents.md" class="button secondary">Ir a documento</a>
+<a href="../../management/documents.md" class="button secondary">Ir a documento</a>
 
 ***
 
@@ -132,7 +132,7 @@ Muestra todos los artículos de la base de conocimiento relacionados con el íte
 
 Ver todos los tickets vinculados al software
 
-<a href="https://help.glpi-project.org/glpi-12/assistance/tickets.md" class="button secondary">Ir a Tickets</a>
+<a href="../../assistance/tickets.md" class="button secondary">Ir a Tickets</a>
 
 ***
 
@@ -140,7 +140,7 @@ Ver todos los tickets vinculados al software
 
 Esta pestaña se refiere a todos los problemas relacionados con el hardware. Los problemas también se pueden vincular a tickets, proyectos, etc. Esto le permite tener un escenario completo cuando sea necesario.
 
-<a href="https://help.glpi-project.org/glpi-12/assistance/problems.md" class="button secondary">Ir a Problemas</a>
+<a href="../../assistance/problems.md" class="button secondary">Ir a Problemas</a>
 
 ***
 
@@ -148,7 +148,7 @@ Esta pestaña se refiere a todos los problemas relacionados con el hardware. Los
 
 Cambios enumera todos los cambios relacionados con un material. Desde esta pestaña, no puedes vincular un cambio directamente, puedes hacerlo desde **`Assistance`** > **`Changes`** > **`Items`**. Puedes crear un nuevo cambio desde esta página, el cual se vinculará al material que hayas seleccionado.
 
-<a href="https://help.glpi-project.org/glpi-12/assistance/changes.md" class="button secondary">Ir a Cambios</a>
+<a href="../../assistance/changes.md" class="button secondary">Ir a Cambios</a>
 
 ***
 
@@ -156,7 +156,7 @@ Cambios enumera todos los cambios relacionados con un material. Desde esta pesta
 
 Esta pestaña enumera todos los proyectos vinculados al software. Aquí solo puedes agregar un proyecto que ya exista.
 
-<a href="https://help.glpi-project.org/glpi-12/tools/projects.md" class="button secondary">Ir a Proyectos</a>
+<a href="../../tools/projects.md" class="button secondary">Ir a Proyectos</a>
 
 ***
 
@@ -164,7 +164,7 @@ Esta pestaña enumera todos los proyectos vinculados al software. Aquí solo pue
 
 Los enlaces ofrecen varias posibilidades. Envía el archivo de objeto de GLPI a otra URL de tu elección, o genera un archivo RDP, por ejemplo.
 
-<a href="https://help.glpi-project.org/glpi-12/setup/external_links.md" class="button secondary">Ir a Enlaces externos</a>
+<a href="../../setup/external_links.md" class="button secondary">Ir a Enlaces externos</a>
 
 ***
 
@@ -180,7 +180,7 @@ Nota te permite agregar texto enriquecido y adjuntar un documento.
 
 La pestaña de reservas le permite reservar equipos, ver el calendario de reservas o cancelar la posibilidad de reservar este equipo. De forma predeterminada, los equipos no se pueden reservar; primero debe autorizar esta acción manualmente.
 
-<a href="https://help.glpi-project.org/glpi-12/tools/reservations.md" class="button secondary">Ir a Reservas</a>
+<a href="../../tools/reservations.md" class="button secondary">Ir a Reservas</a>
 
 ***
 
@@ -188,7 +188,7 @@ La pestaña de reservas le permite reservar equipos, ver el calendario de reserv
 
 Puede adjuntar Dominios a su computadora. Los dominios también están vinculados a otros objetos, como registros, problemas, etc.
 
-<a href="https://help.glpi-project.org/glpi-12/management/domains.md" class="button secondary">Ir a Dominios</a>
+<a href="../../management/domains.md" class="button secondary">Ir a Dominios</a>
 
 ***
 
@@ -196,7 +196,7 @@ Puede adjuntar Dominios a su computadora. Los dominios también están vinculado
 
 Las aplicaciones incluyen todas las aplicaciones de negocio gestionadas dentro de GLPI. Se pueden vincular a otro objeto de GLPI (computadora, aplicación, etc.) así como a otra aplicación.
 
-<a href="https://help.glpi-project.org/glpi-12/management/appliance.md" class="button secondary">Ir a Aplicaciones</a>
+<a href="../../management/appliance.md" class="button secondary">Ir a Aplicaciones</a>
 
 ***
 

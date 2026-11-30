@@ -1,5 +1,3 @@
-[Para ver el índice completo de la documentación, consulte ](llms.txthttps://help.glpi-project.org/llms.txt)[. Las versiones Markdown de las páginas de documentación están disponibles añadiendo ]( a las URL de la página; esta página está disponible como https://help.glpi-project.org/glpi-12/tools/reminders.mdMarkdown)[](. Los agentes también pueden buscar y leer esta documentación a través de https://help.glpi-project.org/~gitbook/mcpServidor MCP)`.md`> .
-
 # Recordatorios
 
 Un recordatorio en GLPI es un texto simple con archivos adjuntos; permite transmitir información a otros usuarios de la plataforma.
@@ -30,7 +28,7 @@ y en el calendario de usuarios objetivo, si se ha seleccionado una fecha.
 
 ## Documentos
 
-La información adicional se almacena como documentos externos, que son archivos que se suben a GLPI. En [Documentos]( fila, los documentos pueden asociarse y desconectarse del elemento seleccionado. https://help.glpi-project.org/glpi-12/management/documents.mdgestión de documentos)** estos se tratan en otro capítulo.
+La información adicional se almacena como documentos externos, que son archivos que se suben a GLPI. En la pestaña **Documentos**, los documentos pueden asociarse y desvincularse del elemento seleccionado. La [gestión de los documentos](../management/documents.md) se aborda en otro capítulo.
 
 También es posible crear rápidamente un documento a través de esta pestaña, especificando el archivo deseado y, opcionalmente, el campo en el que se debe colocar el nuevo documento. El nombre del documento creado se basará en el nombre del archivo añadido.
 

@@ -1,4 +1,4 @@
-> Para ver el índice completo de la documentación, consulte [llms.txt](https://help.glpi-project.org/llms.txt). Las versiones en Markdown de las páginas de documentación están disponibles agregando `.md` a las URL de las páginas; esta página está disponible como [Markdown](https://help.glpi-project.org/glpi-12/management/contract.md). Los agentes también pueden buscar y leer esta documentación a través de su [servidor MCP](https://help.glpi-project.org/~gitbook/mcp).
+> Para ver el índice completo de la documentación, consulte [llms.txt](https://help.glpi-project.org/llms.txt). Las versiones en Markdown de las páginas de documentación están disponibles agregando `.md` a las URL de las páginas; esta página está disponible como [Markdown](contract.md). Los agentes también pueden buscar y leer esta documentación a través de su [servidor MCP](https://help.glpi-project.org/~gitbook/mcp).
 
 # Contratos
 
@@ -45,7 +45,7 @@ Esta pestaña permite definir un costo relacionado con el contrato y vinculado a
 * Para agregar un costo, haga clic en **Agregar un nuevo costo**
 * Ingrese un **nombre**
 * La **fecha de inicio** y la **fecha de finalización** de los costos cubiertos por el contrato
-* Si ya se ha creado un **presupuesto**, selecciónelo de la lista; de lo contrario, vaya a [presupuesto](https://help.glpi-project.org/glpi-12/management/budgets.md)
+* Si ya se ha creado un **presupuesto**, selecciónelo de la lista; de lo contrario, vaya a [presupuesto](budgets.md)
 * Ingrese el costo real
 
 Todos los costos que agregue serán visibles y se sumarán en esta misma pestaña.
@@ -58,7 +58,7 @@ Todos los costos que agregue serán visibles y se sumarán en esta misma pestañ
 
 Esta pestaña permite asociar uno o varios proveedores al contrato.
 
-<a href="https://help.glpi-project.org/glpi-12/management/suppliers.md" class="button secondary">Ir a Proveedores</a>
+<a href="../../management/suppliers.md" class="button secondary">Ir a Proveedores</a>
 
 ***
 
@@ -66,7 +66,7 @@ Esta pestaña permite asociar uno o varios proveedores al contrato.
 
 La pestaña Elementos se utiliza para mostrar o agregar activos vinculados.
 
-<a href="https://help.glpi-project.org/glpi-12/tabs/item.md" class="button secondary">Ir a Elementos</a>
+<a href="../../tabs/item.md" class="button secondary">Ir a Elementos</a>
 
 ***
 
@@ -74,7 +74,7 @@ La pestaña Elementos se utiliza para mostrar o agregar activos vinculados.
 
 La pestaña de documentos le permite vincular diferentes tipos de archivos a un material (PDF, txt, png, etc.). Puede adjuntar un documento ya cargado en GLPI o agregar uno nuevo directamente desde esta pestaña.
 
-<a href="https://help.glpi-project.org/glpi-12/tabs/documents.md" class="button secondary">Ir a Documentos</a>
+<a href="../../tabs/documents.md" class="button secondary">Ir a Documentos</a>
 
 ***
 
@@ -82,7 +82,7 @@ La pestaña de documentos le permite vincular diferentes tipos de archivos a un 
 
 Los enlaces ofrecen varias posibilidades. Enviar el archivo de objeto de GLPI a otra URL de su elección, o generar un archivo RDP, por ejemplo.
 
-<a href="https://help.glpi-project.org/glpi-12/assets/tabs/links.md" class="button secondary">Ir a Enlaces</a>
+<a href="../../assets/tabs/links.md" class="button secondary">Ir a Enlaces</a>
 
 ***
 

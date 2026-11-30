@@ -1,4 +1,4 @@
-> Para ver el índice completo de la documentación, consulte [llms.txt](https://help.glpi-project.org/llms.txt). Las versiones en Markdown de las páginas de documentación están disponibles agregando `.md` a las URL de las páginas; esta página está disponible como [Markdown](https://help.glpi-project.org/glpi-12/assistance/changes.md). Los agentes también pueden buscar y leer esta documentación a través de su [servidor MCP](https://help.glpi-project.org/~gitbook/mcp).
+> Para ver el índice completo de la documentación, consulte [llms.txt](https://help.glpi-project.org/llms.txt). Las versiones en Markdown de las páginas de documentación están disponibles agregando `.md` a las URL de las páginas; esta página está disponible como [Markdown](changes.md). Los agentes también pueden buscar y leer esta documentación a través de su [servidor MCP](https://help.glpi-project.org/~gitbook/mcp).
 
 # Cambio
 
@@ -6,13 +6,13 @@ Un cambio es una modificación de la infraestructura del sistema de información
 
 Un cambio se puede crear ya sea desde un formulario de ticket o un formulario de problema, en la pestaña **Changes**, o desde el menú **`Assistance` > `Changes`**.
 
-El formulario para crear un cambio es similar al formulario de creación de un Ticket y comparte con él muchos términos: *solicitante*, *observador*, *asignado a*, *estado*, *urgencia*, *impacto*, *prioridad*, *categoría*. Para obtener más información, consulte [Gestionar tickets](https://help.glpi-project.org/glpi-12/assistance/tickets/ticketmanagement.md). El proceso de validación también es el mismo que el de los tickets para permitir la validación preliminar del cambio (pestaña *Validaciones*).
+El formulario para crear un cambio es similar al formulario de creación de un Ticket y comparte con él muchos términos: *solicitante*, *observador*, *asignado a*, *estado*, *urgencia*, *impacto*, *prioridad*, *categoría*. Para obtener más información, consulte [Gestionar tickets](tickets/ticketmanagement.md). El proceso de validación también es el mismo que el de los tickets para permitir la validación preliminar del cambio (pestaña *Validaciones*).
 
 Una vez que se crea el Cambio, es posible adjuntar tickets pero también elementos impactados (pestaña *Items*). Una fase de análisis (pestaña *Analysis*) consiste en describir los impactos y la lista de controles para implementar este cambio a través de un plan de despliegue, un plan de respaldo y una lista de verificación (pestaña *Plans*).
 
-Al igual que los tickets, las tareas, los costos y la solución permiten realizar el seguimiento y resolver el Cambio. Para la gestión de cambios complejos, un Cambio se puede vincular con uno o varios proyectos, lo que permite una gestión más detallada ([Gestionar proyectos](https://help.glpi-project.org/glpi-12/tools/projects.md)).
+Al igual que los tickets, las tareas, los costos y la solución permiten realizar el seguimiento y resolver el Cambio. Para la gestión de cambios complejos, un Cambio se puede vincular con uno o varios proyectos, lo que permite una gestión más detallada ([Gestionar proyectos](../tools/projects.md)).
 
-Los Cambios utilizan sus propias notificaciones (consulte la [configuración del seguimiento por correo electrónico](https://help.glpi-project.org/glpi-12/setup/notifications/email_notifications.md)).
+Los Cambios utilizan sus propias notificaciones (consulte la [configuración del seguimiento por correo electrónico](../setup/notifications/email_notifications.md)).
 
 ## Agregar un cambio
 
@@ -72,7 +72,7 @@ Este plan contiene:
 
 Las estadísticas están destinadas a proporcionar información, mostrando cuánto tiempo toma asumir, cerrar un Cambio, etc. Estadísticas similares a los ticket
 
-<a href="https://help.glpi-project.org/glpi-12/assistance/statistics.md" class="button secondary">Ir a Estadísticas</a>
+<a href="../../assistance/statistics.md" class="button secondary">Ir a Estadísticas</a>
 
 ***
 
@@ -88,7 +88,7 @@ La aprobación le permite enviar solicitudes a grupos y/o usuarios (o a ciertos 
 
 Los costos se pueden vincular al presupuesto para estimar si un gasto se ajustará al presupuesto asignado.
 
-<a href="https://help.glpi-project.org/glpi-12/tabs/cost.md" class="button secondary">Go to Costs</a>
+<a href="../../tabs/cost.md" class="button secondary">Go to Costs</a>
 
 ***
 
@@ -96,7 +96,7 @@ Los costos se pueden vincular al presupuesto para estimar si un gasto se ajustar
 
 Esta pestaña permite adjuntar un proyecto al cambio y muestra los proyectos ya adjuntos.
 
-<a href="https://help.glpi-project.org/glpi-12/tabs/projects.md" class="button secondary">Go to Projects</a>
+<a href="../../tabs/projects.md" class="button secondary">Go to Projects</a>
 
 ***
 
@@ -104,7 +104,7 @@ Esta pestaña permite adjuntar un proyecto al cambio y muestra los proyectos ya 
 
 Los cambios pueden deberse a problemas. En esta pestaña, puede vincular un problema a su cambio.Tickets
 
-<a href="https://help.glpi-project.org/glpi-12/tabs/projects.md" class="button secondary">Go to Problems</a>
+<a href="../../tabs/projects.md" class="button secondary">Go to Problems</a>
 
 ***
 
@@ -112,7 +112,7 @@ Los cambios pueden deberse a problemas. En esta pestaña, puede vincular un prob
 
 Es posible que se haya introducido un cambio a través de un ticket. En esta pestaña puede adjuntar los ticket(s) afectados por el cambio.
 
-<a href="https://help.glpi-project.org/glpi-12/tabs/changes.md" class="button secondary">Go to Changes</a>
+<a href="../../tabs/changes.md" class="button secondary">Go to Changes</a>
 
 ***
 
@@ -120,7 +120,7 @@ Es posible que se haya introducido un cambio a través de un ticket. En esta pes
 
 Enumera todos los ticket vinculados al problema. Puede agregar un nuevo ticket o vincular uno existente.
 
-<a href="https://help.glpi-project.org/glpi-12/tabs/tickets.md" class="button secondary">Go to Tickets</a>
+<a href="../../tabs/tickets.md" class="button secondary">Go to Tickets</a>
 
 ***
 
@@ -142,7 +142,7 @@ Puede adjuntar cualquier elemento de la lista a continuación:
 * Sala de servidores
 * Software
 
-<a href="https://help.glpi-project.org/glpi-12/tabs/item.md" class="button secondary">Ir a Elementos</a>
+<a href="../../tabs/item.md" class="button secondary">Ir a Elementos</a>
 
 ***
 
@@ -150,7 +150,7 @@ Puede adjuntar cualquier elemento de la lista a continuación:
 
 El análisis de impacto le permite crear diagramas de su infraestructura y ver el impacto de un Cambio en ella.
 
-<a href="https://help.glpi-project.org/glpi-12/tabs/impact_analysis.md" class="button secondary">Ir a Análisis de impacto</a>
+<a href="../../tabs/impact_analysis.md" class="button secondary">Ir a Análisis de impacto</a>
 
 ***
 
@@ -158,7 +158,7 @@ El análisis de impacto le permite crear diagramas de su infraestructura y ver e
 
 La pestaña *Base de conocimiento* se utiliza para mostrar o agregar artículos vinculados de la base de conocimiento.
 
-<a href="https://help.glpi-project.org/glpi-12/tabs/knowledgebase.md" class="button secondary">Ir a Base de conocimiento</a>
+<a href="../../tabs/knowledgebase.md" class="button secondary">Ir a Base de conocimiento</a>
 
 ***
 
@@ -166,7 +166,7 @@ La pestaña *Base de conocimiento* se utiliza para mostrar o agregar artículos 
 
 La pestaña *Notas* proporciona un campo de texto libre para almacenar información adicional. Las notas se muestran en el orden de su creación. También puede agregar un documento.
 
-<a href="https://help.glpi-project.org/glpi-12/tabs/notes.md" class="button secondary">Ir a Notas</a>
+<a href="../../tabs/notes.md" class="button secondary">Ir a Notas</a>
 
 ***
 

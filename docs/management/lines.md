@@ -1,4 +1,4 @@
-> Para ver el índice completo de la documentación, consulte [llms.txt](https://help.glpi-project.org/llms.txt). Las versiones en Markdown de las páginas de documentación están disponibles agregando `.md` a las URL de las páginas; esta página está disponible como [Markdown](https://help.glpi-project.org/glpi-12/management/lines.md). Los agentes también pueden buscar y leer esta documentación a través de su [servidor MCP](https://help.glpi-project.org/~gitbook/mcp).
+> Para ver el índice completo de la documentación, consulte [llms.txt](https://help.glpi-project.org/llms.txt). Las versiones en Markdown de las páginas de documentación están disponibles agregando `.md` a las URL de las páginas; esta página está disponible como [Markdown](lines.md). Los agentes también pueden buscar y leer esta documentación a través de su [servidor MCP](https://help.glpi-project.org/~gitbook/mcp).
 
 # Líneas telefónicas
 
@@ -13,11 +13,11 @@ La gestión de líneas telefónicas en GLPI permite:
 ## Campos básicos
 
 * Nombre
-* [Estado](https://help.glpi-project.org/glpi-12/tabs/common_fields/status.md)
-* [Ubicación](https://help.glpi-project.org/glpi-12/tabs/common_fields/location.md)
-* [Usuario](https://help.glpi-project.org/glpi-12/tabs/common_fields/user.md)
-* [Grupo](https://help.glpi-project.org/glpi-12/tabs/common_fields/group.md)
-* [Comentarios](https://help.glpi-project.org/glpi-12/tabs/common_fields/comments.md)
+* [Estado](../tabs/common_fields/status.md)
+* [Ubicación](../tabs/common_fields/location.md)
+* [Usuario](../tabs/common_fields/user.md)
+* [Grupo](../tabs/common_fields/group.md)
+* [Comentarios](../tabs/common_fields/comments.md)
 * Tipo de línea:
   * Puede agregar un tipo de línea existente o agregar uno nuevo haciendo clic en +.
 
@@ -34,7 +34,7 @@ La gestión de líneas telefónicas en GLPI permite:
 
 La pestaña Elementos se utiliza para mostrar o agregar activos vinculados.
 
-<a href="https://help.glpi-project.org/glpi-12/tabs/item.md" class="button secondary">Ir a Elementos</a>
+<a href="../../tabs/item.md" class="button secondary">Ir a Elementos</a>
 
 ***
 
@@ -42,7 +42,7 @@ La pestaña Elementos se utiliza para mostrar o agregar activos vinculados.
 
 Gestión de información financiera y administrativa, esta información es visible en la pestaña "Gestión" del formulario de la computadora.
 
-<a href="https://help.glpi-project.org/glpi-12/tabs/management.md" class="button secondary">Ir a Gestión</a>
+<a href="../../tabs/management.md" class="button secondary">Ir a Gestión</a>
 
 ***
 
@@ -54,7 +54,7 @@ La gestión de contratos permite:
 
 * inventariar todos los contratos relacionados con los Activos de la organización* integrar contratos en la gestión financiera de GLPI* anticipar y dar seguimiento a la renovación de contratos.
 
-<a href="https://help.glpi-project.org/glpi-12/management/contract.md" class="button secondary">Ir a Contratos</a>
+<a href="../../management/contract.md" class="button secondary">Ir a Contratos</a>
 
 ***
 
@@ -62,7 +62,7 @@ La gestión de contratos permite:
 
 La pestaña de documentos le permite vincular diferentes tipos de archivo a un material (PDF, txt, png, etc.). Puede adjuntar un documento ya cargado en GLPI o agregar uno nuevo directamente desde esta pestaña.
 
-<a href="https://help.glpi-project.org/glpi-12/tabs/documents.md" class="button secondary">Ir a Documentos</a>
+<a href="../../tabs/documents.md" class="button secondary">Ir a Documentos</a>
 
 ***
 
@@ -70,7 +70,7 @@ La pestaña de documentos le permite vincular diferentes tipos de archivo a un m
 
 La nota le permite agregar texto enriquecido y adjuntar un documento.
 
-<a href="https://help.glpi-project.org/glpi-12/tabs/notes.md" class="button secondary">Ir a Notas</a>
+<a href="../../tabs/notes.md" class="button secondary">Ir a Notas</a>
 
 ***
 

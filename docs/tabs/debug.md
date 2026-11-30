@@ -1,5 +1,3 @@
-[Para ver el índice completo de la documentación, consulte ](llms.txthttps://help.glpi-project.org/llms.txt)[. Las versiones Markdown de las páginas de documentación están disponibles añadiendo ]( a las URL de la página; esta página está disponible como https://help.glpi-project.org/glpi-12/tabs/debug.mdMarkdown)[](. Los agentes también pueden buscar y leer esta documentación a través de https://help.glpi-project.org/~gitbook/mcpServidor MCP)`.md`> .
-
 # Información de depuración
 
 Si usted tiene `Debug` modo habilitado en sus preferencias, un *Depurar* aparecerá el carácter de tabulación antes de *Todo* pestaña. Esta pestaña ofrece información para ayudarle a resolver un problema.

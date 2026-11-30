@@ -2,7 +2,7 @@
 
 Vease el índice completo de la documentación en [llms.txt](https://help.glpi-project.org/llms.txt).
 
-Las versiones en formato Markdown de las páginas de documentación están disponibles agregando `.md` a los URLs de página; esta página está disponible como [Markdown](https://help.glpi-project.org/glpi-12/setup/dropdowns/others.md). Los agentes también pueden buscar y leer esta documentación a través del servidor MCP.
+Las versiones en formato Markdown de las páginas de documentación están disponibles agregando `.md` a los URLs de página; esta página está disponible como [Markdown](others.md). Los agentes también pueden buscar y leer esta documentación a través del servidor MCP.
 
 # Otros
 

@@ -1,4 +1,4 @@
-> Para ver el índice completo de la documentación, consulte [llms.txt](https://help.glpi-project.org/llms.txt). Las versiones en Markdown de las páginas de documentación están disponibles agregando `.md` a las URL de las páginas; esta página está disponible como [Markdown](https://help.glpi-project.org/glpi-12/assistance/tickets/ticketmanagement.md). Los agentes también pueden buscar y leer esta documentación a través de su [servidor MCP](https://help.glpi-project.org/~gitbook/mcp).
+> Para ver el índice completo de la documentación, consulte [llms.txt](https://help.glpi-project.org/llms.txt). Las versiones en Markdown de las páginas de documentación están disponibles agregando `.md` a las URL de las páginas; esta página está disponible como [Markdown](ticketmanagement.md). Los agentes también pueden buscar y leer esta documentación a través de su [servidor MCP](https://help.glpi-project.org/~gitbook/mcp).
 
 # Administrar tickets
 
@@ -6,7 +6,7 @@
 
 El módulo de asistencia de GLPI cumple con la guía de mejores prácticas de ITIL para la gestión de incidentes y solicitudes; por lo tanto, integra nociones como impacto, urgencia del ticket, matriz de cálculo de prioridad y estandarización de estados. A pesar de que GLPI cumple con ITIL, no es obligatorio seguir estas mejores prácticas y se otorga libertad para implementar una gestión de incidentes que se adapte mejor a las necesidades de la organización.
 
-Hay estadísticas disponibles para los tickets, consulte [Mostrar estadísticas](https://help.glpi-project.org/glpi-12/assistance/statistics.md).
+Hay estadísticas disponibles para los tickets, consulte [Mostrar estadísticas](../statistics.md).
 
 ## Descripción de campos específicos
 
@@ -22,18 +22,18 @@ Hay estadísticas disponibles para los tickets, consulte [Mostrar estadísticas]
 * **Fecha de apertura**: fecha de creación del ticket;
 * **Tipo**: define si es un requerimiento o un incidente;
 * **Categoría**: permite clasificar el requerimiento o incidente según su naturaleza, estando una categoría asociada a un solo tipo;
-* **Estado**: estado atribuido manualmente por el técnico o dinámicamente mediante acciones realizadas, consulte [Reglas de gestión](https://help.glpi-project.org/glpi-12/assistance/tickets/ticketlifecycle.md) y [matriz de ciclo de vida](https://help.glpi-project.org/glpi-12/administration/profiles/lifecyclematrix.md);
+* **Estado**: estado atribuido manualmente por el técnico o dinámicamente mediante acciones realizadas, consulte [Reglas de gestión](ticketlifecycle.md) y [matriz de ciclo de vida](../../administration/profiles/lifecyclematrix.md);
 * **Aprobación**: por defecto el ticket es *No sujeto a aprobación*;
 * **Origen del requerimiento**: indica el canal utilizado para crear el ticket, consulte [Configurar menú desplegable](https://github.com/glpi-network/gitbook/blob/develop/manual/modules/assistance/tickets/broken-reference/README.md);
 * **Urgencia**: importancia dada al ticket por el solicitante;
 * **Impacto**: importancia dada por el técnico;
-* **Prioridad**: importancia del ticket calculada automáticamente a partir del impacto y la urgencia definidos utilizando una matriz de cálculo predefinida, consulte [matriz de ciclo de vida](https://help.glpi-project.org/glpi-12/administration/profiles/lifecyclematrix.md);
+* **Prioridad**: importancia del ticket calculada automáticamente a partir del impacto y la urgencia definidos utilizando una matriz de cálculo predefinida, consulte [matriz de ciclo de vida](../../administration/profiles/lifecyclematrix.md);
 
 ### Actores
 
-* **Actor**: los actores implicados (solicitante, supervisor, asignado a) se referencian en el ticket, lo que permite que sean notificados durante el ciclo de vida del ticket, consulte [Definición de actores y roles](https://help.glpi-project.org/glpi-12/assistance/actors.md).
+* **Actor**: los actores implicados (solicitante, supervisor, asignado a) se referencian en el ticket, lo que permite que sean notificados durante el ciclo de vida del ticket, consulte [Definición de actores y roles](../actors.md).
 
-Si el seguimiento por correo electrónico está habilitado (consulte [Gestión de notificaciones](https://help.glpi-project.org/glpi-12/setup/notifications/email_notifications.md)), se muestra la información correspondiente para el usuario o proveedor: Seguimiento por correo electrónico (Sí/No) y Dirección de correo electrónico.\
+Si el seguimiento por correo electrónico está habilitado (consulte [Gestión de notificaciones](../../setup/notifications/email_notifications.md)), se muestra la información correspondiente para el usuario o proveedor: Seguimiento por correo electrónico (Sí/No) y Dirección de correo electrónico.\
 La dirección de correo electrónico se completa automáticamente con la especificada en el formulario de usuario o proveedor.\
 Si no se especifica ninguna dirección allí, es posible ingresar una manualmente en el campo provisto para este fin.
 
@@ -76,7 +76,7 @@ Estas fechas permiten limitar en el tiempo un incidente o una solicitud de servi
 
 El seguimiento es la recopilación de información, comentarios y acciones que documentan el progreso de una solicitud o incidente. Facilita la comunicación entre el solicitante y los técnicos y permite la trazabilidad de los intercambios.
 
-<a href="https://help.glpi-project.org/glpi-12/assistance/tabs/followup.md" class="button secondary">Ir al seguimiento</a>
+<a href="../../../assistance/tabs/followup.md" class="button secondary">Ir al seguimiento</a>
 
 ***
 
@@ -84,7 +84,7 @@ El seguimiento es la recopilación de información, comentarios y acciones que d
 
 Las aprobaciones permiten enviar un ticket a personas o grupos para su aprobación. También puede crear etapas de aprobación para transferir automáticamente el ticket de un departamento a otro a medida que avanza en el proceso de aprobación.
 
-<a href="https://help.glpi-project.org/glpi-12/assistance/tabs/approvals.md" class="button secondary">Ir a Aprobación</a>
+<a href="../../../assistance/tabs/approvals.md" class="button secondary">Ir a Aprobación</a>
 
 ***
 
@@ -92,7 +92,7 @@ Las aprobaciones permiten enviar un ticket a personas o grupos para su aprobaci�
 
 Una tarea es una acción que corresponde a una intervención técnica relacionada con el ticket.
 
-<a href="https://help.glpi-project.org/glpi-12/assistance/tabs/task.md" class="button secondary">Ir a tarea</a>
+<a href="../../../assistance/tabs/task.md" class="button secondary">Ir a tarea</a>
 
 ***
 
@@ -100,7 +100,7 @@ Una tarea es una acción que corresponde a una intervención técnica relacionad
 
 El motivo pendiente le permite poner un ticket en pausa y realizar acciones en una fecha posterior. Por ejemplo, cerrar el ticket después de tres recordatorios sin éxito.
 
-<a href="https://help.glpi-project.org/glpi-12/assistance/tabs/pending-reason.md" class="button secondary">Ir a Motivo pendiente</a>
+<a href="../../../assistance/tabs/pending-reason.md" class="button secondary">Ir a Motivo pendiente</a>
 
 ***
 
@@ -108,7 +108,7 @@ El motivo pendiente le permite poner un ticket en pausa y realizar acciones en u
 
 La solución permite la resolución de un ticket por parte de un técnico y la aprobación de la solución por parte del solicitante.
 
-<a href="https://help.glpi-project.org/glpi-12/assistance/tabs/solution.md" class="button secondary">Ir a Solución</a>
+<a href="../../../assistance/tabs/solution.md" class="button secondary">Ir a Solución</a>
 
 ***
 
@@ -126,7 +126,7 @@ Es posible elegir la fuente del seguimiento, consulte [Configurar desplegables](
 
 Un seguimiento puede ser público o privado. Un seguimiento privado solo es visible para los usuarios de GLPI que tengan la autorización `See all followup and tasks`. Permite, por ejemplo, tener un intercambio entre técnicos que no sea visible para el solicitante.
 
-Agregar, modificar y eliminar un seguimiento está sujeto a las autorizaciones definidas en el perfil, consulte [Administrar perfiles de usuario](https://help.glpi-project.org/glpi-12/administration/profiles/profiles.md).
+Agregar, modificar y eliminar un seguimiento está sujeto a las autorizaciones definidas en el perfil, consulte [Administrar perfiles de usuario](../../administration/profiles/profiles.md).
 
 ***
 
@@ -134,7 +134,7 @@ Agregar, modificar y eliminar un seguimiento está sujeto a las autorizaciones d
 
 Las estadísticas brindan información sobre el procesamiento de tickets, como el cumplimiento de SLA, el tiempo de procesamiento, el tiempo de espera, etc.
 
-<a href="https://help.glpi-project.org/glpi-12/assistance/tabs/statistics.md" class="button secondary">Ir a Estadísticas</a>
+<a href="../../../assistance/tabs/statistics.md" class="button secondary">Ir a Estadísticas</a>
 
 ***
 
@@ -142,7 +142,7 @@ Las estadísticas brindan información sobre el procesamiento de tickets, como e
 
 Aprobaciones de tickets por usuario, por grupo o por usuarios específicos dentro de un grupo.
 
-<a href="https://help.glpi-project.org/glpi-12/assistance/tabs/approvals.md" class="button secondary">Ir a Aprobaciones</a>
+<a href="../../../assistance/tabs/approvals.md" class="button secondary">Ir a Aprobaciones</a>
 
 ***
 
@@ -150,7 +150,7 @@ Aprobaciones de tickets por usuario, por grupo o por usuarios específicos dentr
 
 La pestaña Base de conocimiento le permite vincular un artículo a un ticket, lo que facilita encontrar la solución relacionada con el ticket más rápidamente para futuros casos del mismo tipo.
 
-<a href="https://help.glpi-project.org/glpi-12/tabs/knowledgebase.md" class="button secondary">Ir a Base de conocimiento</a>
+<a href="../../../tabs/knowledgebase.md" class="button secondary">Ir a Base de conocimiento</a>
 
 ***
 
@@ -158,7 +158,7 @@ La pestaña Base de conocimiento le permite vincular un artículo a un ticket, l
 
 Activos permite asociar varios activos al ticket.
 
-<a href="https://help.glpi-project.org/glpi-12/tabs/item.md" class="button secondary">Ir a Activos</a>
+<a href="../../../tabs/item.md" class="button secondary">Ir a Activos</a>
 
 ***
 
@@ -166,7 +166,7 @@ Activos permite asociar varios activos al ticket.
 
 El análisis de impacto permite elaborar un diagrama de infraestructura, mostrando las dependencias e impactos en caso de que ocurra el elemento. Este se puede guardar y exportar.
 
-<a href="https://help.glpi-project.org/glpi-12/tabs/impact_analysis.md" class="button secondary">Ir al análisis de impacto</a>
+<a href="../../../tabs/impact_analysis.md" class="button secondary">Ir al análisis de impacto</a>
 
 ***
 
@@ -174,7 +174,7 @@ El análisis de impacto permite elaborar un diagrama de infraestructura, mostran
 
 Administre lo relacionado con el ticket.
 
-<a href="https://help.glpi-project.org/glpi-12/tabs/cost.md" class="button secondary">Ir a Costos</a>
+<a href="../../../tabs/cost.md" class="button secondary">Ir a Costos</a>
 
 ***
 
@@ -182,7 +182,7 @@ Administre lo relacionado con el ticket.
 
 La pestaña Proyectos le permite agregar un proyecto existente al ticket.
 
-<a href="https://help.glpi-project.org/glpi-12/tabs/projects.md" class="button secondary">Ir a Proyectos</a>
+<a href="../../../tabs/projects.md" class="button secondary">Ir a Proyectos</a>
 
 ***
 
@@ -190,7 +190,7 @@ La pestaña Proyectos le permite agregar un proyecto existente al ticket.
 
 Las tareas de proyecto le permiten agregar una o más tareas específicas relacionadas con uno o más proyectos.
 
-<a href="https://help.glpi-project.org/glpi-12/assistance/tabs/project-tasks.md" class="button secondary">Ir a Tareas de proyecto</a>
+<a href="../../../assistance/tabs/project-tasks.md" class="button secondary">Ir a Tareas de proyecto</a>
 
 ***
 
@@ -198,7 +198,7 @@ Las tareas de proyecto le permiten agregar una o más tareas específicas relaci
 
 Cambios permite agregar y mostrar cambios asociados con el ticket.
 
-<a href="https://help.glpi-project.org/glpi-12/tabs/changes.md" class="button secondary">Ir a Cambios</a>
+<a href="../../../tabs/changes.md" class="button secondary">Ir a Cambios</a>
 
 ***
 
@@ -206,7 +206,7 @@ Cambios permite agregar y mostrar cambios asociados con el ticket.
 
 Problemas permite mostrar y agregar problemas asociados al ticket, o crear un problema a partir de este ticket.
 
-<a href="https://help.glpi-project.org/glpi-12/tabs/problems.md" class="button secondary">Ir a Problemas</a>
+<a href="../../../tabs/problems.md" class="button secondary">Ir a Problemas</a>
 
 ***
 
@@ -214,7 +214,7 @@ Problemas permite mostrar y agregar problemas asociados al ticket, o crear un pr
 
 Contratos le permite listar, agregar o eliminar contratos de sus tickets.
 
-<a href="https://help.glpi-project.org/glpi-12/tabs/contracts-1.md" class="button secondary">Ir a Contratos</a>
+<a href="../../../tabs/contracts-1.md" class="button secondary">Ir a Contratos</a>
 
 ***
 
@@ -222,7 +222,7 @@ Contratos le permite listar, agregar o eliminar contratos de sus tickets.
 
 Muestra el historial del ticket.
 
-<a href="https://help.glpi-project.org/glpi-12/tabs/historical.md" class="button secondary">Ir al Historial</a>
+<a href="../../../tabs/historical.md" class="button secondary">Ir al Historial</a>
 
 ***
 

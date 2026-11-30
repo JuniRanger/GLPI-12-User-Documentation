@@ -1,4 +1,4 @@
-> Para ver el índice completo de la documentación, consulte [llms.txt](https://help.glpi-project.org/llms.txt). Las versiones en Markdown de las páginas de documentación están disponibles añadiendo `.md` a las URL de las páginas; esta página está disponible como [Markdown](https://help.glpi-project.org/glpi-12/assets/unmanaged_assets.md). Los agentes también pueden buscar y leer esta documentación a través de su [servidor MCP](https://help.glpi-project.org/~gitbook/mcp).
+> Para ver el índice completo de la documentación, consulte [llms.txt](https://help.glpi-project.org/llms.txt). Las versiones en Markdown de las páginas de documentación están disponibles añadiendo `.md` a las URL de las páginas; esta página está disponible como [Markdown](unmanaged_assets.md). Los agentes también pueden buscar y leer esta documentación a través de su [servidor MCP](https://help.glpi-project.org/~gitbook/mcp).
 
 # Activos no administrados
 
@@ -16,21 +16,21 @@ En un formulario de activo no administrado, está disponible la siguiente inform
 ![module assets - unmanaged assets details](https://304570660-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fuys4bnfAs7Oe2yWUUh3p%2Fuploads%2Fgit-blob-5fe37e17cba7e273de26995c9d49fcda9f10e265%2Funmanaged-assets-view.png?alt=media)
 
 * Nombre
-* [Ubicación](https://help.glpi-project.org/glpi-12/tabs/common_fields/location.md)
-* [Fabricante](https://help.glpi-project.org/glpi-12/tabs/common_fields/manufacturer.md)
-* [Número de serie](https://help.glpi-project.org/glpi-12/tabs/common_fields/serial_number.md)
-* [Número de inventario](https://help.glpi-project.org/glpi-12/tabs/common_fields/inventory_number.md)
-* [Credenciales SNMP](https://help.glpi-project.org/glpi-12/tabs/common_fields/snmp_credentials.md)
-* [Red](https://help.glpi-project.org/glpi-12/tabs/common_fields/network.md)
-* [Actualizar origen](https://help.glpi-project.org/glpi-12/tabs/common_fields/update_source.md)
+* [Ubicación](../tabs/common_fields/location.md)
+* [Fabricante](../tabs/common_fields/manufacturer.md)
+* [Número de serie](../tabs/common_fields/serial_number.md)
+* [Número de inventario](../tabs/common_fields/inventory_number.md)
+* [Credenciales SNMP](../tabs/common_fields/snmp_credentials.md)
+* [Red](../tabs/common_fields/network.md)
+* [Actualizar origen](../tabs/common_fields/update_source.md)
 * Dispositivo aprobado: Sí / No
-* [Estado](https://help.glpi-project.org/glpi-12/tabs/common_fields/status.md)
-* [Técnico a cargo](https://help.glpi-project.org/glpi-12/tabs/common_fields/technician_in_charge.md)
-* [Número de nombre de usuario alternativo](https://help.glpi-project.org/glpi-12/tabs/common_fields/alternate_username.md)
-* [Nombre de usuario alternativo](https://help.glpi-project.org/glpi-12/tabs/common_fields/alternate_user.md)
-* [Sysdescr](https://help.glpi-project.org/glpi-12/tabs/common_fields/sysdescr.md)
-* [Usuario](https://help.glpi-project.org/glpi-12/tabs/common_fields/user.md)
-* [Comentarios](https://help.glpi-project.org/glpi-12/tabs/common_fields/comments.md)
+* [Estado](../tabs/common_fields/status.md)
+* [Técnico a cargo](../tabs/common_fields/technician_in_charge.md)
+* [Número de nombre de usuario alternativo](../tabs/common_fields/alternate_username.md)
+* [Nombre de usuario alternativo](../tabs/common_fields/alternate_user.md)
+* [Sysdescr](../tabs/common_fields/sysdescr.md)
+* [Usuario](../tabs/common_fields/user.md)
+* [Comentarios](../tabs/common_fields/comments.md)
 * IP
 * Concentrador de red: Sí/No
 
@@ -54,7 +54,7 @@ Esta pestaña permite administrar los puertos de red conectados a un equipo. La 
 * Conexión
 * Eliminado
 
-<a href="https://help.glpi-project.org/glpi-12/assets/tabs/network-ports.md" class="button secondary">Ir a Puertos de red</a>
+<a href="../../assets/tabs/network-ports.md" class="button secondary">Ir a Puertos de red</a>
 
 ***
 
@@ -62,7 +62,7 @@ Esta pestaña permite administrar los puertos de red conectados a un equipo. La 
 
 Puede adjuntar Dominios a su computadora. Los dominios también están vinculados a otros objetos como registros, Problemas, etc.
 
-<a href="https://help.glpi-project.org/glpi-12/management/domains.md" class="button secondary">Ir a Dominios</a>
+<a href="../../management/domains.md" class="button secondary">Ir a Dominios</a>
 
 ***
 
@@ -70,7 +70,7 @@ Puede adjuntar Dominios a su computadora. Los dominios también están vinculado
 
 Los bloqueos se utilizan para evitar que un campo sea modificado cuando se carga el inventario. Puede bloquear/desbloquear los campos que desee en un objeto de GLPI.
 
-<a href="https://help.glpi-project.org/glpi-12/assets/tabs/locks.md" class="button secondary">Ir a Bloqueos</a>
+<a href="../../assets/tabs/locks.md" class="button secondary">Ir a Bloqueos</a>
 
 ***
 

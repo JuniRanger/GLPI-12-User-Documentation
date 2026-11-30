@@ -1,4 +1,4 @@
-> Para ver el índice completo de la documentación, consulte [llms.txt](https://help.glpi-project.org/llms.txt). Las versiones en Markdown de las páginas de documentación están disponibles agregando `.md` a las URL de las páginas; esta página está disponible como [Markdown](https://help.glpi-project.org/glpi-12/management/data-centers/server-room.md). Los agentes también pueden buscar y leer esta documentación a través de su [servidor MCP](https://help.glpi-project.org/~gitbook/mcp).
+> Para ver el índice completo de la documentación, consulte [llms.txt](https://help.glpi-project.org/llms.txt). Las versiones en Markdown de las páginas de documentación están disponibles agregando `.md` a las URL de las páginas; esta página está disponible como [Markdown](server-room.md). Los agentes también pueden buscar y leer esta documentación a través de su [servidor MCP](https://help.glpi-project.org/~gitbook/mcp).
 
 # Sala de servidores
 
@@ -39,7 +39,7 @@ Si la sala contiene muchos elementos, es posible cambiar de una vista de cuadrí
 
 El análisis de impacto permite elaborar un diagrama de infraestructura que muestra las dependencias y los impactos en caso de pérdida de equipos. Este se puede guardar y exportar.
 
-<a href="https://help.glpi-project.org/glpi-12/tabs/impact_analysis.md" class="button secondary">Ir al Análisis de impacto</a>
+<a href="../../../tabs/impact_analysis.md" class="button secondary">Ir al Análisis de impacto</a>
 
 ***
 
@@ -47,7 +47,7 @@ El análisis de impacto permite elaborar un diagrama de infraestructura que mues
 
 Gestión de la información financiera y administrativa, esta información es visible en la pestaña 'Gestión' en el formulario de la computadora.
 
-<a href="https://help.glpi-project.org/glpi-12/tabs/management.md" class="button secondary">Ir a Información financiera y administrativa</a>
+<a href="../../../tabs/management.md" class="button secondary">Ir a Información financiera y administrativa</a>
 
 ***
 
@@ -62,9 +62,9 @@ La gestión de contratos permite:
 * anticipar y seguir la renovación de contratos.
 * Documentos
 
-La pestaña [documento](https://help.glpi-project.org/glpi-12/management/documents.md) le permite vincular diferentes tipos de archivos a un material (PDF, txt, png, etc.) Puede adjuntar un documento ya cargado en GLPI o agregar uno nuevo directamente desde esta pestaña.
+La pestaña [documento](../documents.md) le permite vincular diferentes tipos de archivos a un material (PDF, txt, png, etc.) Puede adjuntar un documento ya cargado en GLPI o agregar uno nuevo directamente desde esta pestaña.
 
-<a href="https://help.glpi-project.org/glpi-12/tabs/contracts-1.md" class="button secondary">Ir a Contactos</a>
+<a href="../../../tabs/contracts-1.md" class="button secondary">Ir a Contactos</a>
 
 ***
 
@@ -72,7 +72,7 @@ La pestaña [documento](https://help.glpi-project.org/glpi-12/management/documen
 
 La pestaña de documentos le permite vincular diferentes tipos de archivos a un material (PDF, txt, png, etc.) Puede adjuntar un documento ya cargado en GLPI o agregar uno nuevo directamente desde esta pestaña.
 
-<a href="https://help.glpi-project.org/glpi-12/tabs/documents.md" class="button secondary">Ir a Documentos</a>
+<a href="../../../tabs/documents.md" class="button secondary">Ir a Documentos</a>
 
 ***
 
@@ -80,7 +80,7 @@ La pestaña de documentos le permite vincular diferentes tipos de archivos a un 
 
 Los enlaces ofrecen varias posibilidades. Envía el archivo de objeto de GLPI a otra URL de tu elección, o genera un archivo RDP, por ejemplo.
 
-<a href="https://help.glpi-project.org/glpi-12/assets/tabs/links.md" class="button secondary">Ir a Enlaces</a>
+<a href="../../../assets/tabs/links.md" class="button secondary">Ir a Enlaces</a>
 
 ***
 
@@ -88,7 +88,7 @@ Los enlaces ofrecen varias posibilidades. Envía el archivo de objeto de GLPI a 
 
 Ver todos los tickets vinculados al elemento.
 
-<a href="https://help.glpi-project.org/glpi-12/tabs/tickets-list.md" class="button secondary">Ir a Tickets</a>
+<a href="../../../tabs/tickets-list.md" class="button secondary">Ir a Tickets</a>
 
 ***
 
@@ -96,7 +96,7 @@ Ver todos los tickets vinculados al elemento.
 
 Esta pestaña se refiere a todos los problemas relacionados con el hardware. Los problemas también se pueden vincular a tickets, proyectos, etc. Esto le permite tener un escenario completo cuando sea necesario.
 
-<a href="https://help.glpi-project.org/glpi-12/tabs/problems.md" class="button secondary">Ir a Problema</a>
+<a href="../../../tabs/problems.md" class="button secondary">Ir a Problema</a>
 
 ***
 
@@ -104,7 +104,7 @@ Esta pestaña se refiere a todos los problemas relacionados con el hardware. Los
 
 Cambios lista todos los cambios relacionados con un material. Desde esta pestaña no puedes vincular un cambio directamente, puedes hacerlo desde **`Assistance`** > **`Changes`** > **`Items`**. Puedes crear un nuevo cambio desde esta página, el cual se vinculará al material que hayas seleccionado.
 
-<a href="https://help.glpi-project.org/glpi-12/tabs/changes.md" class="button secondary">Ir a Cambios</a>
+<a href="../../../tabs/changes.md" class="button secondary">Ir a Cambios</a>
 
 ***
 

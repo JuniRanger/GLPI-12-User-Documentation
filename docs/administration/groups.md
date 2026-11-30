@@ -1,4 +1,4 @@
-> Para ver el índice completo de la documentación, consulte [llms.txt](https://help.glpi-project.org/llms.txt). Las versiones en Markdown de las páginas de documentación están disponibles agregando `.md` a las URL de las páginas; esta página está disponible como [Markdown](https://help.glpi-project.org/glpi-12/administration/groups.md). Los agentes también pueden buscar y leer esta documentación a través de su [servidor MCP](https://help.glpi-project.org/~gitbook/mcp).
+> Para ver el índice completo de la documentación, consulte [llms.txt](https://help.glpi-project.org/llms.txt). Las versiones en Markdown de las páginas de documentación están disponibles agregando `.md` a las URL de las páginas; esta página está disponible como [Markdown](groups.md). Los agentes también pueden buscar y leer esta documentación a través de su [servidor MCP](https://help.glpi-project.org/~gitbook/mcp).
 
 # Grupos
 
@@ -42,7 +42,7 @@ Visible en un ticket:
 
 Visible en un proyecto:
 
-* **Can be manager**: permite la gestión del [project](https://help.glpi-project.org/glpi-12/tools/projects.md);
+* **Can be manager**: permite la gestión del [project](../tools/projects.md);
 
 Puede contener:
 
@@ -53,11 +53,11 @@ Puede contener:
 
 En un formulario de ítem, hay 2 nociones de grupos disponibles:
 
-* [Grupo técnico](https://help.glpi-project.org/glpi-12/tabs/common_fields/group_in_charge.md) que indica qué grupo de personas está a cargo del activo (el equivalente para un grupo del responsable técnico)
-* [Grupo](https://help.glpi-project.org/glpi-12/tabs/common_fields/group.md) que indica a qué grupo de ítems pertenece.
+* [Grupo técnico](../tabs/common_fields/group_in_charge.md) que indica qué grupo de personas está a cargo del activo (el equivalente para un grupo del responsable técnico)
+* [Grupo](../tabs/common_fields/group.md) que indica a qué grupo de ítems pertenece.
 
 !!! info
-    El grupo técnico puede permitir la asignación automática de un ticket a un grupo de técnicos; consulte las categorías de tickets en el capítulo [configurar desplegables](https://help.glpi-project.org/glpi-12/setup/general/assistance.md). Asimismo, se puede utilizar en las [Reglas de negocio para tickets](broken://pages/dwib6SyJRK40nqz06qvy).
+    El grupo técnico puede permitir la asignación automática de un ticket a un grupo de técnicos; consulte las categorías de tickets en el capítulo [configurar desplegables](../setup/general/assistance.md). Asimismo, se puede utilizar en las [Reglas de negocio para tickets](broken://pages/dwib6SyJRK40nqz06qvy).
 
 !!! tip
     Si todas las opciones se establecen en *No*, el grupo no aparecerá en ninguna lista de selección; esto puede ser útil para un grupo que se elimina y se conserva por motivos de historial, o para agregar grupos vacíos en la estructura jerárquica.
@@ -82,12 +82,12 @@ Un grupo está vinculado a la entidad en la que se crea y luego puede ser visibl
 
 ### Importación
 
-Desde la lista de grupos, se puede importar un grupo desde un directorio LDAP mediante el botón *Enlace de directorio LDAP* si se utiliza autenticación externa y se otorga la autorización "Auth and sync update" en el perfil. La asignación de usuarios a los grupos será automática, consulte [Perfiles](https://help.glpi-project.org/glpi-12/administration/profiles/profiles.md). Si hay varios directorios configurados, se propone la elección entre directorios; de lo contrario, el formulario de búsqueda es directamente accesible.
+Desde la lista de grupos, se puede importar un grupo desde un directorio LDAP mediante el botón *Enlace de directorio LDAP* si se utiliza autenticación externa y se otorga la autorización "Auth and sync update" en el perfil. La asignación de usuarios a los grupos será automática, consulte [Perfiles](profiles/profiles.md). Si hay varios directorios configurados, se propone la elección entre directorios; de lo contrario, el formulario de búsqueda es directamente accesible.
 
-Dependiendo de cómo busque los grupos (consulte [Autenticación de usuarios desde directorios LDAP](https://help.glpi-project.org/glpi-12/setup/authentication/ldap.md)), aparecen un **Filtro de búsqueda en los grupos** y/o un **Filtro de búsqueda de usuarios**. Estos permiten afinar la lista que se va a importar. Si existen múltiples Entidades en GLPI, es necesario seleccionar la Entidad de destino del grupo, así como su visibilidad en las subentidades.
+Dependiendo de cómo busque los grupos (consulte [Autenticación de usuarios desde directorios LDAP](../setup/authentication/ldap.md)), aparecen un **Filtro de búsqueda en los grupos** y/o un **Filtro de búsqueda de usuarios**. Estos permiten afinar la lista que se va a importar. Si existen múltiples Entidades en GLPI, es necesario seleccionar la Entidad de destino del grupo, así como su visibilidad en las subentidades.
 
 !!! info
-    La importación de grupos no se puede filtrar por entidad. Además, no hay ninguna función de sincronización de grupos disponible. La única forma de actualizar desde un directorio la lista de miembros de un grupo es volver a sincronizar a los usuarios, consulte [Importar usuarios desde una fuente externa](https://help.glpi-project.org/glpi-12/administration/users/usersimport.md).
+    La importación de grupos no se puede filtrar por entidad. Además, no hay ninguna función de sincronización de grupos disponible. La única forma de actualizar desde un directorio la lista de miembros de un grupo es volver a sincronizar a los usuarios, consulte [Importar usuarios desde una fuente externa](users/usersimport.md).
 
 ***
 
@@ -97,7 +97,7 @@ En **`Administration`** > **`Groups`** > **`LDAP directory link`** (en la parte 
 
 <div align="left"><img src="https://content.gitbook.com/content/uys4bnfAs7Oe2yWUUh3p/blobs/lhwZ1vCDZI9gDmQqLBQz/group_import.png" alt="Add groups from LDAP"></div>
 
-<a href="https://help.glpi-project.org/glpi-12/setup/authentication/ldap.md" class="button secondary">Ir a Configuración LDAP</a>
+<a href="../../setup/authentication/ldap.md" class="button secondary">Ir a Configuración LDAP</a>
 
 ***
 
@@ -117,7 +117,7 @@ La pestaña Elementos utilizados enumera los elementos para los cuales el campo 
 
 La pestaña Elementos administrados lista los elementos para los cuales el campo *Grupo técnico* corresponde al grupo actual. La búsqueda se puede ampliar a los subgrupos, así como a los miembros del grupo (campo *Gerente técnico* del elemento).
 
-<a href="https://help.glpi-project.org/glpi-12/tabs/common_fields/group_in_charge.md" class="button secondary">Ir al Grupo a cargo</a>
+<a href="../../tabs/common_fields/group_in_charge.md" class="button secondary">Ir al Grupo a cargo</a>
 
 ***
 
@@ -131,7 +131,7 @@ Esta pestaña solo aparece si se otorga la autorización "Actualización de aute
 
 En esta pestaña puede forzar o no el uso de 2FA para un grupo específico
 
-<a href="https://help.glpi-project.org/glpi-12/manage-my-preferences/manage-my-preferences.md#two-factor-authentication-2fa-tab" class="button secondary">Ir a 2FA</a>
+<a href="../../manage-my-preferences/manage-my-preferences.md#two-factor-authentication-2fa-tab" class="button secondary">Ir a 2FA</a>
 
 ***
 
@@ -153,7 +153,7 @@ Esta pestaña permite agregar un usuario a este grupo definiendo si el usuario a
 
 Enumera todos los tickets creados por el grupo o asignados a este. Si un miembro del grupo crea un ticket pero el solicitante no es explícitamente el grupo en sí, el ticket no aparecerá aquí. Seleccionar "Mostrar todo" despliega todos los tickets creados o asignados y te redirige a **`Assistance`** > **`Tickets`**.
 
-<a href="https://help.glpi-project.org/glpi-12/assistance/tickets.md" class="button secondary">Ir a Tickets</a>
+<a href="../../assistance/tickets.md" class="button secondary">Ir a Tickets</a>
 
 ***
 
@@ -161,7 +161,7 @@ Enumera todos los tickets creados por el grupo o asignados a este. Si un miembro
 
 Tickets hace referencia a todos los tickets creados por el grupo.
 
-<a href="https://help.glpi-project.org/glpi-12/assistance/tickets.md" class="button secondary">Ir a Tickets</a>
+<a href="../../assistance/tickets.md" class="button secondary">Ir a Tickets</a>
 
 ***
 
@@ -169,7 +169,7 @@ Tickets hace referencia a todos los tickets creados por el grupo.
 
 Problemas hace referencia a todos los problemas creados y asignados al grupo.
 
-<a href="https://help.glpi-project.org/glpi-12/assistance/problems.md" class="button secondary">Ir a Problemas</a>
+<a href="../../assistance/problems.md" class="button secondary">Ir a Problemas</a>
 
 ***
 

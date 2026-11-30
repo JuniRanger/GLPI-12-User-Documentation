@@ -1,4 +1,4 @@
-> Para ver el índice completo de la documentación, consulte [llms.txt](https://help.glpi-project.org/llms.txt). Las versiones en Markdown de las páginas de documentación están disponibles agregando `.md` a las URL de las páginas; esta página está disponible como [Markdown](https://help.glpi-project.org/glpi-12/assets/network-equipments.md). Los agentes también pueden buscar y leer esta documentación a través de su [servidor MCP](https://help.glpi-project.org/~gitbook/mcp).
+> Para ver el índice completo de la documentación, consulte [llms.txt](https://help.glpi-project.org/llms.txt). Las versiones en Markdown de las páginas de documentación están disponibles agregando `.md` a las URL de las páginas; esta página está disponible como [Markdown](network-equipments.md). Los agentes también pueden buscar y leer esta documentación a través de su [servidor MCP](https://help.glpi-project.org/~gitbook/mcp).
 
 # Equipos de red
 
@@ -20,24 +20,24 @@ La pestaña de dispositivo de red incluye información básica sobre el material
 ![module assets - Network device](https://304570660-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fuys4bnfAs7Oe2yWUUh3p%2Fuploads%2Fgit-blob-04fee5c625085be31a71ede6190462923f18f19d%2Fnetwork-equipment.png?alt=media)
 
 * Nombre
-* [Posición en el centro de datos](https://help.glpi-project.org/glpi-12/tabs/common_fields/data_center_position.md)
-* [Ubicación](https://help.glpi-project.org/glpi-12/tabs/common_fields/location.md)
-* [Técnico a cargo](https://help.glpi-project.org/glpi-12/tabs/common_fields/technician_in_charge.md)
-* [Grupo a cargo](https://help.glpi-project.org/glpi-12/tabs/common_fields/group_in_charge.md)
-* [Número de nombre de usuario alternativo](https://help.glpi-project.org/glpi-12/tabs/common_fields/alternate_username.md)
-* [Nombre de usuario alternativo](https://help.glpi-project.org/glpi-12/tabs/common_fields/alternate_user.md)
-* [Usuario](https://help.glpi-project.org/glpi-12/tabs/common_fields/user.md)
-* [Grupo](https://help.glpi-project.org/glpi-12/tabs/common_fields/group.md)
-* [Comentarios](https://help.glpi-project.org/glpi-12/tabs/common_fields/comments.md)
-* [Estado](https://help.glpi-project.org/glpi-12/tabs/common_fields/status.md)
-* [Tipo de equipo de red](https://help.glpi-project.org/glpi-12/tabs/common_fields/asset_type.md)
-* [Fabricante](https://help.glpi-project.org/glpi-12/tabs/common_fields/manufacturer.md)
-* [Modelo](https://help.glpi-project.org/glpi-12/tabs/common_fields/model.md)
-* [Número de serie](https://help.glpi-project.org/glpi-12/tabs/common_fields/serial_number.md)
-* [Número de inventario](https://help.glpi-project.org/glpi-12/tabs/common_fields/inventory_number.md)
-* [Red](https://help.glpi-project.org/glpi-12/tabs/common_fields/network.md)
-* [UUID](https://help.glpi-project.org/glpi-12/tabs/common_fields/uuid.md)
-* [Actualizar origen](https://help.glpi-project.org/glpi-12/tabs/common_fields/update_source.md)
+* [Posición en el centro de datos](../tabs/common_fields/data_center_position.md)
+* [Ubicación](../tabs/common_fields/location.md)
+* [Técnico a cargo](../tabs/common_fields/technician_in_charge.md)
+* [Grupo a cargo](../tabs/common_fields/group_in_charge.md)
+* [Número de nombre de usuario alternativo](../tabs/common_fields/alternate_username.md)
+* [Nombre de usuario alternativo](../tabs/common_fields/alternate_user.md)
+* [Usuario](../tabs/common_fields/user.md)
+* [Grupo](../tabs/common_fields/group.md)
+* [Comentarios](../tabs/common_fields/comments.md)
+* [Estado](../tabs/common_fields/status.md)
+* [Tipo de equipo de red](../tabs/common_fields/asset_type.md)
+* [Fabricante](../tabs/common_fields/manufacturer.md)
+* [Modelo](../tabs/common_fields/model.md)
+* [Número de serie](../tabs/common_fields/serial_number.md)
+* [Número de inventario](../tabs/common_fields/inventory_number.md)
+* [Red](../tabs/common_fields/network.md)
+* [UUID](../tabs/common_fields/uuid.md)
+* [Actualizar origen](../tabs/common_fields/update_source.md)
 
 Si su computadora ha sido inventariada por el inventario automático, puede encontrar información sobre el [GLPI Agent](https://glpi-agent.readthedocs.io/en/latest/)
 
@@ -56,7 +56,7 @@ Si su computadora ha sido inventariada por el inventario automático, puede enco
 
 El análisis de impacto permite elaborar un diagrama de infraestructura que muestra las dependencias y los impactos en caso de pérdida de equipos. Este se puede guardar y exportar.
 
-<a href="https://help.glpi-project.org/glpi-12/tabs/impact_analysis.md" class="button secondary">Ir a Análisis de impacto</a>
+<a href="../../tabs/impact_analysis.md" class="button secondary">Ir a Análisis de impacto</a>
 
 ***
 
@@ -77,7 +77,7 @@ Sistemas operativos incluye información sobre el SO de su máquina:
 * ID de host
 * Fecha de instalación
 
-<a href="https://help.glpi-project.org/glpi-12/tabs/operating_systems.md" class="button secondary">Ir a Sistemas operativos</a>
+<a href="../../tabs/operating_systems.md" class="button secondary">Ir a Sistemas operativos</a>
 
 ***
 
@@ -89,7 +89,7 @@ Es posible instalar (en el sentido lógico) software en un dispositivo de forma 
 
 Para agregar nuevo software a la lista de aplicaciones, debe ir a la pestaña **`Assets`** *>* **`Software`**, la cual será visible desde la pestaña de software de los distintos elementos de la base instalada.
 
-<a href="https://help.glpi-project.org/glpi-12/assets/softwares.md" class="button secondary">Ir a Software</a>
+<a href="../../assets/softwares.md" class="button secondary">Ir a Software</a>
 
 ***
 
@@ -118,7 +118,7 @@ Cada elemento tiene su [propia información](broken://pages/f806eccada9e25843aa6
 
 Puede agregar líneas telefónicas creadas en Líneas
 
-<a href="https://help.glpi-project.org/glpi-12/management/lines.md" class="button secondary">Ir a Líneas</a>
+<a href="../../management/lines.md" class="button secondary">Ir a Líneas</a>
 
 ***
 
@@ -136,7 +136,7 @@ Resume todos los volúmenes presentes (disco duro, DVD), así como las particion
 * Porcentaje libre
 * Cifrado (si el disco está cifrado, se mostrará un candado)
 
-<a href="https://help.glpi-project.org/glpi-12/tabs/volume.md" class="button secondary">Ir a Volúmenes</a>
+<a href="../../tabs/volume.md" class="button secondary">Ir a Volúmenes</a>
 
 ***
 
@@ -158,7 +158,7 @@ Esta pestaña permite administrar los puertos de red conectados a un equipo. La 
 * Conexión
 * Eliminado
 
-<a href="https://help.glpi-project.org/glpi-12/assets/tabs/network-ports.md" class="button secondary">Ir a Puertos de red</a>
+<a href="../../assets/tabs/network-ports.md" class="button secondary">Ir a Puertos de red</a>
 
 ***
 
@@ -172,7 +172,7 @@ Los campos visibles son:
 * Direcciones IP
 * Redes IP
 
-<a href="https://help.glpi-project.org/glpi-12/assets/tabs/network_name.md" class="button secondary">Ir a Nombre de red</a>
+<a href="../../assets/tabs/network_name.md" class="button secondary">Ir a Nombre de red</a>
 
 ***
 
@@ -180,9 +180,9 @@ Los campos visibles son:
 
 Los sockets son la lista de sockets físicos presentes en el hardware. Estos sockets pueden ser Ethernet, USB, HDMI, etc. Esta información no puede ser devuelta por el inventario automático, por lo que debe agregarla manualmente.
 
-Permite vincular el hardware mediante cables. El socket también está vinculado al objeto [cables](https://help.glpi-project.org/glpi-12/assets/cables.md)
+Permite vincular el hardware mediante cables. El socket también está vinculado al objeto [cables](cables.md)
 
-<a href="https://help.glpi-project.org/glpi-12/tabs/sockets.md" class="button secondary">Ir a Sockets</a>
+<a href="../../tabs/sockets.md" class="button secondary">Ir a Sockets</a>
 
 ***
 
@@ -190,7 +190,7 @@ Permite vincular el hardware mediante cables. El socket también está vinculado
 
 Gestión de información financiera y administrativa, esta información es visible en la pestaña "Gestión" en el formulario de la computadora.
 
-<a href="https://help.glpi-project.org/glpi-12/tabs/management.md" class="button secondary">Ir a Información financiera y administrativa</a>
+<a href="../../tabs/management.md" class="button secondary">Ir a Información financiera y administrativa</a>
 
 ***
 
@@ -205,9 +205,9 @@ La gestión de contratos permite:
 * anticipar y dar seguimiento a la renovación de contratos.
 * Documentos
 
-La pestaña [documento](https://help.glpi-project.org/glpi-12/management/documents.md) permite vincular diferentes tipos de archivos a un material (PDF, txt, png, etc.). Puede adjuntar un documento ya cargado en GLPI o agregar uno nuevo directamente desde esta pestaña.
+La pestaña [documento](../management/documents.md) permite vincular diferentes tipos de archivos a un material (PDF, txt, png, etc.). Puede adjuntar un documento ya cargado en GLPI o agregar uno nuevo directamente desde esta pestaña.
 
-<a href="https://help.glpi-project.org/glpi-12/tabs/contracts-1.md" class="button secondary">Ir a Contactos</a>
+<a href="../../tabs/contracts-1.md" class="button secondary">Ir a Contactos</a>
 
 ***
 
@@ -215,7 +215,7 @@ La pestaña [documento](https://help.glpi-project.org/glpi-12/management/documen
 
 La pestaña de documentos permite vincular diferentes tipos de archivos a un material (PDF, txt, png, etc.). Puede adjuntar un documento ya cargado en GLPI o agregar uno nuevo directamente desde esta pestaña.
 
-<a href="https://help.glpi-project.org/glpi-12/tabs/documents.md" class="button secondary">Ir a Documentos</a>
+<a href="../../tabs/documents.md" class="button secondary">Ir a Documentos</a>
 
 ***
 
@@ -223,7 +223,7 @@ La pestaña de documentos permite vincular diferentes tipos de archivos a un mat
 
 Muestra una lista de todos los artículos de la base de conocimiento relacionados con el material.
 
-<a href="https://help.glpi-project.org/glpi-12/tabs/knowledgebase.md" class="button secondary">Ir a Base de conocimiento</a>
+<a href="../../tabs/knowledgebase.md" class="button secondary">Ir a Base de conocimiento</a>
 
 ***
 
@@ -231,7 +231,7 @@ Muestra una lista de todos los artículos de la base de conocimiento relacionado
 
 Ver todos los Tickets vinculados a la computadora
 
-<a href="https://help.glpi-project.org/glpi-12/tabs/tickets-list.md" class="button secondary">Ir a Tickets</a>
+<a href="../../tabs/tickets-list.md" class="button secondary">Ir a Tickets</a>
 
 ***
 
@@ -239,7 +239,7 @@ Ver todos los Tickets vinculados a la computadora
 
 Esta pestaña se refiere a todos los problemas relacionados con hardware. Los problemas también se pueden vincular a tickets, proyectos, etc. Esto le permite tener un escenario completo cuando sea necesario.
 
-<a href="https://help.glpi-project.org/glpi-12/tabs/problems.md" class="button secondary">Ir a Problemas</a>
+<a href="../../tabs/problems.md" class="button secondary">Ir a Problemas</a>
 
 ***
 
@@ -247,7 +247,7 @@ Esta pestaña se refiere a todos los problemas relacionados con hardware. Los pr
 
 Cambios enumera todos los cambios relacionados con un material. Desde esta pestaña, no puede vincular un cambio directamente, puede hacerlo desde **`Assistance`** > **`Changes`** > **`Items`**. Puede crear un nuevo cambio desde esta página, el cual se vinculará al material que haya seleccionado.
 
-<a href="https://help.glpi-project.org/glpi-12/tabs/changes.md" class="button secondary">Ir a Cambios</a>
+<a href="../../tabs/changes.md" class="button secondary">Ir a Cambios</a>
 
 ***
 
@@ -255,7 +255,7 @@ Cambios enumera todos los cambios relacionados con un material. Desde esta pesta
 
 Esta pestaña enumera todos los proyectos vinculados al software. Aquí solo puede agregar un proyecto que ya exista. Para crear uno nuevo.
 
-<a href="https://help.glpi-project.org/glpi-12/tools/projects.md" class="button secondary">Ir a Proyectos</a>
+<a href="../../tools/projects.md" class="button secondary">Ir a Proyectos</a>
 
 ***
 
@@ -263,7 +263,7 @@ Esta pestaña enumera todos los proyectos vinculados al software. Aquí solo pue
 
 Los enlaces ofrecen varias posibilidades. Envía el archivo del objeto GLPI a otra URL de tu elección o genera un archivo RDP, por ejemplo.
 
-<a href="https://help.glpi-project.org/glpi-12/assets/tabs/links.md" class="button secondary">Ir a Enlaces</a>
+<a href="../../assets/tabs/links.md" class="button secondary">Ir a Enlaces</a>
 
 ***
 
@@ -271,7 +271,7 @@ Los enlaces ofrecen varias posibilidades. Envía el archivo del objeto GLPI a ot
 
 Los bloqueos se utilizan para evitar que un campo se modifique cuando se carga el inventario. Puedes bloquear o desbloquear los campos que desees en un objeto GLPI.
 
-<a href="https://help.glpi-project.org/glpi-12/assets/tabs/locks.md" class="button secondary">Ir a Bloqueos</a>
+<a href="../../assets/tabs/locks.md" class="button secondary">Ir a Bloqueos</a>
 
 ***
 
@@ -287,7 +287,7 @@ La nota te permite agregar texto enriquecido y adjuntar un documento.
 
 La pestaña de reserva te permite reservar equipos, ver el programa de reservas o cancelar la posibilidad de reservar este equipo. De forma predeterminada, los equipos no se pueden reservar; primero debes autorizar esta acción manualmente.
 
-<a href="https://help.glpi-project.org/glpi-12/tools/reservations.md" class="button secondary">Ir a Reservas</a>
+<a href="../../tools/reservations.md" class="button secondary">Ir a Reservas</a>
 
 ***
 
@@ -295,7 +295,7 @@ La pestaña de reserva te permite reservar equipos, ver el programa de reservas 
 
 Vincule un certificado a su registro. Puede administrar los certificados en **`Management`** > **`Certificates`**
 
-<a href="https://help.glpi-project.org/glpi-12/management/certificates.md" class="button secondary">Ir a Certificados</a>
+<a href="../../management/certificates.md" class="button secondary">Ir a Certificados</a>
 
 ***
 
@@ -303,7 +303,7 @@ Vincule un certificado a su registro. Puede administrar los certificados en **`M
 
 Puede adjuntar Dominios a su equipo. Los dominios también están vinculados a otros objetos, como registros, Problemas, etc.
 
-<a href="https://help.glpi-project.org/glpi-12/management/domains.md" class="button secondary">Ir a Dominios</a>
+<a href="../../management/domains.md" class="button secondary">Ir a Dominios</a>
 
 ***
 
@@ -311,7 +311,7 @@ Puede adjuntar Dominios a su equipo. Los dominios también están vinculados a o
 
 Las aplicaciones incluyen todas las aplicaciones de negocio administradas dentro de GLPI. Se pueden vincular a otro objeto de GLPI (computadora, aplicación, etc.) así como a otra aplicación.
 
-<a href="https://help.glpi-project.org/glpi-12/management/appliance.md" class="button secondary">Ir a Aplicaciones</a>
+<a href="../../management/appliance.md" class="button secondary">Ir a Aplicaciones</a>
 
 ***
 

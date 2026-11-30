@@ -1,4 +1,4 @@
-> Para ver el índice completo de la documentación, consulte [llms.txt](https://help.glpi-project.org/llms.txt). Las versiones en Markdown de las páginas de documentación están disponibles agregando `.md` a las URL de las páginas; esta página está disponible como [Markdown](https://help.glpi-project.org/glpi-12/overview/status.md). Los agentes también pueden buscar y leer esta documentación a través de su [servidor MCP](https://help.glpi-project.org/~gitbook/mcp).
+> Para ver el índice completo de la documentación, consulte [llms.txt](https://help.glpi-project.org/llms.txt). Las versiones en Markdown de las páginas de documentación están disponibles agregando `.md` a las URL de las páginas; esta página está disponible como [Markdown](status.md). Los agentes también pueden buscar y leer esta documentación a través de su [servidor MCP](https://help.glpi-project.org/~gitbook/mcp).
 
 # Estado
 
@@ -14,7 +14,7 @@ Cambiar el estado de un activo se puede hacer desde el formulario del activo o m
 
 ## Reporte
 
-Un [report](https://help.glpi-project.org/glpi-12/tools/reports.md) puede mostrar un resumen de los estados ordenados por tipos de Activos. La [global inventory search](https://help.glpi-project.org/glpi-12/assets/global.md) permite consultar elementos del inventario por estado.
+Un [report](../tools/reports.md) puede mostrar un resumen de los estados ordenados por tipos de Activos. La [global inventory search](../assets/global.md) permite consultar elementos del inventario por estado.
 
 
 ---

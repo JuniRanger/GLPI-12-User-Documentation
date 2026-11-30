@@ -1,5 +1,3 @@
-[Para ver el índice completo de la documentación, consulte ](llms.txthttps://help.glpi-project.org/llms.txt)[. Las versiones Markdown de las páginas de documentación están disponibles añadiendo ]( a las URL de la página; esta página está disponible como https://help.glpi-project.org/glpi-12/tabs/notes.mdMarkdown)[](. Los agentes también pueden buscar y leer esta documentación a través de https://help.glpi-project.org/~gitbook/mcpServidor MCP)`.md`> .
-
 # Notas
 
 El *Notas* El campo de texto permite almacenar información adicional de forma gratuita. Las notas se muestran en el orden de su creación. También puede añadir un documento.

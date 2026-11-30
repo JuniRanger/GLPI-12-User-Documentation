@@ -1,11 +1,11 @@
-> Para ver el índice completo de la documentación, consulte [llms.txt](https://help.glpi-project.org/llms.txt). Las versiones en Markdown de las páginas de documentación están disponibles agregando `.md` a las URL de las páginas; esta página está disponible como [Markdown](https://help.glpi-project.org/glpi-12/administration/users/tabs/authorizations.md). Los agentes también pueden buscar y leer esta documentación a través de su [servidor MCP](https://help.glpi-project.org/~gitbook/mcp).
+> Para ver el índice completo de la documentación, consulte [llms.txt](https://help.glpi-project.org/llms.txt). Las versiones en Markdown de las páginas de documentación están disponibles agregando `.md` a las URL de las páginas; esta página está disponible como [Markdown](authorizations.md). Los agentes también pueden buscar y leer esta documentación a través de su [servidor MCP](https://help.glpi-project.org/~gitbook/mcp).
 
 # Autorizaciones
 
 Las autorizaciones corresponden a los derechos y permisos asignados a usuarios o grupos para acceder a diferentes funciones o módulos. Le permiten definir con precisión quién puede ver, crear, modificar o eliminar datos (ticket, activos, presupuestos, etc.). Las autorizaciones se gestionan a través de perfiles y garantizan la seguridad, la confidencialidad y la distribución adecuada de las responsabilidades en la gestión del entorno GLPI.
 
 !!! info
-    Para obtener detalles sobre la autorización, vaya a [perfiles](https://help.glpi-project.org/glpi-12/administration/profiles/profiles.md)
+    Para obtener detalles sobre la autorización, vaya a [perfiles](../../profiles/profiles.md)
 
 ![Authorization - Global view](https://content.gitbook.com/content/uys4bnfAs7Oe2yWUUh3p/blobs/8nydM1GqnlkG32mQrnRJ/authorization_global_view.png)
 

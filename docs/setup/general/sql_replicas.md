@@ -1,10 +1,8 @@
-[Para ver el índice completo de la documentación, consulte ](llms.txthttps://help.glpi-project.org/llms.txt)[. Las versiones Markdown de las páginas de documentación están disponibles añadiendo ]( a las URL de la página; esta página está disponible como https://help.glpi-project.org/glpi-12/setup/general/sql_replicas.mdMarkdown)[](. Los agentes también pueden buscar y leer esta documentación a través de https://help.glpi-project.org/~gitbook/mcpServidor MCP)`.md`> .
-
 # Réplicas SQL
 
 GLPI puede configurarse para utilizar bases de datos de réplica en algunos casos, con el fin de mejorar el rendimiento.
 
-Esta pestaña solo es visible si la opción ha sido habilitada en [pestaña del sistema](https://help.glpi-project.org/glpi-12/setup/general/system.md).
+Esta pestaña solo es visible si la opción ha sido habilitada en [pestaña del sistema](system.md).
 
 ![View SQL Replication](https://content.gitbook.com/content/uys4bnfAs7Oe2yWUUh3p/blobs/11MDWjc06ujfyXvtbT17/replication_sql.png)
 

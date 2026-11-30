@@ -1,4 +1,4 @@
-> Para ver el índice completo de la documentación, consulte [llms.txt](https://help.glpi-project.org/llms.txt). Las versiones en Markdown de las páginas de documentación están disponibles agregando `.md` a las URL de las páginas; esta página está disponible como [Markdown](https://help.glpi-project.org/glpi-12/welcome-to-glpi-12/interfaces.md). Los agentes también pueden buscar y leer esta documentación a través de su [servidor MCP](https://help.glpi-project.org/~gitbook/mcp).
+> Para ver el índice completo de la documentación, consulte [llms.txt](https://help.glpi-project.org/llms.txt). Las versiones en Markdown de las páginas de documentación están disponibles agregando `.md` a las URL de las páginas; esta página está disponible como [Markdown](interfaces.md). Los agentes también pueden buscar y leer esta documentación a través de su [servidor MCP](https://help.glpi-project.org/~gitbook/mcp).
 
 # Tipos de interfaces
 
@@ -31,7 +31,7 @@ Está dividida en 5 vistas:
 
   > Propone el contenido de las fuentes RSS definidas. Las fuentes RSS se administran desde el menú **`Tools`** > **`RSS Feeds`**.
   >
-  > <a href="https://help.glpi-project.org/glpi-12/tools/rssfeed.md" class="button secondary" data-icon="wireless">Ir a la fuente RSS</a>
+  > <a href="../../tools/rssfeed.md" class="button secondary" data-icon="wireless">Ir a la fuente RSS</a>
 
 !!! info
     Para las vistas Personal y de grupo, solo se muestran las tablas con información.

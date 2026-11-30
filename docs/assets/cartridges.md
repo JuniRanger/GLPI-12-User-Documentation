@@ -1,4 +1,4 @@
-> Para ver el índice completo de la documentación, consulte [llms.txt](https://help.glpi-project.org/llms.txt). Las versiones en Markdown de las páginas de documentación están disponibles agregando `.md` a las URL de las páginas; esta página está disponible como [Markdown](https://help.glpi-project.org/glpi-12/assets/cartridges.md). Los agentes también pueden buscar y leer esta documentación a través de su [servidor MCP](https://help.glpi-project.org/~gitbook/mcp).
+> Para ver el índice completo de la documentación, consulte [llms.txt](https://help.glpi-project.org/llms.txt). Las versiones en Markdown de las páginas de documentación están disponibles agregando `.md` a las URL de las páginas; esta página está disponible como [Markdown](cartridges.md). Los agentes también pueden buscar y leer esta documentación a través de su [servidor MCP](https://help.glpi-project.org/~gitbook/mcp).
 
 # Cartuchos
 
@@ -9,16 +9,16 @@ Esta funcionalidad del módulo `Asset` permite crear modelos de cartuchos y sus 
 En un formulario de cartucho, está disponible la siguiente información:
 
 * Nombre
-* [Ubicación](https://help.glpi-project.org/glpi-12/tabs/common_fields/location.md)
-* [Tipo de cartucho](https://help.glpi-project.org/glpi-12/tabs/common_fields/asset_type.md)
-* [Referencia](https://help.glpi-project.org/glpi-12/tabs/common_fields/reference.md)
-* [Técnico a cargo](https://help.glpi-project.org/glpi-12/tabs/common_fields/technician_in_charge.md)
-* [Fabricante](https://help.glpi-project.org/glpi-12/tabs/common_fields/manufacturer.md)
-* [Grupo a cargo](https://help.glpi-project.org/glpi-12/tabs/common_fields/group_in_charge.md)
-* [Comentarios](https://help.glpi-project.org/glpi-12/tabs/common_fields/comments.md)
-* [Umbral de alerta](https://help.glpi-project.org/glpi-12/tabs/common_fields/alert_threshold.md)
-* [Stock objetivo](https://help.glpi-project.org/glpi-12/tabs/common_fields/stock_target.md)
-* [Imágenes](https://help.glpi-project.org/glpi-12/tabs/common_fields/pictures.md)
+* [Ubicación](../tabs/common_fields/location.md)
+* [Tipo de cartucho](../tabs/common_fields/asset_type.md)
+* [Referencia](../tabs/common_fields/reference.md)
+* [Técnico a cargo](../tabs/common_fields/technician_in_charge.md)
+* [Fabricante](../tabs/common_fields/manufacturer.md)
+* [Grupo a cargo](../tabs/common_fields/group_in_charge.md)
+* [Comentarios](../tabs/common_fields/comments.md)
+* [Umbral de alerta](../tabs/common_fields/alert_threshold.md)
+* [Stock objetivo](../tabs/common_fields/stock_target.md)
+* [Imágenes](../tabs/common_fields/pictures.md)
 
 ***
 
@@ -26,7 +26,7 @@ En un formulario de cartucho, está disponible la siguiente información:
 
 Los cartuchos permiten agregar tantos cartuchos como sea necesario según el modelo. También es posible agregar varios cartuchos a la vez.
 
-<a href="https://help.glpi-project.org/glpi-12/assets/cartridges.md" class="button secondary">Ir a Cartuchos</a>
+<a href="../../assets/cartridges.md" class="button secondary">Ir a Cartuchos</a>
 
 ***
 
@@ -34,7 +34,7 @@ Los cartuchos permiten agregar tantos cartuchos como sea necesario según el mod
 
 El modelo de impresora permite compartir cartuchos entre varios modelos de impresora compatibles
 
-<a href="https://help.glpi-project.org/glpi-12/tabs/printer_models.md" class="button secondary">Ir a Modelo de impresora</a>
+<a href="../../tabs/printer_models.md" class="button secondary">Ir a Modelo de impresora</a>
 
 ***
 
@@ -42,7 +42,7 @@ El modelo de impresora permite compartir cartuchos entre varios modelos de impre
 
 Gestión de información financiera y administrativa, esta información es visible en la pestaña "Gestión" del formulario de la computadora.
 
-<a href="https://help.glpi-project.org/glpi-12/tabs/management.md" class="button secondary">Ir a Información financiera y administrativa</a>
+<a href="../../tabs/management.md" class="button secondary">Ir a Información financiera y administrativa</a>
 
 ***
 
@@ -50,7 +50,7 @@ Gestión de información financiera y administrativa, esta información es visib
 
 La pestaña de documentos le permite vincular diferentes tipos de archivos a un material (PDF, txt, png, etc.). Puede adjuntar un documento ya cargado en GLPI o agregar uno nuevo directamente desde esta pestaña.
 
-<a href="https://help.glpi-project.org/glpi-12/tabs/documents.md" class="button secondary">Ir a Documentos</a>
+<a href="../../tabs/documents.md" class="button secondary">Ir a Documentos</a>
 
 ***
 
@@ -58,7 +58,7 @@ La pestaña de documentos le permite vincular diferentes tipos de archivos a un 
 
 Los enlaces ofrecen varias posibilidades. Enviar el archivo de objeto de GLPI a otra URL de su elección, o generar un archivo RDP, por ejemplo.
 
-<a href="https://help.glpi-project.org/glpi-12/assets/tabs/links.md" class="button secondary">Ir a Enlaces</a>
+<a href="../../assets/tabs/links.md" class="button secondary">Ir a Enlaces</a>
 
 ***
 

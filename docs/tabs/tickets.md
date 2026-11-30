@@ -1,5 +1,4 @@
-[Para ver el índice completo de la documentación, consulte ](llms.txthttps://help.glpi-project.org/llms.txt)[. Las versiones Markdown de las páginas de documentación están disponibles añadiendo ]( a las URL de la página; esta página está disponible como https://help.glpi-project.org/glpi-12/tabs/tickets.mdMarkdown)[](. Los agentes también pueden buscar y leer esta documentación a través de https://help.glpi-project.org/~gitbook/mcpServidor MCP)`.md`> .
-<a href="https://help.glpi-project.org/glpi-12/assistance/tickets.md" class="button secondary">Tickets
+<a href="../../assistance/tickets.md" class="button secondary">Tickets
 
 No se puede agregar un nuevo ticket aquí, solo se puede agregar un ticket existente.
 

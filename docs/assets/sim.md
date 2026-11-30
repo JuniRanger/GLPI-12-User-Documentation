@@ -1,4 +1,4 @@
-> Para ver el índice completo de la documentación, consulte [llms.txt](https://help.glpi-project.org/llms.txt). Las versiones en Markdown de las páginas de documentación están disponibles agregando `.md` a las URL de las páginas; esta página está disponible como [Markdown](https://help.glpi-project.org/glpi-12/assets/sim.md). Los agentes también pueden buscar y leer esta documentación a través de su [servidor MCP](https://help.glpi-project.org/~gitbook/mcp).
+> Para ver el índice completo de la documentación, consulte [llms.txt](https://help.glpi-project.org/llms.txt). Las versiones en Markdown de las páginas de documentación están disponibles agregando `.md` a las URL de las páginas; esta página está disponible como [Markdown](sim.md). Los agentes también pueden buscar y leer esta documentación a través de su [servidor MCP](https://help.glpi-project.org/~gitbook/mcp).
 
 # SIM
 
@@ -17,15 +17,15 @@ En un formulario de visualización, está disponible la siguiente información:
 * Código PIN2
 * Código PUK
 * Código PUK2
-* [Línea](https://help.glpi-project.org/glpi-12/management/lines.md)
+* [Línea](../management/lines.md)
 * Número de identificación del abonado móvil (MSIN son los últimos 8 o 10 dígitos del IMSI)
-* [Número de serie](https://help.glpi-project.org/glpi-12/tabs/common_fields/serial_number.md)
-* [Número de inventario](https://help.glpi-project.org/glpi-12/tabs/common_fields/inventory_number.md)
-* [Ubicación](https://help.glpi-project.org/glpi-12/tabs/common_fields/location.md)
-* [Estado](https://help.glpi-project.org/glpi-12/tabs/common_fields/status.md)
-* [Usuario](https://help.glpi-project.org/glpi-12/tabs/common_fields/user.md)
-* [Grupo](https://help.glpi-project.org/glpi-12/tabs/common_fields/group.md)
-* [Comentarios](https://help.glpi-project.org/glpi-12/tabs/common_fields/comments.md)
+* [Número de serie](../tabs/common_fields/serial_number.md)
+* [Número de inventario](../tabs/common_fields/inventory_number.md)
+* [Ubicación](../tabs/common_fields/location.md)
+* [Estado](../tabs/common_fields/status.md)
+* [Usuario](../tabs/common_fields/user.md)
+* [Grupo](../tabs/common_fields/group.md)
+* [Comentarios](../tabs/common_fields/comments.md)
 
 ***
 
@@ -33,7 +33,7 @@ En un formulario de visualización, está disponible la siguiente información:
 
 Gestión de la información financiera y administrativa, esta información es visible en la pestaña "Gestión" en el formulario de la computadora.
 
-<a href="https://help.glpi-project.org/glpi-12/tabs/management.md" class="button secondary">Ir a Información financiera y administrativa</a>
+<a href="../../tabs/management.md" class="button secondary">Ir a Información financiera y administrativa</a>
 
 ***
 
@@ -41,7 +41,7 @@ Gestión de la información financiera y administrativa, esta información es vi
 
 La pestaña de documentos le permite vincular diferentes tipos de archivos a un material (PDF, txt, png, etc.). Puede adjuntar un documento ya cargado en GLPI o agregar uno nuevo directamente desde esta pestaña.
 
-<a href="https://help.glpi-project.org/glpi-12/tabs/documents.md" class="button secondary">Ir a Documentos</a>
+<a href="../../tabs/documents.md" class="button secondary">Ir a Documentos</a>
 
 ***
 
@@ -49,7 +49,7 @@ La pestaña de documentos le permite vincular diferentes tipos de archivos a un 
 
 Los bloqueos se utilizan para evitar que un campo sea modificado cuando se carga el inventario. Puede bloquear/desbloquear los campos que desee en un objeto de GLPI.
 
-<a href="https://help.glpi-project.org/glpi-12/assets/tabs/locks.md" class="button secondary">Ir a Bloqueos</a>
+<a href="../../assets/tabs/locks.md" class="button secondary">Ir a Bloqueos</a>
 
 ***
 
@@ -64,9 +64,9 @@ La gestión de contratos permite:
 * anticipar y dar seguimiento a la renovación de contratos.
 * Documentos
 
-La pestaña [documento](https://help.glpi-project.org/glpi-12/management/documents.md) permite vincular diferentes tipos de archivos a un material (PDF, txt, png, etc.). Puede adjuntar un documento ya cargado en GLPI o agregar uno nuevo directamente desde esta pestaña.
+La pestaña [documento](../management/documents.md) permite vincular diferentes tipos de archivos a un material (PDF, txt, png, etc.). Puede adjuntar un documento ya cargado en GLPI o agregar uno nuevo directamente desde esta pestaña.
 
-<a href="https://help.glpi-project.org/glpi-12/tabs/contracts-1.md" class="button secondary">Ir a Contactos</a>
+<a href="../../tabs/contracts-1.md" class="button secondary">Ir a Contactos</a>
 
 ***
 

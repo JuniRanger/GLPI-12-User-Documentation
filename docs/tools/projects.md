@@ -1,8 +1,6 @@
-[Para ver el índice completo de la documentación, consulte ](llms.txthttps://help.glpi-project.org/llms.txt)[. Las versiones Markdown de las páginas de documentación están disponibles añadiendo ]( a las URL de la página; esta página está disponible como https://help.glpi-project.org/glpi-12/tools/projects.mdMarkdown)[](. Los agentes también pueden buscar y leer esta documentación a través de https://help.glpi-project.org/~gitbook/mcpServidor MCP)`.md`> .
-
 # Proyectos
 
-La gestión de proyectos en GLPI permite seguir completamente el progreso de un proyecto, creando tareas y formando equipos; los proyectos pueden vincularse opcionalmente a [cambio](https://help.glpi-project.org/glpi-12/assistance/changes.md).
+La gestión de proyectos en GLPI permite seguir completamente el progreso de un proyecto, creando tareas y formando equipos; los proyectos pueden vincularse opcionalmente a [cambio](../assistance/changes.md).
 
 <figure><img src="https://304570660-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fuys4bnfAs7Oe2yWUUh3p%2Fuploads%2Fgit-blob-2ad64f983a86baf5581917be6549d8ae2c8ba9dc%2Fview-projects.png?alt=media" alt=""><figcaption><p>Vista global del proyecto</p></figcaption></figure>
 
@@ -29,7 +27,7 @@ La gestión de proyectos se basa en dos tipos de elementos: proyecto y tarea del
 
 Esta pestaña permite agregar nuevas tareas al proyecto. También muestra las tareas ya definidas, con para cada tarea su nombre, tipo, estado, fechas de inicio y fin planificadas, fechas de inicio y fin reales, porcentaje completado y el nombre de la tarea padre.
 
-<a href="https://help.glpi-project.org/glpi-12/tools/tabs/project-tasks.md" class="button secondary">
+<a href="../../tools/tabs/project-tasks.md" class="button secondary">
 
 </a>Ir a tareas del proyecto## 
 
@@ -57,7 +55,7 @@ Esta pestaña proporciona una interfaz para utilizar el método Kanban.
 
 ![Kanban interface in GLPI](https://304570660-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fuys4bnfAs7Oe2yWUUh3p%2Fuploads%2Fgit-blob-f6349c15bbd8e43180a59b1574337f24ed05481a%2Fkanban.png?alt=media)
 
-<a href="https://help.glpi-project.org/glpi-12/tools/tabs/kanban.md" class="button secondary">Ir a Kanban</a>
+<a href="../../tools/tabs/kanban.md" class="button secondary">Ir a Kanban</a>
 
 ***
 
@@ -65,11 +63,11 @@ Esta pestaña proporciona una interfaz para utilizar el método Kanban.
 
 Los costos se pueden asociar a proyectos; los costos de los tickets asociados a las tareas del proyecto se sumarán a estos costos.
 
-<a href="https://help.glpi-project.org/glpi-12/tabs/cost.md" class="button secondary">Ir a Costos</a>
+<a href="../../tabs/cost.md" class="button secondary">Ir a Costos</a>
 
 ***
 
-<a href="https://help.glpi-project.org/glpi-12/tabs/item.md" class="button secondary">Objetos de ITIL
+<a href="../../tabs/item.md" class="button secondary">Objetos de ITIL
 
 Esta pestaña permite adjuntar objetos de ITIL de GLPI al proyecto: tickets, problemas y cambios. También es posible crear estos objetos directamente desde esta pestaña.
 
@@ -81,7 +79,7 @@ Esta pestaña permite adjuntar objetos de ITIL de GLPI al proyecto: tickets, pro
 
 La pestaña "Documentos" le permite vincular diferentes tipos de archivos a un material (PDF, txt, png, etc.). Puede adjuntar un documento que ya esté en GLPI o añadir uno nuevo directamente desde esta pestaña.
 
-<a href="https://help.glpi-project.org/glpi-12/tabs/documents.md" class="button secondary">Ir a Documentos</a>
+<a href="../../tabs/documents.md" class="button secondary">Ir a Documentos</a>
 
 ***
 
@@ -95,7 +93,7 @@ La gestión de contratos permite:
 * integrar contratos en la gestión financiera de GLPI
 * anticipar y cumplir con la renovación del contrato.
 
-<a href="https://help.glpi-project.org/glpi-12/management/contract.md" class="button secondary">Ir a Contratos</a>
+<a href="../../management/contract.md" class="button secondary">Ir a Contratos</a>
 
 ***
 

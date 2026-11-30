@@ -1,4 +1,3 @@
-[Para ver el índice completo de la documentación, consulte ](llms.txthttps://help.glpi-project.org/llms.txt)[. Las versiones Markdown de las páginas de documentación están disponibles añadiendo ]( a las URL de la página; esta página está disponible como https://help.glpi-project.org/glpi-12/setup/general/system.mdMarkdown)[](. Los agentes también pueden buscar y leer esta documentación a través de https://help.glpi-project.org/~gitbook/mcpServidor MCP)`.md`> .
 ![System configuration](https://content.gitbook.com/content/uys4bnfAs7Oe2yWUUh3p/blobs/kSnhfniZCcKdT2M34DXd/system_general.png)Sistema
 
 Esta pestaña le permite ver un resumen de la información sobre el servidor web, configurar la información del proxy y definir la información de registro que se debe registrar.
@@ -8,10 +7,10 @@ Esta pestaña le permite ver un resumen de la información sobre el servidor web
 
 # 
 
-[](Nivel de registrohttps://help.glpi-project.org/glpi-12/administration/logs.md Cada evento interno de la aplicación se registra en los registros, que son visibles en )Administración > Registros* ****.
+[](Nivel de registro../../../administration/logs.md Cada evento interno de la aplicación se registra en los registros, que son visibles en )Administración > Registros* ****.
 `files/_log`* Registros en archivos (SQL, correo electrónico, acciones automáticas...)** : Es posible registrar ciertos eventos adicionales (SQL, notificaciones, acciones automáticas...) en archivos. Estos archivos están luego disponibles en ** directorio
 * **Número máximo de acciones automáticas (realizadas mediante CLI)** Al configurar acciones automáticas, es posible determinar que se ejecutarán mediante un sistema externo a GLPI (CLI). Por defecto, estas acciones se ejecutan una por una. Es posible aumentar el número de ejecuciones que se inician simultáneamente.
-[](Réplica SQLhttps://help.glpi-project.org/glpi-12/setup/general/sql_replicas.md Permite el uso de una o más bases de datos de réplica. Las réplicas pueden configurarse además en )Réplicas SQL* **** pulsar la tecla Tab después de habilitar esta opción.
+[](Réplica SQL../../../setup/general/sql_replicas.md Permite el uso de una o más bases de datos de réplica. Las réplicas pueden configurarse además en )Réplicas SQL* **** pulsar la tecla Tab después de habilitar esta opción.
 
 `index.php?skipMaintenance=1`**
 
@@ -33,7 +32,7 @@ Si GLPI está detrás de un proxy, es necesario indicar la información para que
 
 ## **Datos de telemetría**
 
-Los datos de telemetría son datos que se envían para su análisis, como el rendimiento, el uso de complementos, etc. Esta opción se ofrece durante la instalación o actualización de GLPI. Se puede desactivar utilizando la acción automática. [](https://help.glpi-project.org/glpi-12/setup/crontasks.md#telemetry-telemetry ()ver acciones automáticas`telemetry`****)
+Los datos de telemetría son datos que se envían para su análisis, como el rendimiento, el uso de complementos, etc. Esta opción se ofrece durante la instalación o actualización de GLPI. Se puede desactivar utilizando la acción automática. [](../crontasks.md#telemetry-telemetry ()ver acciones automáticas`telemetry`****)
 
 <figure><img src="https://content.gitbook.com/content/uys4bnfAs7Oe2yWUUh3p/blobs/jd3tGC4SnMUlYFTLGzRi/telemetry_data.png" alt=""><figcaption><p>Los datos de telemetría permiten</p></figcaption></figure>
 

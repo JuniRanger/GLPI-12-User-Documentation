@@ -1,4 +1,3 @@
-[Para ver el índice completo de la documentación, consulte ](llms.txthttps://help.glpi-project.org/llms.txt)[. Las versiones Markdown de las páginas de documentación están disponibles añadiendo ]( a las URL de la página; esta página está disponible como https://help.glpi-project.org/glpi-12/tools/reservations.mdMarkdown)[](. Los agentes también pueden buscar y leer esta documentación a través de https://help.glpi-project.org/~gitbook/mcpServidor MCP)`.md`> .
 {% hint style="info" %}Reservas
 
 GLPI incluye una herramienta para la reserva de equipos que permite seleccionar activos para reservarlos durante un período de tiempo. Para reservas repetitivas, es posible declarar una reserva como recurrente.

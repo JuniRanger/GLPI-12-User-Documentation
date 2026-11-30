@@ -1,4 +1,4 @@
-> Para consultar el índice completo de la documentación, consulte [llms.txt](https://help.glpi-project.org/llms.txt). Las versiones en Markdown de las páginas de documentación están disponibles añadiendo `.md` a las URL de las páginas; esta página está disponible como [Markdown](https://help.glpi-project.org/glpi-12/overview/global-view-personal-and-helpdesk.md). Los agentes también pueden buscar y leer esta documentación a través de su [servidor MCP](https://help.glpi-project.org/~gitbook/mcp).
+> Para consultar el índice completo de la documentación, consulte [llms.txt](https://help.glpi-project.org/llms.txt). Las versiones en Markdown de las páginas de documentación están disponibles añadiendo `.md` a las URL de las páginas; esta página está disponible como [Markdown](global-view-personal-and-helpdesk.md). Los agentes también pueden buscar y leer esta documentación a través de su [servidor MCP](https://help.glpi-project.org/~gitbook/mcp).
 
 # Vista global, personal y de mesa de ayuda
 
@@ -12,7 +12,7 @@ Estas vistas se pueden configurar utilizando el icono ![](https://304570660-file
 
 <figure><img src="https://304570660-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fuys4bnfAs7Oe2yWUUh3p%2Fuploads%2FjSSkTjgi6oez0KoOSHLY%2Fcustom-view-en.png?alt=media&amp;token=48c2bdd3-4050-4bca-8962-ef0bf55f85ce" alt=""><figcaption></figcaption></figure>
 
-Cada vista se puede configurar desde el objeto en cuestión (computadoras, tickets, proyectos, etc.). Dependiendo de los permisos otorgados a los diferentes [perfiles](https://help.glpi-project.org/glpi-12/administration/profiles.md), será posible modificar la **vista global** para todos los usuarios.
+Cada vista se puede configurar desde el objeto en cuestión (computadoras, tickets, proyectos, etc.). Dependiendo de los permisos otorgados a los diferentes [perfiles](../administration/profiles.md), será posible modificar la **vista global** para todos los usuarios.
 
 La **vista personal** será modificada por el usuario para uno o más objetos elegidos.
 

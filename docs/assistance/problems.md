@@ -1,4 +1,4 @@
-> Para ver el índice completo de la documentación, consulte [llms.txt](https://help.glpi-project.org/llms.txt). Las versiones en Markdown de las páginas de documentación están disponibles agregando `.md` a las URL de las páginas; esta página está disponible como [Markdown](https://help.glpi-project.org/glpi-12/assistance/problems.md). Los agentes también pueden buscar y leer esta documentación a través de su [servidor MCP](https://help.glpi-project.org/~gitbook/mcp).
+> Para ver el índice completo de la documentación, consulte [llms.txt](https://help.glpi-project.org/llms.txt). Las versiones en Markdown de las páginas de documentación están disponibles agregando `.md` a las URL de las páginas; esta página está disponible como [Markdown](problems.md). Los agentes también pueden buscar y leer esta documentación a través de su [servidor MCP](https://help.glpi-project.org/~gitbook/mcp).
 
 # Problema / Problemas
 
@@ -8,17 +8,17 @@ La creación de un objeto de Problema se puede realizar desde el formulario de T
 
 El formulario de creación de Problemas es muy similar al formulario de creación de Ticket y comparte con él muchos conceptos: `Requester`, `Watcher`, `Assigned to`, `Status`, `Urgency`, `Impact`, `Priority`, `Category`.
 
-Para obtener más información, consulte [Gestionar tickets](https://help.glpi-project.org/glpi-12/assistance/tickets/ticketmanagement.md).
+Para obtener más información, consulte [Gestionar tickets](tickets/ticketmanagement.md).
 
 !!! tip
-    Al igual que con un ticket, puede crear [seguimientos](https://help.glpi-project.org/glpi-12/assistance/tabs/followup.md), [tareas](https://help.glpi-project.org/glpi-12/assistance/tabs/task.md), agregar una [solución](https://help.glpi-project.org/glpi-12/assistance/tabs/solution.md) o [documentos](https://help.glpi-project.org/glpi-12/management/documents.md).
+    Al igual que con un ticket, puede crear [seguimientos](tabs/followup.md), [tareas](tabs/task.md), agregar una [solución](tabs/solution.md) o [documentos](../management/documents.md).
 
 !!! info
     Verifica qué significa: Desde la lista de tickets, se puede asociar una solución alternativa a los tickets vinculados sin resolver el Problema. Depuis la liste des tickets, une solution de contournement peut être associé massivement aux tickets liés sans pour autant résoudre le problème.
 
-Los Problemas usan sus propias notificaciones, consulta la [configuración de los seguimientos por correo electrónico](https://help.glpi-project.org/glpi-12/setup/notifications/email_notifications.md).
+Los Problemas usan sus propias notificaciones, consulta la [configuración de los seguimientos por correo electrónico](../setup/notifications/email_notifications.md).
 
-Estadísticas similares a las de los tickets están disponibles para los Problemas, consulta [Visualización de estadísticas](https://help.glpi-project.org/glpi-12/assistance/statistics.md).
+Estadísticas similares a las de los tickets están disponibles para los Problemas, consulta [Visualización de estadísticas](statistics.md).
 
 ***
 
@@ -40,7 +40,7 @@ Consiste en 3 apartados:
 
 Hay estadísticas disponibles para los Problemas similares a las de los tickets.
 
-<a href="https://help.glpi-project.org/glpi-12/assistance/statistics.md" class="button secondary">Ir a Estadísticas</a>
+<a href="../../assistance/statistics.md" class="button secondary">Ir a Estadísticas</a>
 
 ***
 
@@ -48,7 +48,7 @@ Hay estadísticas disponibles para los Problemas similares a las de los tickets.
 
 Enumera todos los tickets vinculados al Problema. Puedes agregar un nuevo ticket o vincular uno existente.
 
-<a href="https://help.glpi-project.org/glpi-12/tabs/tickets.md" class="button secondary">Ir a Tickets</a>
+<a href="../../tabs/tickets.md" class="button secondary">Ir a Tickets</a>
 
 ***
 
@@ -56,7 +56,7 @@ Enumera todos los tickets vinculados al Problema. Puedes agregar un nuevo ticket
 
 Esta pestaña permite mostrar los cambios asociados con el problema y agregar nuevos cambios.
 
-<a href="https://help.glpi-project.org/glpi-12/tabs/changes.md" class="button secondary">Ir a cambios</a>
+<a href="../../tabs/changes.md" class="button secondary">Ir a cambios</a>
 
 ***
 
@@ -67,7 +67,7 @@ El costo representa el impacto financiero del problema encontrado. Puede ser hum
 !!! warning
     No se puede agregar un costo una vez que el problema se ha cerrado o resuelto.
 
-<a href="https://help.glpi-project.org/glpi-12/tabs/cost.md" class="button secondary">Ir a Costos</a>
+<a href="../../tabs/cost.md" class="button secondary">Ir a Costos</a>
 
 ***
 
@@ -75,7 +75,7 @@ El costo representa el impacto financiero del problema encontrado. Puede ser hum
 
 Puede adjuntar o agregar uno o más proyectos a su problema.
 
-<a href="https://help.glpi-project.org/glpi-12/tabs/projects.md" class="button secondary">Ir a Proyectos</a>
+<a href="../../tabs/projects.md" class="button secondary">Ir a Proyectos</a>
 
 ***
 
@@ -83,7 +83,7 @@ Puede adjuntar o agregar uno o más proyectos a su problema.
 
 Esta pestaña permite adjuntar un elemento al problema eligiendo el tipo y el elemento seleccionado.
 
-<a href="https://help.glpi-project.org/glpi-12/tabs/item.md" class="button secondary">Ir a Elementos</a>
+<a href="../../tabs/item.md" class="button secondary">Ir a Elementos</a>
 
 ***
 
@@ -91,7 +91,7 @@ Esta pestaña permite adjuntar un elemento al problema eligiendo el tipo y el el
 
 El análisis de impacto le permite visualizar el impacto de las fallas en toda una infraestructura.
 
-<a href="https://help.glpi-project.org/glpi-12/tabs/impact_analysis.md" class="button secondary">Ir al análisis de impacto</a>
+<a href="../../tabs/impact_analysis.md" class="button secondary">Ir al análisis de impacto</a>
 
 ***
 
@@ -99,7 +99,7 @@ El análisis de impacto le permite visualizar el impacto de las fallas en toda u
 
 La pestaña *Notas* proporciona un campo de texto libre para almacenar información adicional. Las notas se muestran en el orden de su creación. También puede agregar un documento.
 
-<a href="https://help.glpi-project.org/glpi-12/tabs/notes.md" class="button secondary">Ir a Notas</a>
+<a href="../../tabs/notes.md" class="button secondary">Ir a Notas</a>
 
 ***
 
@@ -107,7 +107,7 @@ La pestaña *Notas* proporciona un campo de texto libre para almacenar informaci
 
 Puede vincular un artículo de la base de conocimiento.
 
-<a href="https://help.glpi-project.org/glpi-12/tabs/knowledgebase.md" class="button secondary">Ir a Base de conocimiento</a>
+<a href="../../tabs/knowledgebase.md" class="button secondary">Ir a Base de conocimiento</a>
 
 ***
 

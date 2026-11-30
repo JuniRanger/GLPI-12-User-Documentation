@@ -1,4 +1,3 @@
-[Para ver el índice completo de la documentación, consulte ](llms.txthttps://help.glpi-project.org/llms.txt)[. Las versiones Markdown de las páginas de documentación están disponibles añadiendo ]( a las URLs de la página; esta página está disponible como https://help.glpi-project.org/glpi-12/tabs/network_ports.mdMarkdown)[](. Los agentes también pueden buscar y leer esta documentación a través de https://help.glpi-project.org/~gitbook/mcpServidor MCP)`.md`> .
 ![List of network ports](https://content.gitbook.com/content/uys4bnfAs7Oe2yWUUh3p/blobs/svCR0vasLkCH1Um8EUhI/network-port-view.png)Puertos de red
 
 Esta pestaña, denominada 
@@ -120,7 +119,7 @@ En ![view new port metrics](https://content.gitbook.com/content/uys4bnfAs7Oe2yWU
 
 ### Nombre de la red
 
-Puede asociar un nombre de red a través de esta pestaña o crear uno nuevo haciendo clic en [+ Añadir](. Vaya a https://help.glpi-project.org/glpi-12/setup/dropdowns/network-name.mdNombre de la red)**** para obtener más detalles.
+Puede asociar un nombre de red a través de esta pestaña o crear uno nuevo haciendo clic en **Añadir**. Vaya a [Nombre de la red](../setup/dropdowns/network-name.md) para obtener más detalles.
 
 ![network port name](https://content.gitbook.com/content/uys4bnfAs7Oe2yWUUh3p/blobs/LqYIag6xs0Syv230PEGX/network-port-name.png)
 

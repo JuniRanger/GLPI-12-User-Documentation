@@ -1,4 +1,4 @@
-Para el índice completo de documentación, consulte [llms.txt](https://help.glpi-project.org/llms.txt). Las versiones en formato Markdown de las páginas de documentación están disponibles agregando `.md` a la URL de la página; esta página está disponible como [Markdown](https://help.glpi-project.org/glpi-12/setup/dropdowns/categories.md). Los agentes también pueden buscar y leer esta documentación a través de su servidor MCP.
+Para el índice completo de documentación, consulte [llms.txt](https://help.glpi-project.org/llms.txt). Las versiones en formato Markdown de las páginas de documentación están disponibles agregando `.md` a la URL de la página; esta página está disponible como [Markdown](categories.md). Los agentes también pueden buscar y leer esta documentación a través de su servidor MCP.
 
 # Categorías
 

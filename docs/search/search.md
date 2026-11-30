@@ -1,4 +1,4 @@
-> Para ver el índice completo de la documentación, consulte [llms.txt](https://help.glpi-project.org/llms.txt). Las versiones en Markdown de las páginas de documentación están disponibles agregando `.md` a las URL de las páginas; esta página está disponible como [Markdown](https://help.glpi-project.org/glpi-12/search/search.md). Los agentes también pueden buscar y leer esta documentación a través de su [servidor MCP](https://help.glpi-project.org/~gitbook/mcp).
+> Para ver el índice completo de la documentación, consulte [llms.txt](https://help.glpi-project.org/llms.txt). Las versiones en Markdown de las páginas de documentación están disponibles agregando `.md` a las URL de las páginas; esta página está disponible como [Markdown](search.md). Los agentes también pueden buscar y leer esta documentación a través de su [servidor MCP](https://help.glpi-project.org/~gitbook/mcp).
 
 # Buscar información en GLPI
 
@@ -10,7 +10,7 @@ Además de la lista de elementos correspondientes a los criterios establecidos, 
 
 * Exportación en diferentes formatos (CSV, PDF, ...)
 * Acciones masivas (Bulk)
-* Un sistema de [marcadores](https://help.glpi-project.org/glpi-12/search/saved-searches.md) para guardar búsquedas
+* Un sistema de [marcadores](saved-searches.md) para guardar búsquedas
 
 ***
 

@@ -1,8 +1,8 @@
-> Para ver el índice completo de la documentación, consulte [llms.txt](https://help.glpi-project.org/llms.txt). Las versiones en Markdown de las páginas de documentación están disponibles agregando `.md` a las URL de las páginas; esta página está disponible como [Markdown](https://help.glpi-project.org/glpi-12/assistance/tabs/followup.md). Los agentes también pueden buscar y leer esta documentación a través de su [servidor MCP](https://help.glpi-project.org/~gitbook/mcp).
+> Para ver el índice completo de la documentación, consulte [llms.txt](https://help.glpi-project.org/llms.txt). Las versiones en Markdown de las páginas de documentación están disponibles agregando `.md` a las URL de las páginas; esta página está disponible como [Markdown](followup.md). Los agentes también pueden buscar y leer esta documentación a través de su [servidor MCP](https://help.glpi-project.org/~gitbook/mcp).
 
 # Seguimiento
 
-Los seguimientos permiten la comunicación entre los interesados del ticket. Si se han configurado [notificaciones](https://help.glpi-project.org/glpi-12/setup/notifications.md), se notifica a cada interesado cuando se realiza una actualización en el ticket.
+Los seguimientos permiten la comunicación entre los interesados del ticket. Si se han configurado [notificaciones](../../setup/notifications.md), se notifica a cada interesado cuando se realiza una actualización en el ticket.
 
 <figure><img src="https://content.gitbook.com/content/uys4bnfAs7Oe2yWUUh3p/blobs/HDiuR72grVVWf3C0qoaT/add_followup.png" alt=""><figcaption><p>Ver seguimiento</p></figcaption></figure>
 
@@ -14,7 +14,7 @@ Los seguimientos permiten la comunicación entre los interesados del ticket. Si 
 * Para agregar un seguimiento, haga clic en Responder;
 * Agregue su comentario;
 * Agregue un documento si es necesario;
-* Puede agregar un motivo de pendiente <img src="https://content.gitbook.com/content/uys4bnfAs7Oe2yWUUh3p/blobs/NH1BsBuzIRO33KsDB8ZU/active_pending_reason.png" alt="" data-size="line"> (consulte [motivo de pendiente](https://help.glpi-project.org/glpi-12/assistance/tabs/pending-reason.md));
+* Puede agregar un motivo de pendiente <img src="https://content.gitbook.com/content/uys4bnfAs7Oe2yWUUh3p/blobs/NH1BsBuzIRO33KsDB8ZU/active_pending_reason.png" alt="" data-size="line"> (consulte [motivo de pendiente](pending-reason.md));
 * Haga clic en **`+ Add;`**
 
 Una vez que se agrega el seguimiento, el ticket cambia al estado **pending**.
@@ -51,7 +51,7 @@ Puede agregar una plantilla yendo a **`Dropdwons`** > **`Assistance`** > **`Foll
 * Agregue un **Nombre** (que aparecerá en las listas desplegables);
 * Agregue un comentario (opcional);
 * Elija la fuente (Directo, Correo electrónico, Formulario, Mesa de ayuda, Otro, Teléfono, Escrito);
-* Agregue un motivo de suspensión si es necesario (consulte [motivo de suspensión](https://help.glpi-project.org/glpi-12/assistance/tabs/pending-reason.md));
+* Agregue un motivo de suspensión si es necesario (consulte [motivo de suspensión](pending-reason.md));
 * Defina la visibilidad del seguimiento (privado[^1]/público);
 * Escriba su seguimiento;
 * Haz clic en **`+ Add`**;

@@ -1,4 +1,3 @@
-[Para ver el índice completo de la documentación, consulte ](llms.txthttps://help.glpi-project.org/llms.txt)[. Las versiones Markdown de las páginas de documentación están disponibles añadiendo ]( a las URL de la página; esta página está disponible como https://help.glpi-project.org/glpi-12/setup/notifications/template_example.mdMarkdown)[](. Los agentes también pueden buscar y leer esta documentación a través de https://help.glpi-project.org/~gitbook/mcpServidor MCP)`.md`> .
 ![Final result](https://content.gitbook.com/content/uys4bnfAs7Oe2yWUUh3p/blobs/k4quHMCt9w319RXdx6uq/final_result.png)Ejemplo de plantilla
 
 En este ejemplo, crearemos una plantilla para notificaciones por correo electrónico de tickets.

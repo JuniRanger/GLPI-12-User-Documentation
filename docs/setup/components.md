@@ -1,4 +1,4 @@
-Para el índice completo de la documentación, consulte [llms.txt](https://help.glpi-project.org/llms.txt). Las versiones en formato Markdown de las páginas de documentación están disponibles agregando `.md` a los URLs de página; esta página está disponible como [Markdown](https://help.glpi-project.org/glpi-12/setup/components.md). Los agentes también pueden buscar y leer esta documentación a través de su servidor [MCP](https://help.glpi-project.org/~gitbook/mcp).
+Para el índice completo de la documentación, consulte [llms.txt](https://help.glpi-project.org/llms.txt). Las versiones en formato Markdown de las páginas de documentación están disponibles agregando `.md` a los URLs de página; esta página está disponible como [Markdown](components.md). Los agentes también pueden buscar y leer esta documentación a través de su servidor [MCP](https://help.glpi-project.org/~gitbook/mcp).
 
 # Componentes
 
@@ -59,14 +59,14 @@ Esta pestaña te permite visualizar los proyectos asociados al componente. Desde
 
 ![Component associated projects](https://content.gitbook.com/content/uys4bnfAs7Oe2yWUUh3p/blobs/PYz0BvUuKcmIGLd3hISP/component_projects.png)
 
-* Para enlazar o desenlazar un proyecto, ve a [enlazar o desenlazar un proyecto](https://help.glpi-project.org/glpi-12/tools/projects.md)
-* Para crear un nuevo proyecto, ve a [gestionar proyectos](https://help.glpi-project.org/glpi-12/tools/projects.md)
+* Para enlazar o desenlazar un proyecto, ve a [enlazar o desenlazar un proyecto](../tools/projects.md)
+* Para crear un nuevo proyecto, ve a [gestionar proyectos](../tools/projects.md)
 
 ***
 
 ## Documentos
 
-La información adicional se almacena en forma de documentos externos que son archivos subidos a GLPI. En la pestaña *Documentos*, puedes asociar y desasociar los documentos con el elemento seleccionado. La [gestión de los documentos mismos](https://help.glpi-project.org/glpi-12/management/documents.md) se trata en otro capítulo.
+La información adicional se almacena en forma de documentos externos que son archivos subidos a GLPI. En la pestaña *Documentos*, puedes asociar y desasociar los documentos con el elemento seleccionado. La [gestión de los documentos mismos](../management/documents.md) se trata en otro capítulo.
 
 También es posible crear rápidamente un documento a través de esta pestaña especificando el archivo deseado y, opcionalmente, el campo en el que se va a colocar el nuevo documento. El nombre del creado documento será basado en el nombre del archivo agregado.
 

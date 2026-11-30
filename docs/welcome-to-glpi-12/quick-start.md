@@ -1,4 +1,3 @@
-[Para ver el índice completo de la documentación, consulte ](llms.txthttps://help.glpi-project.org/llms.txt)[. Las versiones Markdown de las páginas de documentación están disponibles añadiendo ]( a las URL de la página; esta página está disponible como https://help.glpi-project.org/glpi-12/welcome-to-glpi-12/quick-start.mdMarkdown)[](. Los agentes también pueden buscar y leer esta documentación a través de https://help.glpi-project.org/~gitbook/mcpServidor MCP)`.md`> .
 {% columns %}Inicio rápido
 
 ## Inicio rápido
@@ -18,7 +17,7 @@ Esta sección está diseñada como un entorno de prueba. En menos de 15 minutos,
 
 Los usuarios se pueden agregar de varias maneras: a través de la base de datos interna, importación de LDAP o mediante plugins como OAuth SSO o SCIM.
 
-<a href="https://help.glpi-project.org/glpi-12/administration/users/users.md" class="button secondary" data-icon="user">Añadir usuarios</a>
+<a href="../../administration/users/users.md" class="button secondary" data-icon="user">Añadir usuarios</a>
 {% endcolumn %}
 {% endcolumns %}
 
@@ -50,7 +49,7 @@ El inventario de hardware es un paso esencial en la vida de un departamento de T
 
 Centralizar las solicitudes a través de tickets en GLPI para garantizar una mejor respuesta y una buena organización de los servicios de soporte.
 
-<a href="https://help.glpi-project.org/glpi-12/assistance/tickets/ticketopening.md" class="button secondary" data-icon="comments-question-check">Crear un Ticket</a>
+<a href="../../assistance/tickets/ticketopening.md" class="button secondary" data-icon="comments-question-check">Crear un Ticket</a>
 {% endcolumn %}
 {% endcolumns %}
 
@@ -61,7 +60,7 @@ Centralizar las solicitudes a través de tickets en GLPI para garantizar una mej
 
 Los perfiles permiten asignar permisos a los usuarios para que puedan acceder a ciertos módulos de GLPI.
 
-<a href="https://help.glpi-project.org/glpi-12/administration/profiles/profiles.md" class="button secondary" data-icon="user-police-tie-hair-long">Gestionar perfiles</a>
+<a href="../../administration/profiles/profiles.md" class="button secondary" data-icon="user-police-tie-hair-long">Gestionar perfiles</a>
 {% endcolumn %}
 
 {% column %}

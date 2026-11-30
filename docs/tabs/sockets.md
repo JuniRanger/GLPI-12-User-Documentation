@@ -1,4 +1,3 @@
-[Para ver el índice completo de la documentación, consulte ](llms.txthttps://help.glpi-project.org/llms.txt)[. Las versiones Markdown de las páginas de documentación están disponibles añadiendo ]( a las URL de la página; esta página está disponible como https://help.glpi-project.org/glpi-12/tabs/sockets.mdMarkdown)[](. Los agentes también pueden buscar y leer esta documentación a través de https://help.glpi-project.org/~gitbook/mcpServidor MCP)`.md`> .
 ![Sockets](https://304570660-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fuys4bnfAs7Oe2yWUUh3p%2Fuploads%2Fgit-blob-3e4c3f3e3a1d4988f08c4be2d8fdbdc04d642186%2Fsocket.png?alt=media)Conectores
 
 La pestaña "Conectores" le permite agregar cualquier tipo de conector, que luego puede vincularse a elementos que tengan una pestaña "Conectores".
@@ -55,7 +54,7 @@ La eliminación se realiza mediante una acción masiva.
 
 También puedes conectar un conector utilizando un cable.
 
-<a href="https://help.glpi-project.org/glpi-12/assets/cables.md" class="button secondary" data-icon="plug">Ir a Cables</a>
+<a href="../../assets/cables.md" class="button secondary" data-icon="plug">Ir a Cables</a>
 
 
 ---

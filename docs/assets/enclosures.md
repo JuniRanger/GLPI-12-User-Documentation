@@ -1,4 +1,4 @@
-> Para ver el índice completo de la documentación, consulte [llms.txt](https://help.glpi-project.org/llms.txt). Las versiones en Markdown de las páginas de documentación están disponibles agregando `.md` a las URL de las páginas; esta página está disponible como [Markdown](https://help.glpi-project.org/glpi-12/assets/enclosures.md). Los agentes también pueden buscar y leer esta documentación a través de su [servidor MCP](https://help.glpi-project.org/~gitbook/mcp).
+> Para ver el índice completo de la documentación, consulte [llms.txt](https://help.glpi-project.org/llms.txt). Las versiones en Markdown de las páginas de documentación están disponibles agregando `.md` a las URL de las páginas; esta página está disponible como [Markdown](enclosures.md). Los agentes también pueden buscar y leer esta documentación a través de su [servidor MCP](https://help.glpi-project.org/~gitbook/mcp).
 
 # Gabinetes
 
@@ -7,32 +7,32 @@ Un gabinete es un tipo de equipo utilizado para administrar infraestructuras mod
 Permite agrupar varios elementos físicos en una misma caja, manteniendo al mismo tiempo la gestión individual de los componentes.
 
 !!! info
-    Es posible utilizar [plantillas con gabinetes](https://help.glpi-project.org/glpi-12/tabs/templates.md).
+    Es posible utilizar [plantillas con gabinetes](../tabs/templates.md).
 
 ![Global view enclosure](https://304570660-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fuys4bnfAs7Oe2yWUUh3p%2Fuploads%2Fgit-blob-15b9dde999f017d4441fee52b3d605ee0e0cbb9b%2Fenclosure.png?alt=media)
 
 Cuando agrega un gabinete (mediante **+ Agregar** en la parte superior de la pantalla), puede agregar cierta información:
 
 * Nombre
-* [Ubicación](https://help.glpi-project.org/glpi-12/tabs/common_fields/location.md)
-* [Técnico a cargo](https://help.glpi-project.org/glpi-12/tabs/common_fields/technician_in_charge.md)
-* [Fabricante](https://help.glpi-project.org/glpi-12/tabs/common_fields/manufacturer.md)
-* [Número de serie](https://help.glpi-project.org/glpi-12/tabs/common_fields/serial_number.md)
-* [Usuario](https://help.glpi-project.org/glpi-12/tabs/common_fields/user.md)
+* [Ubicación](../tabs/common_fields/location.md)
+* [Técnico a cargo](../tabs/common_fields/technician_in_charge.md)
+* [Fabricante](../tabs/common_fields/manufacturer.md)
+* [Número de serie](../tabs/common_fields/serial_number.md)
+* [Usuario](../tabs/common_fields/user.md)
 * Fuentes de alimentación (número de fuentes de alimentación)
-* [Estado](https://help.glpi-project.org/glpi-12/tabs/common_fields/status.md)
-* [Técnico a cargo](https://help.glpi-project.org/glpi-12/tabs/common_fields/technician_in_charge.md)
-* [Modelo](https://help.glpi-project.org/glpi-12/tabs/common_fields/model.md)
-* [Número de inventario](https://help.glpi-project.org/glpi-12/tabs/common_fields/inventory_number.md)
-* [Comentarios](https://help.glpi-project.org/glpi-12/tabs/common_fields/comments.md)
+* [Estado](../tabs/common_fields/status.md)
+* [Técnico a cargo](../tabs/common_fields/technician_in_charge.md)
+* [Modelo](../tabs/common_fields/model.md)
+* [Número de inventario](../tabs/common_fields/inventory_number.md)
+* [Comentarios](../tabs/common_fields/comments.md)
 
 ***
 
 ## Análisis de impacto
 
-El [Análisis de impacto](https://help.glpi-project.org/glpi-12/tabs/impact_analysis.md) permite elaborar un diagrama de infraestructura que muestra las dependencias y los impactos en caso de pérdida de equipos. Esto se puede guardar y exportar.
+El [Análisis de impacto](../tabs/impact_analysis.md) permite elaborar un diagrama de infraestructura que muestra las dependencias y los impactos en caso de pérdida de equipos. Esto se puede guardar y exportar.
 
-<a href="https://help.glpi-project.org/glpi-12/tabs/impact_analysis.md" class="button secondary">Ir a Análisis de impacto</a>
+<a href="../../tabs/impact_analysis.md" class="button secondary">Ir a Análisis de impacto</a>
 
 ***
 
@@ -40,7 +40,7 @@ El [Análisis de impacto](https://help.glpi-project.org/glpi-12/tabs/impact_anal
 
 La pestaña Elemento muestra la posición de cada elemento en el rack. Puede modificar, agregar o eliminar un elemento de su parque a su rack.
 
-<a href="https://help.glpi-project.org/glpi-12/assets/tabs/rack_items.md" class="button secondary">Ir a Elemento</a>
+<a href="../../assets/tabs/rack_items.md" class="button secondary">Ir a Elemento</a>
 
 ***
 
@@ -83,7 +83,7 @@ Esta pestaña permite administrar los puertos de red conectados a un equipo. La 
 * Conexión
 * Eliminado
 
-<a href="https://help.glpi-project.org/glpi-12/assets/tabs/network-ports.md" class="button secondary">Ir a Puertos de red</a>
+<a href="../../assets/tabs/network-ports.md" class="button secondary">Ir a Puertos de red</a>
 
 ***
 
@@ -91,7 +91,7 @@ Esta pestaña permite administrar los puertos de red conectados a un equipo. La 
 
 Gestión de información financiera y administrativa, esta información es visible en la pestaña "Gestión" en el formulario de la computadora.
 
-<a href="https://help.glpi-project.org/glpi-12/tabs/management.md" class="button secondary">Ir a Información financiera y administrativa</a>
+<a href="../../tabs/management.md" class="button secondary">Ir a Información financiera y administrativa</a>
 
 ***
 
@@ -105,7 +105,7 @@ La gestión de contratos permite:
 * integrar contratos en la gestión financiera de GLPI
 * anticipar y seguir la renovación de contratos.
 
-<a href="https://help.glpi-project.org/glpi-12/tabs/contracts-1.md" class="button secondary">Ir a Contratos</a>
+<a href="../../tabs/contracts-1.md" class="button secondary">Ir a Contratos</a>
 
 ***
 
@@ -113,7 +113,7 @@ La gestión de contratos permite:
 
 La pestaña de documentos le permite vincular diferentes tipos de archivos a un material (PDF, txt, png, etc.). Puede adjuntar un documento ya cargado en GLPI o agregar uno nuevo directamente desde esta pestaña.
 
-<a href="https://help.glpi-project.org/glpi-12/tabs/documents.md" class="button secondary">Ir a Documentos</a>
+<a href="../../tabs/documents.md" class="button secondary">Ir a Documentos</a>
 
 ***
 
@@ -121,7 +121,7 @@ La pestaña de documentos le permite vincular diferentes tipos de archivos a un 
 
 Vea todos los tickets vinculados al elemento.
 
-<a href="https://help.glpi-project.org/glpi-12/tabs/tickets-list.md" class="button secondary">Ir a Tickets</a>
+<a href="../../tabs/tickets-list.md" class="button secondary">Ir a Tickets</a>
 
 ***
 
@@ -129,7 +129,7 @@ Vea todos los tickets vinculados al elemento.
 
 Esta pestaña se refiere a todos los problemas relacionados con el hardware. Los problemas también se pueden vincular a tickets, proyectos, etc. Esto le permite tener un escenario completo cuando sea necesario.
 
-<a href="https://help.glpi-project.org/glpi-12/tabs/problems.md" class="button secondary">Ir a problemas</a>
+<a href="../../tabs/problems.md" class="button secondary">Ir a problemas</a>
 
 ***
 
@@ -137,7 +137,7 @@ Esta pestaña se refiere a todos los problemas relacionados con el hardware. Los
 
 Cambios enumera todos los cambios relacionados con un material. Desde esta pestaña no puede vincular un cambio directamente, puede hacerlo desde **`Assistance`** > **`Changes`** > **`Items`**. Puede crear un nuevo cambio desde esta página, el cual se vinculará al material que haya seleccionado.
 
-<a href="https://help.glpi-project.org/glpi-12/tabs/changes.md" class="button secondary">Ir a Cambios</a>
+<a href="../../tabs/changes.md" class="button secondary">Ir a Cambios</a>
 
 ***
 

@@ -1,4 +1,4 @@
-> Para ver el índice completo de la documentación, consulte [llms.txt](https://help.glpi-project.org/llms.txt). Las versiones en Markdown de las páginas de documentación están disponibles agregando `.md` a las URL de las páginas; esta página está disponible como [Markdown](https://help.glpi-project.org/glpi-12/administration/profiles/profiles.md). Los agentes también pueden buscar y leer esta documentación a través de su [servidor MCP](https://help.glpi-project.org/~gitbook/mcp).
+> Para ver el índice completo de la documentación, consulte [llms.txt](https://help.glpi-project.org/llms.txt). Las versiones en Markdown de las páginas de documentación están disponibles agregando `.md` a las URL de las páginas; esta página está disponible como [Markdown](profiles.md). Los agentes también pueden buscar y leer esta documentación a través de su [servidor MCP](https://help.glpi-project.org/~gitbook/mcp).
 
 # Perfiles de usuario
 
@@ -27,7 +27,7 @@ De forma predeterminada, hay 7 perfiles preinscritos en GLPI:
 * **Technician**: Este perfil corresponde al que se utiliza para un técnico de mantenimiento, con acceso de lectura al inventario y a la mesa de ayuda para procesar tickets.
 * **Hotliner**: Este perfil corresponde al que se podría asignar a un servicio de soporte telefónico; permite abrir tickets y darles seguimiento, pero no estar a cargo de ellos como puede estarlo un *Technician*.
 * **Observer**: Este perfil tiene permiso de lectura para todos los datos de inventario y gestión. En términos de asistencia, puede abrir un ticket o asignársele uno, pero no puede administrar esta sección (asignar un ticket, tomar un ticket...).
-* **Autoservicio**: Este perfil es el más limitado. También es el único que tiene una interfaz diferente, la [interfaz simplificada](https://help.glpi-project.org/glpi-12/welcome-to-glpi-12/interfaces.md), en contraste con la **interfaz estándar**. Sin embargo, puede declarar un ticket, agregar un seguimiento, consultar la base de conocimiento o reservar un Activo. Este perfil se establece como el perfil predeterminado.
+* **Autoservicio**: Este perfil es el más limitado. También es el único que tiene una interfaz diferente, la [interfaz simplificada](../../welcome-to-glpi-12/interfaces.md), en contraste con la **interfaz estándar**. Sin embargo, puede declarar un ticket, agregar un seguimiento, consultar la base de conocimiento o reservar un Activo. Este perfil se establece como el perfil predeterminado.
 * **De solo lectura** : Este perfil, como su nombre lo indica, solo tiene acceso de solo lectura. Es un perfil dedicado a quienes supervisarán no solo el ciclo de servicio, sino también toda la administración y configuración del sistema, sin agregar ni cambiar ningún parámetro".
 
 ## Descripción de permisos
@@ -82,13 +82,13 @@ El permiso **Internet** se aplica a:
 
 Esta pestaña gestiona los permisos sobre tickets, seguimientos, tareas, validaciones, asociaciones, problemas y cambios. También gestiona la visibilidad de las estadísticas y los calendarios, así como la asignación de una plantilla al perfil.
 
-<a href="https://help.glpi-project.org/glpi-12/administration/profiles/assistancetab.md" class="button secondary">Ir a la pestaña Asistencia</a>
+<a href="../../../administration/profiles/assistancetab.md" class="button secondary">Ir a la pestaña Asistencia</a>
 
 ### Ciclo de vida
 
 Esta pestaña gestiona los permisos sobre el ciclo de vida del estado de los tickets, problemas y cambios.
 
-<a href="https://help.glpi-project.org/glpi-12/administration/profiles/lifecyclematrix.md" class="button secondary">Ir a Ciclo de vida</a>
+<a href="../../../administration/profiles/lifecyclematrix.md" class="button secondary">Ir a Ciclo de vida</a>
 
 ### Gestión
 
@@ -103,19 +103,19 @@ Los 7 permisos estándar descritos anteriormente se aplican a los elementos de l
 
 Esta pestaña administra los permisos sobre notas, fuentes RSS, marcadores públicos, reportes, reservaciones, base de conocimiento, así como proyectos y tareas de un proyecto.
 
-<a href="https://help.glpi-project.org/glpi-12/administration/profiles/toolstab.md" class="button secondary">Ir a la pestaña Herramientas</a>
+<a href="../../../administration/profiles/toolstab.md" class="button secondary">Ir a la pestaña Herramientas</a>
 
 ### Administración
 
 Esta pestaña administra los permisos sobre usuarios, entidades y reglas de negocio en tickets.
 
-<a href="https://help.glpi-project.org/glpi-12/administration/profiles/administrationtab.md" class="button secondary">Ir a la pestaña Administración</a>
+<a href="../../../administration/profiles/administrationtab.md" class="button secondary">Ir a la pestaña Administración</a>
 
 ### Configuración
 
 Esta pestaña administra los permisos sobre la configuración (listas desplegables, personalización, clientes OAuth, etc.)
 
-<a href="https://help.glpi-project.org/glpi-12/administration/profiles/configurationtab.md" class="button secondary">Ir a la pestaña Configuración</a>
+<a href="../../../administration/profiles/configurationtab.md" class="button secondary">Ir a la pestaña Configuración</a>
 
 ### Seguridad
 
@@ -139,11 +139,11 @@ Puede eliminar a un usuario del perfil usando el botón **`Actions`**.
 
 ### Historial
 
-<a href="https://help.glpi-project.org/glpi-12/tabs/historical.md" class="button secondary">Ir a Historial</a>
+<a href="../../../tabs/historical.md" class="button secondary">Ir a Historial</a>
 
 ### Todos
 
-<a href="https://help.glpi-project.org/glpi-12/tabs/all.md" class="button secondary">Ir a Todos</a>
+<a href="../../../tabs/all.md" class="button secondary">Ir a Todos</a>
 
 [^1]: Autenticación de dos factores
 

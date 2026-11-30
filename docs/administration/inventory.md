@@ -1,4 +1,4 @@
-> Para ver el índice completo de la documentación, consulte [llms.txt](https://help.glpi-project.org/llms.txt). Las versiones en Markdown de las páginas de documentación están disponibles agregando `.md` a las URL de las páginas; esta página está disponible como [Markdown](https://help.glpi-project.org/glpi-12/administration/inventory.md). Los agentes también pueden buscar y leer esta documentación a través de su [servidor MCP](https://help.glpi-project.org/~gitbook/mcp).
+> Para ver el índice completo de la documentación, consulte [llms.txt](https://help.glpi-project.org/llms.txt). Las versiones en Markdown de las páginas de documentación están disponibles agregando `.md` a las URL de las páginas; esta página está disponible como [Markdown](inventory.md). Los agentes también pueden buscar y leer esta documentación a través de su [servidor MCP](https://help.glpi-project.org/~gitbook/mcp).
 
 # Inventario
 
@@ -22,7 +22,7 @@ La autenticación de agentes añade una capa de seguridad al inventario. Si un a
 
 Se pueden configurar 2 métodos:
 
-* **OAuth - Credenciales de cliente**: creación de un [cliente OAuth](https://help.glpi-project.org/glpi-12/setup/oauth-clients.md) que permite la autenticación de activos.
+* **OAuth - Credenciales de cliente**: creación de un [cliente OAuth](../setup/oauth-clients.md) que permite la autenticación de activos.
 * **Autenticación básica**: autenticación mediante un ID y contraseña.
 
 !!! danger
@@ -58,7 +58,7 @@ Puede configurar la información que se reportará durante un inventario:
 
 **Rules**: Permite agregar reglas de inventario a los Activos
 
-**Network port type**: agrega y define [tipos de puerto de red](https://help.glpi-project.org/glpi-12/tabs/network_ports.md)
+**Network port type**: agrega y define [tipos de puerto de red](../tabs/network_ports.md)
 
 ### Virtualization
 

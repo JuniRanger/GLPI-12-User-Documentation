@@ -1,4 +1,4 @@
-> Para ver el índice completo de la documentación, consulte [llms.txt](https://help.glpi-project.org/llms.txt). Las versiones en Markdown de las páginas de documentación están disponibles agregando `.md` a las URL de las páginas; esta página está disponible como [Markdown](https://help.glpi-project.org/glpi-12/management/licenses.md). Los agentes también pueden buscar y leer esta documentación a través de su [servidor MCP](https://help.glpi-project.org/~gitbook/mcp).
+> Para ver el índice completo de la documentación, consulte [llms.txt](https://help.glpi-project.org/llms.txt). Las versiones en Markdown de las páginas de documentación están disponibles agregando `.md` a las URL de las páginas; esta página está disponible como [Markdown](licenses.md). Los agentes también pueden buscar y leer esta documentación a través de su [servidor MCP](https://help.glpi-project.org/~gitbook/mcp).
 
 # Licencias
 
@@ -17,7 +17,7 @@ La gestión de licencias en GLPI permite administrar las licencias de software:
 ![Characteristics of a license](https://content.gitbook.com/content/uys4bnfAs7Oe2yWUUh3p/blobs/7XKe8jssvFOVvSwbKhZO/licenses.png)
 
 !!! info
-    Es posible utilizar [plantillas para generar este objeto](https://help.glpi-project.org/glpi-12/overview/template-management-in-glpi.md).
+    Es posible utilizar [plantillas para generar este objeto](../overview/template-management-in-glpi.md).
 
 ## Descripción de campos específicos
 
@@ -66,7 +66,7 @@ Esta pestaña detalla cada elemento vinculado a la licencia.
 
 ![List of items linked to the license](https://content.gitbook.com/content/uys4bnfAs7Oe2yWUUh3p/blobs/vEhkDkK8KbFD7j0t07g1/licenses-elements.png)
 
-<a href="https://help.glpi-project.org/glpi-12/tabs/item.md" class="button secondary">Ir a Elementos</a>
+<a href="../../tabs/item.md" class="button secondary">Ir a Elementos</a>
 
 ***
 
@@ -74,7 +74,7 @@ Esta pestaña detalla cada elemento vinculado a la licencia.
 
 Gestión de la información financiera y administrativa, esta información es visible en la pestaña 'Gestión' del formulario de la computadora.
 
-<a href="https://help.glpi-project.org/glpi-12/tabs/management.md" class="button secondary">Ir a Gestión</a>
+<a href="../../tabs/management.md" class="button secondary">Ir a Gestión</a>
 
 ***
 
@@ -89,9 +89,9 @@ La gestión de contratos permite:
 * anticipar y seguir la renovación del contrato.
 * Documentos
 
-La pestaña [documento](https://help.glpi-project.org/glpi-12/management/documents.md) le permite vincular diferentes tipos de archivos a un material (PDF, txt, png, etc.). Puede adjuntar un documento ya cargado en GLPI o agregar uno nuevo directamente desde esta pestaña.
+La pestaña [documento](documents.md) le permite vincular diferentes tipos de archivos a un material (PDF, txt, png, etc.). Puede adjuntar un documento ya cargado en GLPI o agregar uno nuevo directamente desde esta pestaña.
 
-<a href="https://help.glpi-project.org/glpi-12/tabs/contracts-1.md" class="button secondary">Ir a Contactos</a>
+<a href="../../tabs/contracts-1.md" class="button secondary">Ir a Contactos</a>
 
 ***
 
@@ -99,7 +99,7 @@ La pestaña [documento](https://help.glpi-project.org/glpi-12/management/documen
 
 La pestaña de documentos le permite vincular diferentes tipos de archivos a un material (PDF, txt, png, etc.). Puede adjuntar un documento ya cargado en GLPI o agregar uno nuevo directamente desde esta pestaña.
 
-<a href="https://help.glpi-project.org/glpi-12/tabs/documents.md" class="button secondary">Ir a Documentos</a>
+<a href="../../tabs/documents.md" class="button secondary">Ir a Documentos</a>
 
 ***
 
@@ -107,7 +107,7 @@ La pestaña de documentos le permite vincular diferentes tipos de archivos a un 
 
 Enumera todos los artículos de la base de conocimiento relacionados con el material.
 
-<a href="https://help.glpi-project.org/glpi-12/tabs/knowledgebase.md" class="button secondary">Ir a Base de conocimiento</a>
+<a href="../../tabs/knowledgebase.md" class="button secondary">Ir a Base de conocimiento</a>
 
 ***
 
@@ -115,7 +115,7 @@ Enumera todos los artículos de la base de conocimiento relacionados con el mate
 
 La pestaña *Notas* proporciona un campo de texto libre para almacenar información adicional. Las notas se muestran en el orden de su creación. También puede agregar un documento.
 
-<a href="https://help.glpi-project.org/glpi-12/tabs/notes.md" class="button secondary">Ir a Notas</a>
+<a href="../../tabs/notes.md" class="button secondary">Ir a Notas</a>
 
 ***
 
@@ -123,7 +123,7 @@ La pestaña *Notas* proporciona un campo de texto libre para almacenar informaci
 
 Esta pestaña permite adjuntar un certificado presente en GLPI a la licencia.
 
-<a href="https://help.glpi-project.org/glpi-12/management/certificates.md" class="button secondary">Ir a Certificados</a>
+<a href="../../management/certificates.md" class="button secondary">Ir a Certificados</a>
 
 ***
 

@@ -1,5 +1,3 @@
-[Para ver el índice completo de la documentación, consulte ](llms.txthttps://help.glpi-project.org/llms.txt)[. Las versiones Markdown de las páginas de documentación están disponibles añadiendo ]( a las URL de la página; esta página está disponible como https://help.glpi-project.org/glpi-12/tabs/user-group-management.mdMarkdown)[](. Los agentes también pueden buscar y leer esta documentación a través de https://help.glpi-project.org/~gitbook/mcpServidor MCP)`.md`> .
-
 # Gestión de usuarios/grupos
 
 Para agregar o eliminar un usuario de un grupo, esto se puede hacer desde la pestaña
@@ -15,8 +13,8 @@ El procedimiento es el mismo en ambos casos.
 ## Agregar un usuario a un grupo
 
 1. Seleccione el usuario de la lista desplegable
-[Indique si son ](jefe de equipohttps://help.glpi-project.org/glpi-12/administration/users/users.md#groups)2. 
-[Indicar si deben ser ](persona designadahttps://help.glpi-project.org/glpi-12/administration/users/users.md#groups)3. 
+[Indique si son ](jefe de equipo../../administration/users/users.md#groups)2. 
+[Indicar si deben ser ](persona designada../../administration/users/users.md#groups)3. 
 `+ Add`Haz clic 4. ****
 
 <figure><img src="https://304570660-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fuys4bnfAs7Oe2yWUUh3p%2Fuploads%2Fgit-blob-53322418db564d06fa5b85d41e78517396da7af1%2Fadd-user-group.png?alt=media" alt=""><figcaption><p>Añadir un usuario a un grupo</p></figcaption></figure>

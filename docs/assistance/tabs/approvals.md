@@ -1,4 +1,4 @@
-> Para ver el índice completo de la documentación, consulte [llms.txt](https://help.glpi-project.org/llms.txt). Las versiones en Markdown de las páginas de documentación están disponibles agregando `.md` a las URL de las páginas; esta página está disponible como [Markdown](https://help.glpi-project.org/glpi-12/assistance/tabs/approvals.md). Los agentes también pueden buscar y leer esta documentación a través de su [servidor MCP](https://help.glpi-project.org/~gitbook/mcp).
+> Para ver el índice completo de la documentación, consulte [llms.txt](https://help.glpi-project.org/llms.txt). Las versiones en Markdown de las páginas de documentación están disponibles agregando `.md` a las URL de las páginas; esta página está disponible como [Markdown](approvals.md). Los agentes también pueden buscar y leer esta documentación a través de su [servidor MCP](https://help.glpi-project.org/~gitbook/mcp).
 
 # Aprobaciones
 
@@ -90,7 +90,7 @@ Puede definir diferentes pasos de aprobación en **`Configuration`** > **`Dropdo
     No puedes seleccionar varios grupos o usuarios a la vez; debes realizar solicitudes de aprobación independientes para cada grupo o usuario.
 
 !!! tip
-    Puedes agregar un grupo nuevo si es necesario. Haz clic en **+** en **Aprobador**. Consulta [Grupos](https://help.glpi-project.org/glpi-12/administration/groups.md) para obtener más información.
+    Puedes agregar un grupo nuevo si es necesario. Haz clic en **+** en **Aprobador**. Consulta [Grupos](../../administration/groups.md) para obtener más información.
 
     <img src="https://content.gitbook.com/content/uys4bnfAs7Oe2yWUUh3p/blobs/8u33wUG6bt5Tfa077iER/approvals-add-group.png" alt="add a new group for approval" data-size="original">
 
@@ -132,7 +132,7 @@ También es posible eliminar una aprobación. Sin embargo, tenga en cuenta que e
 
 ## Responder a una aprobación
 
-Cuando se solicita una aprobación, los destinatarios recibirán un correo electrónico (siempre que su dirección de correo electrónico esté ingresada en su [perfil](https://help.glpi-project.org/glpi-12/administration/profiles/profiles.md) de usuario).
+Cuando se solicita una aprobación, los destinatarios recibirán un correo electrónico (siempre que su dirección de correo electrónico esté ingresada en su [perfil](../../administration/profiles/profiles.md) de usuario).
 
 Luego, es posible confirmar una aprobación ya sea por correo electrónico o a través del ticket correspondiente.
 

@@ -1,4 +1,4 @@
-> Para ver el índice completo de la documentación, consulte [llms.txt](https://help.glpi-project.org/llms.txt). Las versiones en Markdown de las páginas de documentación están disponibles agregando `.md` a las URL de las páginas; esta página está disponible como [Markdown](https://help.glpi-project.org/glpi-12/assistance/tabs/pending-reason.md). Los agentes también pueden buscar y leer esta documentación a través de su [servidor MCP](https://help.glpi-project.org/~gitbook/mcp).
+> Para ver el índice completo de la documentación, consulte [llms.txt](https://help.glpi-project.org/llms.txt). Las versiones en Markdown de las páginas de documentación están disponibles agregando `.md` a las URL de las páginas; esta página está disponible como [Markdown](pending-reason.md). Los agentes también pueden buscar y leer esta documentación a través de su [servidor MCP](https://help.glpi-project.org/~gitbook/mcp).
 
 # Motivo de espera
 
@@ -22,9 +22,9 @@ Un motivo de espera le permite poner un ticket en pausa, enviar recordatorios au
 * **Pendiente por defecto**: define si se preseleccionará cuando se active el motivo de pendiente;
 * **Calendario**: seleccione un calendario para que los recordatorios se envíen en concordancia con las horas de trabajo de la empresa;
 * **Frecuencia de seguimiento / solución automática**: desactive o seleccione la [frecuencia ](#user-content-fn-1)[^1]deseada (cada
-* **Plantilla de seguimiento**: seleccione o agregue una plantilla de [seguimiento ](https://help.glpi-project.org/glpi-12/assistance/tabs/followup.md);
+* **Plantilla de seguimiento**: seleccione o agregue una plantilla de [seguimiento ](followup.md);
 * **Seguimientos antes de la resolución automática**: desactive o elija el [número de seguimientos](#user-content-fn-2)[^2] antes del cierre;
-* **Plantilla de solución**: seleccione o agregue una plantilla de [solución ](https://help.glpi-project.org/glpi-12/assistance/tabs/solution.md);
+* **Plantilla de solución**: seleccione o agregue una plantilla de [solución ](solution.md);
 
 ## Aplicar un motivo de pendiente
 
@@ -41,7 +41,7 @@ Un motivo de espera le permite poner un ticket en pausa, enviar recordatorios au
     Después de que el usuario haya respondido al último seguimiento, se cancela el motivo de espera. Si es necesario, deberá aplicarse durante el siguiente seguimiento.
 
 {% hint style="warning" icon="bell" %}
-Para que se envíen sus seguimientos, debe habilitar la [notificación](https://help.glpi-project.org/glpi-12/setup/notifications.md) **Automated reminder**, desde el menú **`Setup`** > **`Notifications`**.
+Para que se envíen sus seguimientos, debe habilitar la [notificación](../../setup/notifications.md) **Automated reminder**, desde el menú **`Setup`** > **`Notifications`**.
 {% endhint %}
 
 [^1]: * Todos los días

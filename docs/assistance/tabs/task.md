@@ -1,4 +1,4 @@
-> Para consultar el índice completo de la documentación, consulte [llms.txt](https://help.glpi-project.org/llms.txt). Las versiones en Markdown de las páginas de documentación están disponibles agregando `.md` a las URL de las páginas; esta página está disponible como [Markdown](https://help.glpi-project.org/glpi-12/assistance/tabs/task.md). Los agentes también pueden buscar y leer esta documentación a través de su [servidor MCP](https://help.glpi-project.org/~gitbook/mcp).
+> Para consultar el índice completo de la documentación, consulte [llms.txt](https://help.glpi-project.org/llms.txt). Las versiones en Markdown de las páginas de documentación están disponibles agregando `.md` a las URL de las páginas; esta página está disponible como [Markdown](task.md). Los agentes también pueden buscar y leer esta documentación a través de su [servidor MCP](https://help.glpi-project.org/~gitbook/mcp).
 
 # Tarea
 
@@ -46,7 +46,7 @@ Puede crear una plantilla yendo a **`Setup`** > **`Dropdowns`** > **`Assistance`
 * **Duración**: Indique la duración de la tarea (máximo 100 horas)
 * **Por**: El usuario asignado a la tarea. Selecciónelo de la lista desplegable.
 * **Grupo**: El grupo asignado a la tarea. Selecciónelo de la lista desplegable.
-* **Motivo de espera**: Indique si el ticket/cambio/proyecto debe ponerse en espera después de guardar la tarea. Consulte [motivo de espera](https://help.glpi-project.org/glpi-12/assistance/tabs/pending-reason.md) para obtener más información.
+* **Motivo de espera**: Indique si el ticket/cambio/proyecto debe ponerse en espera después de guardar la tarea. Consulte [motivo de espera](pending-reason.md) para obtener más información.
 
 ## Categorías de tareas
 

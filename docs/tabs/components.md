@@ -1,11 +1,9 @@
-[Para ver el índice completo de la documentación, consulte ](llms.txthttps://help.glpi-project.org/llms.txt)[. Las versiones Markdown de las páginas de documentación están disponibles añadiendo ]( a las URL de la página; esta página está disponible como https://help.glpi-project.org/glpi-12/tabs/components.mdMarkdown)[](. Los agentes también pueden buscar y leer esta documentación a través de https://help.glpi-project.org/~gitbook/mcpServidor MCP)`.md`> .
-
 # Componentes
 
 <figure><img src="https://304570660-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fuys4bnfAs7Oe2yWUUh3p%2Fuploads%2FibaUnweLN0KYvShENqr3%2Fcomponents.png?alt=media&amp;token=a7ce54fa-7e3e-4f67-af2a-f8f8d46d5c60" alt=""><figcaption><p>Vista de componentes</p></figcaption></figure>
 
 !!! info
-    Puede agregar cualquier componente haciendo clic en [Añadir un nuevo componente]( en la parte superior de la pantalla. El componente que desea agregar debe existir ya. Si no está en la lista, puede agregar nuevos. https://help.glpi-project.org/glpi-12/setup/components.mdConfiguración > Componentes)****.
+    Puede agregar cualquier componente haciendo clic en **Añadir un nuevo componente** en la parte superior de la pantalla. El componente que desea agregar debe existir ya. Si no está en la lista, puede agregar nuevos desde [Configuración > Componentes](../setup/components.md).
 
     ![](https://304570660-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fuys4bnfAs7Oe2yWUUh3p%2Fuploads%2FcbibSUlRVkDV30fylOKC%2Fcomponents-add.png?alt=media\&token=a15becaf-0762-44f2-916c-e333a37550c5)
 

@@ -1,4 +1,4 @@
-> Para ver el índice completo de la documentación, consulte [llms.txt](https://help.glpi-project.org/llms.txt). Las versiones en Markdown de las páginas de documentación están disponibles agregando `.md` a las URL de las páginas; esta página está disponible como [Markdown](https://help.glpi-project.org/glpi-12/assistance/tabs/solution.md). Los agentes también pueden buscar y leer esta documentación a través de su [servidor MCP](https://help.glpi-project.org/~gitbook/mcp).
+> Para ver el índice completo de la documentación, consulte [llms.txt](https://help.glpi-project.org/llms.txt). Las versiones en Markdown de las páginas de documentación están disponibles agregando `.md` a las URL de las páginas; esta página está disponible como [Markdown](solution.md). Los agentes también pueden buscar y leer esta documentación a través de su [servidor MCP](https://help.glpi-project.org/~gitbook/mcp).
 
 # Solución
 
@@ -112,7 +112,7 @@ Para administrar el período después del cual un ticket debe cambiar del estado
 
     La depuración de los ticket cerrados se gestiona mediante la acción automática "**`purgeticket`**".
 
-    Revise sus acciones automáticas para activar la(s) opción(es) seleccionada(s) (**`Setup`** > **`Automatic actions`** o vaya a [acciones automáticas](https://help.glpi-project.org/glpi-12/setup/crontasks.md) para más detalles).
+    Revise sus acciones automáticas para activar la(s) opción(es) seleccionada(s) (**`Setup`** > **`Automatic actions`** o vaya a [acciones automáticas](../../setup/crontasks.md) para más detalles).
 
 
 ---

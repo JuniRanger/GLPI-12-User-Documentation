@@ -1,4 +1,4 @@
-> Para consultar el índice completo de la documentación, consulte [llms.txt](https://help.glpi-project.org/llms.txt). Las versiones en Markdown de las páginas de documentación están disponibles añadiendo `.md` a las URL de las páginas; esta página está disponible como [Markdown](https://help.glpi-project.org/glpi-12/administration/entities.md). Los agentes también pueden buscar y leer esta documentación a través de su [servidor MCP](https://help.glpi-project.org/~gitbook/mcp).
+> Para consultar el índice completo de la documentación, consulte [llms.txt](https://help.glpi-project.org/llms.txt). Las versiones en Markdown de las páginas de documentación están disponibles añadiendo `.md` a las URL de las páginas; esta página está disponible como [Markdown](entities.md). Los agentes también pueden buscar y leer esta documentación a través de su [servidor MCP](https://help.glpi-project.org/~gitbook/mcp).
 
 # Entidades
 
@@ -298,7 +298,7 @@ Las posibles acciones automáticas son:
 
 ### Software
 
-La opción *Entidad para la creación de software* permite redirigir la creación de software a otra Entidad en un nivel superior de la jerarquía. Esta funcionalidad se aplica a *todo* el software de la Entidad; si la redirección debe definirse solo para algún software, se debe utilizar el [diccionario de software](https://help.glpi-project.org/glpi-12/administration/dictionnaries.md).
+La opción *Entidad para la creación de software* permite redirigir la creación de software a otra Entidad en un nivel superior de la jerarquía. Esta funcionalidad se aplica a *todo* el software de la Entidad; si la redirección debe definirse solo para algún software, se debe utilizar el [diccionario de software](dictionnaries.md).
 
 ### Transferencia
 
@@ -342,7 +342,7 @@ Esta pestaña le permite configurar reglas CSS personalizadas por cada Entidad, 
 
 ![custom your CSS entity](https://content.gitbook.com/content/uys4bnfAs7Oe2yWUUh3p/blobs/q1BSR9ddm68oJqV8PNtg/custom_css.png)
 
-<a href="https://help.glpi-project.org/glpi-12/advanced-configuration/custom_palettes.md" class="button secondary">Ver Creación de paletas</a>
+<a href="../../advanced-configuration/custom_palettes.md" class="button secondary">Ver Creación de paletas</a>
 
 ***
 
@@ -374,7 +374,7 @@ Para la página de GLPI y la página externa, puede elegir:
 
 Para los formularios, se pueden crear desde **`Administration`** *> **`Forms`***, consulta el artículo dedicado para obtener más información
 
-<a href="https://help.glpi-project.org/glpi-12/administration/forms.md" class="button secondary">Ir a Formularios</a>
+<a href="../../administration/forms.md" class="button secondary">Ir a Formularios</a>
 
 ### Ilustraciones personalizadas
 
@@ -394,7 +394,7 @@ Estos elementos se pueden traducir al idioma deseado para que coincidan con el i
 
 Estas traducciones están disponibles en **`Setup`** > **`General`** > **`Helpdesk`**.
 
-<a href="https://help.glpi-project.org/glpi-12/setup/general/helpdesk-translation.md" class="button secondary" data-icon="language">Ir a las traducciones del Helpdesk</a>
+<a href="../../setup/general/helpdesk-translation.md" class="button secondary" data-icon="language">Ir a las traducciones del Helpdesk</a>
 
 ***
 
@@ -422,7 +422,7 @@ Esta pestaña permite crear reglas
 
 * **Asignación de un ticket creado a través de un receptor de correo**; si la regla debe basarse en criterios, se debe abrir la regla recién creada para definir dichos criterios. Las reglas que ya son aplicables a la entidad actual también se muestran.
 
-<a href="https://help.glpi-project.org/glpi-12/administration/rules.md" class="button secondary">Ir a Reglas</a>
+<a href="../../administration/rules.md" class="button secondary">Ir a Reglas</a>
 
 ***
 
@@ -430,7 +430,7 @@ Esta pestaña permite crear reglas
 
 La pestaña de documentos permite vincular diferentes tipos de archivos a un material (PDF, txt, png, etc.). Puede adjuntar un documento ya cargado en GLPI o agregar uno nuevo directamente desde esta pestaña.
 
-<a href="https://help.glpi-project.org/glpi-12/tabs/documents.md" class="button secondary">Ir a Documentos</a>
+<a href="../../tabs/documents.md" class="button secondary">Ir a Documentos</a>
 
 ***
 

@@ -1,5 +1,3 @@
-[Para ver el índice completo de la documentación, consulte ](llms.txthttps://help.glpi-project.org/llms.txt)[. Las versiones Markdown de las páginas de documentación están disponibles añadiendo ]( a las URLs de la página; esta página está disponible como https://help.glpi-project.org/glpi-12/setup/notifications/alarm_options.mdMarkdown)[](. Los agentes también pueden buscar y leer esta documentación a través de https://help.glpi-project.org/~gitbook/mcpServidor MCP)`.md`> .
-
 # Opciones de alarma
 
 A nivel de entidad, puede configurar las opciones de alarma (alarmas de stock de cartuchos/materiales, alarmas de vencimiento, etc.). Por defecto, estas opciones heredarán el valor de la entidad padre.

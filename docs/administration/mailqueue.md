@@ -1,12 +1,12 @@
-> Para ver el índice completo de la documentación, consulte [llms.txt](https://help.glpi-project.org/llms.txt). Las versiones en Markdown de las páginas de documentación están disponibles agregando `.md` a las URL de las páginas; esta página está disponible como [Markdown](https://help.glpi-project.org/glpi-12/administration/mailqueue.md). Los agentes también pueden buscar y leer esta documentación a través de su [servidor MCP](https://help.glpi-project.org/~gitbook/mcp).
+> Para ver el índice completo de la documentación, consulte [llms.txt](https://help.glpi-project.org/llms.txt). Las versiones en Markdown de las páginas de documentación están disponibles agregando `.md` a las URL de las páginas; esta página está disponible como [Markdown](mailqueue.md). Los agentes también pueden buscar y leer esta documentación a través de su [servidor MCP](https://help.glpi-project.org/~gitbook/mcp).
 
 # Cola de notificaciones
 
 Todos los correos electrónicos de notificación pasan por una cola antes de su entrega real. Esto permite mantener un historial y una lista de los diversos correos electrónicos enviados.
 
-Una acción automática (`queuedmail`) permite el envío de correos electrónicos pendientes (consulte [Configurar acciones automáticas](https://help.glpi-project.org/glpi-12/setup/crontasks.md)). Otra acción automática (`queuemailclean`) limpia la cola conservando únicamente los correos electrónicos recientes.
+Una acción automática (`queuedmail`) permite el envío de correos electrónicos pendientes (consulte [Configurar acciones automáticas](../setup/crontasks.md)). Otra acción automática (`queuemailclean`) limpia la cola conservando únicamente los correos electrónicos recientes.
 
-El retraso aplicado para el envío de notificaciones se puede definir a nivel de entidad, consulte [administración por entidad](https://help.glpi-project.org/glpi-12/administration/entities.md)). Esto permite, por ejemplo, en el caso de múltiples modificaciones rápidas de un objeto, enviar una sola notificación.
+El retraso aplicado para el envío de notificaciones se puede definir a nivel de entidad, consulte [administración por entidad](entities.md)). Esto permite, por ejemplo, en el caso de múltiples modificaciones rápidas de un objeto, enviar una sola notificación.
 
 !!! warning
     el uso de la cola no funciona para un cambio, problema o ticket en sí, sino solo para un subobjeto. Por ejemplo, al cambiar el impacto de un ticket, el correo electrónico se enviará de inmediato; por otro lado, en caso de adición o modificación de un seguimiento, una tarea, una solicitud de validación... el correo electrónico se colocará en la cola.

@@ -1,4 +1,4 @@
-> Para ver el índice completo de la documentación, consulte [llms.txt](https://help.glpi-project.org/llms.txt). Las versiones en Markdown de las páginas de documentación están disponibles agregando `.md` a las URL de las páginas; esta página está disponible como [Markdown](https://help.glpi-project.org/glpi-12/assets/tabs/network-ports.md). Los agentes también pueden buscar y leer esta documentación a través de su [servidor MCP](https://help.glpi-project.org/~gitbook/mcp).
+> Para ver el índice completo de la documentación, consulte [llms.txt](https://help.glpi-project.org/llms.txt). Las versiones en Markdown de las páginas de documentación están disponibles agregando `.md` a las URL de las páginas; esta página está disponible como [Markdown](network-ports.md). Los agentes también pueden buscar y leer esta documentación a través de su [servidor MCP](https://help.glpi-project.org/~gitbook/mcp).
 
 # Puertos de red
 
@@ -8,7 +8,7 @@ Un puerto de red representa la salida de una interfaz de red en un hardware dete
 
 Es posible agregar una o más VLAN a un puerto de red; estas VLAN se definen mediante un nombre, un comentario opcional y un número de VLAN.
 
-Se puede asociar uno o más [nombre de red](https://help.glpi-project.org/glpi-12/setup/dropdowns/internet.md) a cada puerto de red. Esto se puede hacer en la pestaña `Network name`.
+Se puede asociar uno o más [nombre de red](../../setup/dropdowns/internet.md) a cada puerto de red. Esto se puede hacer en la pestaña `Network name`.
 
 !!! info
     Cuando un puerto de red tiene un solo nombre de red, este nombre se muestra en el formulario del propio puerto de red y es posible modificar el nombre directamente. También es posible modificar el nombre de red a través de su propio formulario, accesible haciendo clic en el enlace debajo del nombre.

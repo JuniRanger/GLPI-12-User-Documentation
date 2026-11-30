@@ -1,4 +1,4 @@
-> Para ver el índice completo de la documentación, consulte [llms.txt](https://help.glpi-project.org/llms.txt). Las versiones en Markdown de las páginas de documentación están disponibles agregando `.md` a las URL de las páginas; esta página está disponible en [Markdown](https://help.glpi-project.org/glpi-12/setup/authentication/configuration.md). Los agentes también pueden buscar y leer esta documentación a través de su [servidor MCP](https://help.glpi-project.org/~gitbook/mcp).
+> Para ver el índice completo de la documentación, consulte [llms.txt](https://help.glpi-project.org/llms.txt). Las versiones en Markdown de las páginas de documentación están disponibles agregando `.md` a las URL de las páginas; esta página está disponible en [Markdown](configuration.md). Los agentes también pueden buscar y leer esta documentación a través de su [servidor MCP](https://help.glpi-project.org/~gitbook/mcp).
 
 # Configurar autenticación externa
 
@@ -57,8 +57,8 @@ Las fuentes de autenticación externa que se pueden utilizar en GLPI son:
 
 Las fuentes de autenticación externa que se pueden utilizar dentro de GLPI son:
 
-* [Directorios LDAP](https://help.glpi-project.org/glpi-12/setup/authentication/ldap.md)
-* [Servidores de correo electrónico](https://help.glpi-project.org/glpi-12/setup/authentication/imap.md)
+* [Directorios LDAP](ldap.md)
+* [Servidores de correo electrónico](imap.md)
 * [Servidor CAS](#auth_cas)
 * [Certificado x509](#auth_x509)
 * [Delegar la autenticación al servidor web](#auth_other)

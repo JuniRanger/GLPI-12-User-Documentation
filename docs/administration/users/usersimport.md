@@ -1,4 +1,4 @@
-> Para ver el índice completo de la documentación, consulte [llms.txt](https://help.glpi-project.org/llms.txt). Las versiones en Markdown de las páginas de documentación están disponibles agregando `.md` a las URL de las páginas; esta página está disponible como [Markdown](https://help.glpi-project.org/glpi-12/administration/users/usersimport.md). Los agentes también pueden buscar y leer esta documentación a través de su [servidor MCP](https://help.glpi-project.org/~gitbook/mcp).
+> Para ver el índice completo de la documentación, consulte [llms.txt](https://help.glpi-project.org/llms.txt). Las versiones en Markdown de las páginas de documentación están disponibles agregando `.md` a las URL de las páginas; esta página está disponible como [Markdown](usersimport.md). Los agentes también pueden buscar y leer esta documentación a través de su [servidor MCP](https://help.glpi-project.org/~gitbook/mcp).
 
 # Importar usuarios
 
@@ -29,16 +29,16 @@ La información personal del usuario se puede importar bajo ciertas condiciones 
 
 Este botón está disponible cuando al Perfil se le otorga la autorización *Adición externa* de usuario. GLPI permite a los usuarios realizar búsquedas avanzadas en un directorio LDAP.
 
-<a href="https://help.glpi-project.org/glpi-12/setup/authentication/ldap.md" class="button secondary">Ir a Configuración LDAP</a>
+<a href="../../../setup/authentication/ldap.md" class="button secondary">Ir a Configuración LDAP</a>
 
-La interfaz está restringida a la lista de Entidad para las cuales el usuario conectado de GLPI tiene autorización (consulte [Administer user profiles](https://help.glpi-project.org/glpi-12/administration/profiles/profiles.md)).
+La interfaz está restringida a la lista de Entidad para las cuales el usuario conectado de GLPI tiene autorización (consulte [Administer user profiles](../profiles/profiles.md)).
 
-Una vez que se selecciona una Entidad (si GLPI está en modo de múltiples entidades o si el usuario conectado tiene autorización para varias entidades), se muestra una lista de criterios basada en la información personal recopilada del directorio. La sintaxis de búsqueda para los campos es similar a la sintaxis del motor de búsqueda de GLPI (consulte [Search](https://help.glpi-project.org/glpi-12/search/search.md)). La búsqueda se puede limitar a los usuarios agregados o modificados en el directorio durante un intervalo de tiempo determinado siguiendo el enlace *Activate date filtering*.
+Una vez que se selecciona una Entidad (si GLPI está en modo de múltiples entidades o si el usuario conectado tiene autorización para varias entidades), se muestra una lista de criterios basada en la información personal recopilada del directorio. La sintaxis de búsqueda para los campos es similar a la sintaxis del motor de búsqueda de GLPI (consulte [Search](../../search/search.md)). La búsqueda se puede limitar a los usuarios agregados o modificados en el directorio durante un intervalo de tiempo determinado siguiendo el enlace *Activate date filtering*.
 
 !!! info
 
     * Para poder utilizar la interfaz simplificada, primero se deben haber configurado los parámetros LDAP para la Entidad utilizando *Administration > Entity* para asignar un directorio a la Entidad o se debe haber definido un directorio predeterminado.
-    * Esta opción, junto con la búsqueda por criterios, permite omitir el límite de registros devueltos por el directorio para una solicitud LDAP (consulte [Authenticate users with LDAP directories](https://help.glpi-project.org/glpi-12/setup/authentication/ldap.md))
+    * Esta opción, junto con la búsqueda por criterios, permite omitir el límite de registros devueltos por el directorio para una solicitud LDAP (consulte [Authenticate users with LDAP directories](../../setup/authentication/ldap.md))
     * La interfaz simplificada no requiere autorización de escritura para los usuarios. Por lo tanto, un administrador de Activos o un técnico puede importar usuarios desde el directorio sin tener acceso a estos usuarios importados después de la importación. Esta opción es útil, por ejemplo, para un centro de llamadas o para un directorio del cual no se desea una importación masiva de usuarios.
 
 ### Modo simple

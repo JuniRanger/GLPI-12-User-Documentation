@@ -1,5 +1,3 @@
-[Para ver el índice completo de la documentación, consulte ](llms.txthttps://help.glpi-project.org/llms.txt)[. Las versiones Markdown de las páginas de documentación están disponibles añadiendo ]( a las URL de la página; esta página está disponible como https://help.glpi-project.org/glpi-12/welcome-to-glpi-12/helpdesk-portal.mdMarkdown)[](. Los agentes también pueden buscar y leer esta documentación a través de https://help.glpi-project.org/~gitbook/mcpServidor MCP)`.md`> .
-
 # Portal de soporte técnico
 
 El portal de soporte técnico sirve como centro para los usuarios con un perfil de autoayuda. Facilita la comunicación y centraliza todos los procesos relacionados con la informática y la logística.
@@ -16,7 +14,7 @@ Desde esta área de autoservicio, puede: en solo unos pocos clics:
 
 **Consultar la Base de conocimiento**: Acceda a guías prácticas, tutoriales y respuestas a preguntas frecuentes para resolver problemas de forma independiente.
 
-<a href="https://help.glpi-project.org/glpi-12/administration/entities.md#helpdesk-home" class="button secondary" data-icon="palette">Reservar recursos</a>: Solicitar equipos de préstamo (vehículos, proyectores, ordenadores portátiles) según sea necesario.
+<a href="../../administration/entities.md#helpdesk-home" class="button secondary" data-icon="palette">Reservar recursos</a>: Solicitar equipos de préstamo (vehículos, proyectores, ordenadores portátiles) según sea necesario.
 
 Puede personalizar este espacio para adaptarlo a sus necesidades específicas y, por lo tanto, mejorar la experiencia del usuario.
 

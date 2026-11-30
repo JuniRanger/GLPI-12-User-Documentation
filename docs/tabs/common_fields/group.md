@@ -1,4 +1,3 @@
-[Para ver el índice completo de la documentación, consulte ](llms.txthttps://help.glpi-project.org/llms.txt)[. Las versiones Markdown de las páginas de documentación están disponibles añadiendo ]( a las URL de la página; esta página está disponible como https://help.glpi-project.org/glpi-12/tabs/common_fields/group.mdMarkdown)[](. Los agentes también pueden buscar y leer esta documentación a través de https://help.glpi-project.org/~gitbook/mcpServidor MCP)`.md`> .
 ![user](https://content.gitbook.com/content/uys4bnfAs7Oe2yWUUh3p/blobs/PyrvTOZ55yNhQ50DVHGp/group.png)Grupo
 
 Este campo, al igual que el campo de usuario, corresponde a la pertenencia del objeto de GLPI. Puede agregar un grupo manualmente o crear un grupo directamente utilizando este campo.
@@ -51,7 +50,7 @@ O bien, ingrese al grupo que desee y haga clic en ![delete location](https://con
 **
 
 **
-Para obtener más información, consulte [grupos](https://help.glpi-project.org/glpi-12/administration/groups.md)
+Para obtener más información, consulte [grupos](../../administration/groups.md)
 {% endhint %}
 
 

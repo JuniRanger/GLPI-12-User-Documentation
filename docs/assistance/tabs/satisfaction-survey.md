@@ -1,8 +1,8 @@
-> Para ver el índice completo de la documentación, consulte [llms.txt](https://help.glpi-project.org/llms.txt). Las versiones en Markdown de las páginas de documentación están disponibles agregando `.md` a las URL de las páginas; esta página está disponible como [Markdown](https://help.glpi-project.org/glpi-12/assistance/tabs/satisfaction-survey.md). Los agentes también pueden buscar y leer esta documentación a través de su [servidor MCP](https://help.glpi-project.org/~gitbook/mcp).
+> Para ver el índice completo de la documentación, consulte [llms.txt](https://help.glpi-project.org/llms.txt). Las versiones en Markdown de las páginas de documentación están disponibles agregando `.md` a las URL de las páginas; esta página está disponible como [Markdown](satisfaction-survey.md). Los agentes también pueden buscar y leer esta documentación a través de su [servidor MCP](https://help.glpi-project.org/~gitbook/mcp).
 
 # Encuesta de satisfacción
 
-Se activa una encuesta de satisfacción cuando el estado del ticket se establece en *Closed* y transcurre el retraso de activación. Este retraso de activación se parametriza a nivel de Entidad (consulte [Delegar la administración a nivel de Entidad](https://help.glpi-project.org/glpi-12/administration/entities.md)).
+Se activa una encuesta de satisfacción cuando el estado del ticket se establece en *Closed* y transcurre el retraso de activación. Este retraso de activación se parametriza a nivel de Entidad (consulte [Delegar la administración a nivel de Entidad](../../administration/entities.md)).
 
 !!! info
     La tarea automática que activa la encuesta debe estar activada.
@@ -11,7 +11,7 @@ Cuando el ticket se cierra, se puede enviar una notificación al solicitante que
 
 El solicitante puede entonces seleccionar el nivel de satisfacción (de 0 a 10 según la configuración deseada, representado en estrellas) sobre la solución del ticket. También se puede agregar un comentario.
 
-Las estadísticas sobre las encuestas están disponibles en [estadísticas](https://help.glpi-project.org/glpi-12/assistance/statistics.md).
+Las estadísticas sobre las encuestas están disponibles en [estadísticas](../statistics.md).
 
 !!! info
 

@@ -1,5 +1,3 @@
-[Para ver el índice completo de la documentación, consulte ](llms.txthttps://help.glpi-project.org/llms.txt)[. Las versiones Markdown de las páginas de documentación están disponibles añadiendo ]( a las URL de la página; esta página está disponible como https://help.glpi-project.org/glpi-12/tabs/common_fields/snmp_credentials.mdMarkdown)[](. Los agentes también pueden buscar y leer esta documentación a través de https://help.glpi-project.org/~gitbook/mcpServidor MCP)`.md`> .
-
 # Credenciales SNMP
 
 Las credenciales SNMP son parámetros utilizados para permitir que GLPI interactúe con dispositivos de red a través del protocolo SNMP (Simple Network Management Protocol). Se utilizan para obtener automáticamente información sobre los dispositivos para la gestión de inventario.

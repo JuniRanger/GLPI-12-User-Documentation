@@ -1,4 +1,4 @@
-> Para ver el índice completo de la documentación, consulte [llms.txt](https://help.glpi-project.org/llms.txt). Las versiones en Markdown de las páginas de documentación están disponibles agregando `.md` a las URL de las páginas; esta página está disponible como [Markdown](https://help.glpi-project.org/glpi-12/welcome-to-glpi-12/the-fundamental-concepts.md). Los agentes también pueden buscar y leer esta documentación a través de su [servidor MCP](https://help.glpi-project.org/~gitbook/mcp).
+> Para ver el índice completo de la documentación, consulte [llms.txt](https://help.glpi-project.org/llms.txt). Las versiones en Markdown de las páginas de documentación están disponibles agregando `.md` a las URL de las páginas; esta página está disponible como [Markdown](the-fundamental-concepts.md). Los agentes también pueden buscar y leer esta documentación a través de su [servidor MCP](https://help.glpi-project.org/~gitbook/mcp).
 
 # Los conceptos fundamentales
 
@@ -64,7 +64,7 @@ Un ticket creado en la entidad Sitio de producción (Lyon) es completamente invi
 {% endstep %}
 {% endstepper %}
 
-<a href="https://help.glpi-project.org/glpi-12/administration/entities.md" class="button secondary" data-icon="layer-group">Más información sobre entidades</a>
+<a href="../../administration/entities.md" class="button secondary" data-icon="layer-group">Más información sobre entidades</a>
 
 ***
 
@@ -100,7 +100,7 @@ Julie trabaja en soporte técnico en Lyon, pero también es una usuaria estánda
 | Sitio de Lyon | Técnico (interfaz estándar)         | Julie puede ver y resolver tickets para sus colegas en Lyon.       |
 | Sitio de París| Ninguno                             | Julie no ve que exista la entidad París.                |
 
-<a href="https://help.glpi-project.org/glpi-12/administration/profiles.md" class="button secondary" data-icon="user-check">Más información sobre perfiles</a>
+<a href="../../administration/profiles.md" class="button secondary" data-icon="user-check">Más información sobre perfiles</a>
 
 ***
 
@@ -109,7 +109,7 @@ Julie trabaja en soporte técnico en Lyon, pero también es una usuaria estánda
 * **Usuarios**: Personas (pueden crearse en la base de datos interna, sincronizarse desde LDAP/Active Directory o mediante otras herramientas como SCIM).
 * **Grupos**: Conjuntos de usuarios. Un concepto importante para el trabajo colaborativo. Por ejemplo, asignar un ticket al grupo "Soporte Nivel 2" en lugar de directamente a Julie. En caso de ausencia, se evita la interrupción del servicio.
 
-<a href="https://help.glpi-project.org/glpi-12/administration/users.md" class="button secondary" data-icon="users">Más información sobre grupos y usuarios</a>
+<a href="../../administration/users.md" class="button secondary" data-icon="users">Más información sobre grupos y usuarios</a>
 
 
 ---

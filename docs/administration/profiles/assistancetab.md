@@ -1,4 +1,4 @@
-> Para ver el índice completo de la documentación, consulte [llms.txt](https://help.glpi-project.org/llms.txt). Las versiones en Markdown de las páginas de documentación están disponibles agregando `.md` a las URL de las páginas; esta página está disponible como [Markdown](https://help.glpi-project.org/glpi-12/administration/profiles/assistancetab.md). Los agentes también pueden buscar y leer esta documentación a través de su [servidor MCP](https://help.glpi-project.org/~gitbook/mcp).
+> Para ver el índice completo de la documentación, consulte [llms.txt](https://help.glpi-project.org/llms.txt). Las versiones en Markdown de las páginas de documentación están disponibles agregando `.md` a las URL de las páginas; esta página está disponible como [Markdown](assistancetab.md). Los agentes también pueden buscar y leer esta documentación a través de su [servidor MCP](https://help.glpi-project.org/~gitbook/mcp).
 
 # Pestaña Asistencia
 
@@ -94,7 +94,7 @@ Esta opción permite a los usuarios mencionar a personas en sus tickets/seguimie
 
 ### Interfaz estándar
 
-No se detallarán los campos comunes con la interfaz simplificada. No se enumerarán los 7 permisos estándar (consulte [Descripción de permisos](https://help.glpi-project.org/glpi-12/administration/profiles/profiles.md)).
+No se detallarán los campos comunes con la interfaz simplificada. No se enumerarán los 7 permisos estándar (consulte [Descripción de permisos](profiles.md)).
 
 #### Plantilla y objetos ITIL
 

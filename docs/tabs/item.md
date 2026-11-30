@@ -1,5 +1,3 @@
-[Para ver el índice completo de la documentación, consulte ](llms.txthttps://help.glpi-project.org/llms.txt)[. Las versiones Markdown de las páginas de documentación están disponibles añadiendo ]( a las URL de la página; esta página está disponible como https://help.glpi-project.org/glpi-12/tabs/item.mdMarkdown)[](. Los agentes también pueden buscar y leer esta documentación a través de https://help.glpi-project.org/~gitbook/mcpServidor MCP)`.md`> .
-
 # Elementos
 
 ## Enlazar un dispositivo
@@ -18,7 +16,7 @@ Puede adjuntar cualquier elemento de la siguiente lista:
 * Sala de servidores
 * Software
 
-Puede integrar sus propios dispositivos o, si los [perfil](https://help.glpi-project.org/glpi-12/administration/profiles/assistancetab.md) permite, cualquier otro dispositivo.
+Puede integrar sus propios dispositivos o, si los [perfil](../administration/profiles/assistancetab.md) permite, cualquier otro dispositivo.
 
 ![add one of my device](https://content.gitbook.com/content/uys4bnfAs7Oe2yWUUh3p/blobs/wGVtNOpFaiY4qthILPUZ/changes-link-item.png)Si desea vincular uno de sus dispositivos, selecciónelo en "Mis dispositivos". También puede buscar un material directamente utilizando la barra de búsqueda.
 

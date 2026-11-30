@@ -1,4 +1,4 @@
-> Para ver el índice completo de la documentación, consulte [llms.txt](https://help.glpi-project.org/llms.txt). Las versiones en Markdown de las páginas de documentación están disponibles agregando `.md` a las URL de las páginas; esta página está disponible como [Markdown](https://help.glpi-project.org/glpi-12/management/data-centers.md). Los agentes también pueden buscar y leer esta documentación a través de su [servidor MCP](https://help.glpi-project.org/~gitbook/mcp).
+> Para ver el índice completo de la documentación, consulte [llms.txt](https://help.glpi-project.org/llms.txt). Las versiones en Markdown de las páginas de documentación están disponibles agregando `.md` a las URL de las páginas; esta página está disponible como [Markdown](data-centers.md). Los agentes también pueden buscar y leer esta documentación a través de su [servidor MCP](https://help.glpi-project.org/~gitbook/mcp).
 
 # Centros de datos
 
@@ -22,7 +22,7 @@ El centro de datos en sí es un objeto muy simple, con un nombre y una ubicació
 
 El análisis de impacto permite elaborar un diagrama de infraestructura que muestra las dependencias y los impactos en caso de pérdida de equipos. Este se puede guardar y exportar.
 
-<a href="https://help.glpi-project.org/glpi-12/tabs/impact_analysis.md" class="button secondary">Ir al Análisis de impacto</a>
+<a href="../../tabs/impact_analysis.md" class="button secondary">Ir al Análisis de impacto</a>
 
 ***
 
@@ -32,7 +32,7 @@ Esta pestaña muestra las salas de servidores asociadas al centro de datos y per
 
 ![List of server rooms attached to the data center](https://304570660-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fuys4bnfAs7Oe2yWUUh3p%2Fuploads%2Fgit-blob-0f1647737951e9b08fea2b6e42cb29ad54664c95%2Froom-server.png?alt=media)
 
-<a href="https://help.glpi-project.org/glpi-12/management/data-centers/server-room.md" class="button secondary">Ir a las salas de servidores</a>
+<a href="../../management/data-centers/server-room.md" class="button secondary">Ir a las salas de servidores</a>
 
 ***
 

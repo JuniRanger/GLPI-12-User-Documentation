@@ -1,4 +1,4 @@
-> Para ver el índice completo de la documentación, consulte [llms.txt](https://help.glpi-project.org/llms.txt). Las versiones en Markdown de las páginas de documentación están disponibles agregando `.md` a las URL de las páginas; esta página está disponible como [Markdown](https://help.glpi-project.org/glpi-12/setup/collectors.md). Los agentes también pueden buscar y leer esta documentación a través de su [servidor MCP](https://help.glpi-project.org/~gitbook/mcp).
+> Para ver el índice completo de la documentación, consulte [llms.txt](https://help.glpi-project.org/llms.txt). Las versiones en Markdown de las páginas de documentación están disponibles agregando `.md` a las URL de las páginas; esta página está disponible como [Markdown](collectors.md). Los agentes también pueden buscar y leer esta documentación a través de su [servidor MCP](https://help.glpi-project.org/~gitbook/mcp).
 
 # Receptores
 
@@ -79,7 +79,7 @@ Los receptores que tengan errores se indicarán encima de la lista. En ese caso,
 
 <figure><img src="https://content.gitbook.com/content/uys4bnfAs7Oe2yWUUh3p/blobs/ahmyYq04D4vGx7PNCDV9/receiver_auto_actions.png" alt=""><figcaption><p>Descripción general de las acciones automáticas del colector</p></figcaption></figure>
 
-Una [acción automática](https://help.glpi-project.org/glpi-12/setup/crontasks.md) realizará la importación en los receptores configurados; el tiempo entre dos ejecuciones se puede configurar en el formulario de tarea automatizada.
+Una [acción automática](crontasks.md) realizará la importación en los receptores configurados; el tiempo entre dos ejecuciones se puede configurar en el formulario de tarea automatizada.
 
 Otra acción automática enviará notificaciones cuando cualquier colector falle repetidamente al importar correos electrónicos. Consulte la [configuración de notificaciones](https://github.com/glpi-network/gitbook/blob/develop/manual/modules/configuration/modules/configuration/notifications.md).
 

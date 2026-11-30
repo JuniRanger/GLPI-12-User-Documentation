@@ -1,10 +1,10 @@
-> Para ver el índice completo de la documentación, consulte [llms.txt](https://help.glpi-project.org/llms.txt). Las versiones en Markdown de las páginas de documentación están disponibles agregando `.md` a las URL de las páginas; esta página está disponible como [Markdown](https://help.glpi-project.org/glpi-12/administration/profiles/administrationtab.md). Los agentes también pueden buscar y leer esta documentación a través de su [servidor MCP](https://help.glpi-project.org/~gitbook/mcp).
+> Para ver el índice completo de la documentación, consulte [llms.txt](https://help.glpi-project.org/llms.txt). Las versiones en Markdown de las páginas de documentación están disponibles agregando `.md` a las URL de las páginas; esta página está disponible como [Markdown](administrationtab.md). Los agentes también pueden buscar y leer esta documentación a través de su [servidor MCP](https://help.glpi-project.org/~gitbook/mcp).
 
 # Pestaña Administración
 
 ## Permisos de administración
 
-No se enumerarán los 7 permisos estándar (consulte la [Descripción de permisos](https://help.glpi-project.org/glpi-12/administration/profiles/profiles.md)).
+No se enumerarán los 7 permisos estándar (consulte la [Descripción de permisos](profiles.md)).
 
 !!! warning
     Algunos permisos seaplican de forma global en GLPI, otros permisos se pueden delegar localmente. Esto se indica mediante el color de las zonas de permisos, como se describe en la imagen a continuación.

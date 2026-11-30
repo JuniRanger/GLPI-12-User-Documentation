@@ -1,5 +1,3 @@
-[Para ver el índice completo de la documentación, consulte ](llms.txthttps://help.glpi-project.org/llms.txt)[. Las versiones Markdown de las páginas de documentación están disponibles añadiendo ]( a las URL de la página; esta página está disponible como https://help.glpi-project.org/glpi-12/welcome-to-glpi-12/dahsboard.mdMarkdown)[](. Los agentes también pueden buscar y leer esta documentación a través de https://help.glpi-project.org/~gitbook/mcpServidor MCP)`.md`> .
-
 # Panel de control
 
 Los paneles de control de GLPI permiten visualizar datos de ITSM en tiempo real para gestionar las actividades de soporte y los activos de TI.
@@ -68,7 +66,7 @@ Si hace clic en el icono de edición, se ofrecerán varias opciones para modific
 
 La barra de acciones en la parte superior derecha le permite modificar, copiar o compartir sus paneles. Esta opción está disponible si tiene los permisos correspondientes. Consulte la sección de perfil para obtener más información.
 
-<a href="https://help.glpi-project.org/glpi-12/administration/profiles/configurationtab.md" class="button secondary" data-icon="address-card">Ver perfiles</a>
+<a href="../../administration/profiles/configurationtab.md" class="button secondary" data-icon="address-card">Ver perfiles</a>
 
 <table data-search="false"><thead><tr><th width="136" align="center">Icono</th><th>Acción</th></tr></thead><tbody><tr><td align="center"><i class="fa-arrows-rotate-reverse">:flechas-rotar-en-sentido-contrario:</i></td><td>Permite la actualización automática</td></tr><tr><td align="center"><i class="fa-moon">:luna:</i></td><td>Activa el modo oscuro para los paneles de control</td></tr><tr><td align="center"><i class="fa-copy">:copia:</i></td><td>Panel duplicado</td></tr><tr><td align="center"><i class="fa-share-nodes">:compartir_nodos:</i></td><td>Panel de control compartido</td></tr><tr><td align="center"><i class="fa-trash-can">:cubo de basura:</i></td><td>Mover el panel de control a la papelera</td></tr><tr><td align="center"><i class="fa-pen-to-square">:pen-to-square:</i></td><td>Editar panel de control</td></tr><tr><td align="center"><i class="fa-expand">:expandir:</i></td><td>Configurar el panel de control en pantalla completa</td></tr></tbody></table>
 

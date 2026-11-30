@@ -1,11 +1,11 @@
-> Para ver el índice completo de la documentación, consulte [llms.txt](https://help.glpi-project.org/llms.txt). Las versiones en Markdown de las páginas de documentación están disponibles agregando `.md` a las URL de las páginas; esta página está disponible como [Markdown](https://help.glpi-project.org/glpi-12/assets/tabs/components.md). Los agentes también pueden buscar y leer esta documentación a través de su [servidor MCP](https://help.glpi-project.org/~gitbook/mcp).
+> Para ver el índice completo de la documentación, consulte [llms.txt](https://help.glpi-project.org/llms.txt). Las versiones en Markdown de las páginas de documentación están disponibles agregando `.md` a las URL de las páginas; esta página está disponible como [Markdown](components.md). Los agentes también pueden buscar y leer esta documentación a través de su [servidor MCP](https://help.glpi-project.org/~gitbook/mcp).
 
 # Componentes
 
 Esta pestaña, llamada `Components` y visible en una entrada de `Computer`, permite administrar los componentes de hardware de una computadora.
 
 !!! info
-    La adición o administración de componentes se encuentra en el menú [Configuración > Componentes](https://help.glpi-project.org/glpi-12/setup/components.md).
+    La adición o administración de componentes se encuentra en el menú [Configuración > Componentes](../../setup/components.md).
 
 !!! info
     Si se utilizan varios componentes del mismo tipo, se agruparán en la vista.
@@ -30,12 +30,12 @@ La selección a la derecha de la columna de tipo (línea gris) permite seleccion
     > A continuación, se muestran varias pestañas:
     >
     > * Pestaña "Elemento - Nombre del enlace del componente": enumera las características de este componente
-    > * [Pestaña "Gestión"](https://help.glpi-project.org/glpi-12/setup/general/management.md) : administrar información administrativa y contable
-    > * [Pestaña "Documentos"](https://help.glpi-project.org/glpi-12/management/documents.md) : documentos adjuntos
-    > * [Pestaña "Historial"](https://help.glpi-project.org/glpi-12/tabs/historical.md) : historial de modificaciones
-    > * [Pestaña "Contrato"](https://help.glpi-project.org/glpi-12/tabs/contracts.md) : gestión de contratos
-    > * [Pestaña "Depuración"](https://help.glpi-project.org/glpi-12/tabs/debug.md) : solo si está conectado en modo de depuración
-    > * [Pestaña "Todo"](https://help.glpi-project.org/glpi-12/tabs/all.md) : toda la información se muestra en una sola página
+    > * [Pestaña "Gestión"](../../setup/general/management.md) : administrar información administrativa y contable
+    > * [Pestaña "Documentos"](../../management/documents.md) : documentos adjuntos
+    > * [Pestaña "Historial"](../../tabs/historical.md) : historial de modificaciones
+    > * [Pestaña "Contrato"](../../tabs/contracts.md) : gestión de contratos
+    > * [Pestaña "Depuración"](../../tabs/debug.md) : solo si está conectado en modo de depuración
+    > * [Pestaña "Todo"](../../tabs/all.md) : toda la información se muestra en una sola página
     >   {% endhint %}
 
 !!! info

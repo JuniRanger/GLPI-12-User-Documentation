@@ -1,10 +1,10 @@
-> Para obtener el índice completo de la documentación, consulte [llms.txt](https://help.glpi-project.org/llms.txt). Las versiones en formato Markdown de las páginas de documentación están disponibles agregando `.md` a los URLs de página; esta página está disponible como [Markdown](https://help.glpi-project.org/glpi-12/setup/dropdowns/calendar.md). Los agentes también pueden buscar y leer esta documentación a través del servidor MCP.
+> Para obtener el índice completo de la documentación, consulte [llms.txt](https://help.glpi-project.org/llms.txt). Las versiones en formato Markdown de las páginas de documentación están disponibles agregando `.md` a los URLs de página; esta página está disponible como [Markdown](calendar.md). Los agentes también pueden buscar y leer esta documentación a través del servidor MCP.
 
 # Calendario
 
 Los calendarios utilizados en GLPI son configurables por entidad. Están caracterizados por períodos de apertura así como períodos de cierre.
 
-Estos calendarios se utilizan en el `SLA` (véase Configurar SLAs) y la [configuración de entidades](https://help.glpi-project.org/glpi-12/administration/entities.md).
+Estos calendarios se utilizan en el `SLA` (véase Configurar SLAs) y la [configuración de entidades](../../administration/entities.md).
 
 ## Calendario
 

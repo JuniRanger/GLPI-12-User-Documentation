@@ -1,4 +1,3 @@
-[Para ver el índice completo de la documentación, consulte ](llms.txthttps://help.glpi-project.org/llms.txt)[. Las versiones Markdown de las páginas de documentación están disponibles añadiendo ]( a las URL de la página; esta página está disponible como https://help.glpi-project.org/glpi-12/tabs/remote-management.mdMarkdown)[](. Los agentes también pueden buscar y leer esta documentación a través de https://help.glpi-project.org/~gitbook/mcpServidor MCP)`.md`> .
 ![View remote management](https://content.gitbook.com/content/uys4bnfAs7Oe2yWUUh3p/blobs/l64GgcC1HgknAU0lekbF/remote-management.png)Gestión remota
 
 La gestión remota se utiliza para referirse al software de acceso remoto instalado en la estación de trabajo, como Teamviewer, Anydesk, etc. Es posible añadir software manualmente si es necesario, pero la información puede obtenerse a través del inventario automático.

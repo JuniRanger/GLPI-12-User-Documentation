@@ -1,4 +1,4 @@
-> Para ver el índice completo de la documentación, consulte [llms.txt](https://help.glpi-project.org/llms.txt). Las versiones en Markdown de las páginas de documentación están disponibles agregando `.md` a las URL de las páginas; esta página está disponible como [Markdown](https://help.glpi-project.org/glpi-12/assets/racks.md). Los agentes también pueden buscar y leer esta documentación a través de su [servidor MCP](https://help.glpi-project.org/~gitbook/mcp).
+> Para ver el índice completo de la documentación, consulte [llms.txt](https://help.glpi-project.org/llms.txt). Las versiones en Markdown de las páginas de documentación están disponibles agregando `.md` a las URL de las páginas; esta página está disponible como [Markdown](racks.md). Los agentes también pueden buscar y leer esta documentación a través de su [servidor MCP](https://help.glpi-project.org/~gitbook/mcp).
 
 # Racks
 
@@ -16,24 +16,24 @@ Un rack es un objeto dedicado en GLPI que representa virtualmente la estructura 
 Cuando agrega un rack (mediante **+ Agregar** en la parte superior de la pantalla), puede agregar cierta información:
 
 * Nombre
-* [Posición en el centro de datos](https://help.glpi-project.org/glpi-12/tabs/common_fields/data_center_position.md)
-* [Ubicación](https://help.glpi-project.org/glpi-12/tabs/common_fields/location.md)
-* [Técnico a cargo](https://help.glpi-project.org/glpi-12/tabs/common_fields/technician_in_charge.md)
-* [Grupo a cargo](https://help.glpi-project.org/glpi-12/tabs/common_fields/group_in_charge.md)
-* [Número de serie](https://help.glpi-project.org/glpi-12/tabs/common_fields/serial_number.md)
-* [Usuario](https://help.glpi-project.org/glpi-12/tabs/common_fields/user.md)
-* [Comentarios](https://help.glpi-project.org/glpi-12/tabs/common_fields/comments.md)
+* [Posición en el centro de datos](../tabs/common_fields/data_center_position.md)
+* [Ubicación](../tabs/common_fields/location.md)
+* [Técnico a cargo](../tabs/common_fields/technician_in_charge.md)
+* [Grupo a cargo](../tabs/common_fields/group_in_charge.md)
+* [Número de serie](../tabs/common_fields/serial_number.md)
+* [Usuario](../tabs/common_fields/user.md)
+* [Comentarios](../tabs/common_fields/comments.md)
 * Posición en la sala
 * Número de unidades
 * Altura
 * Potencia máx. (en vatios)
 * Peso máx.
-* [Estado](https://help.glpi-project.org/glpi-12/tabs/common_fields/status.md)
-* [Tipo de rack](https://help.glpi-project.org/glpi-12/tabs/common_fields/asset_type.md)
-* [Fabricante](https://help.glpi-project.org/glpi-12/tabs/common_fields/manufacturer.md)
-* [Modelo](https://help.glpi-project.org/glpi-12/tabs/common_fields/model.md)
-* [Número de inventario](https://help.glpi-project.org/glpi-12/tabs/common_fields/inventory_number.md)
-* [Grupo](https://help.glpi-project.org/glpi-12/tabs/common_fields/group.md)
+* [Estado](../tabs/common_fields/status.md)
+* [Tipo de rack](../tabs/common_fields/asset_type.md)
+* [Fabricante](../tabs/common_fields/manufacturer.md)
+* [Modelo](../tabs/common_fields/model.md)
+* [Número de inventario](../tabs/common_fields/inventory_number.md)
+* [Grupo](../tabs/common_fields/group.md)
 * [Sala de servidores](https://github.com/glpi-network/gitbook/blob/develop/modules/management/data-centers.md#server-room)
 * Orientación de la puerta en la sala (Norte, Este, Sur, Oeste)
 * Ancho
@@ -47,7 +47,7 @@ Cuando agrega un rack (mediante **+ Agregar** en la parte superior de la pantall
 
 La pestaña Elemento muestra la posición de cada elemento en el rack. Puede modificar, agregar o eliminar un elemento de su parque en su rack.
 
-<a href="https://help.glpi-project.org/glpi-12/assets/tabs/rack_items.md" class="button secondary">Ir a Elemento</a>
+<a href="../../assets/tabs/rack_items.md" class="button secondary">Ir a Elemento</a>
 
 ***
 
@@ -55,7 +55,7 @@ La pestaña Elemento muestra la posición de cada elemento en el rack. Puede mod
 
 El análisis de impacto permite elaborar un diagrama de infraestructura, que muestra las dependencias e impactos en caso de pérdida de equipos. Este se puede guardar y exportar.
 
-<a href="https://help.glpi-project.org/glpi-12/tabs/impact_analysis.md" class="button secondary">Ir a Análisis de impacto</a>
+<a href="../../tabs/impact_analysis.md" class="button secondary">Ir a Análisis de impacto</a>
 
 ***
 
@@ -69,7 +69,7 @@ La gestión de contratos permite:
 * integrar contratos en la gestión financiera de GLPI
 * anticipar y seguir la renovación de contratos.
 
-<a href="https://help.glpi-project.org/glpi-12/tabs/contracts-1.md" class="button secondary">Ir a Contratos</a>
+<a href="../../tabs/contracts-1.md" class="button secondary">Ir a Contratos</a>
 
 ***
 
@@ -77,7 +77,7 @@ La gestión de contratos permite:
 
 La pestaña de documentos le permite vincular diferentes tipos de archivos a un elemento (PDF, txt, png, etc.). Puede adjuntar un documento ya cargado en GLPI o agregar uno nuevo directamente desde esta pestaña.
 
-<a href="https://help.glpi-project.org/glpi-12/tabs/documents.md" class="button secondary">Ir a Documentos</a>
+<a href="../../tabs/documents.md" class="button secondary">Ir a Documentos</a>
 
 ***
 
@@ -85,7 +85,7 @@ La pestaña de documentos le permite vincular diferentes tipos de archivos a un 
 
 Ver todos los ticket vinculados al elemento.
 
-<a href="https://help.glpi-project.org/glpi-12/tabs/tickets-list.md" class="button secondary">Ir a Ticket</a>
+<a href="../../tabs/tickets-list.md" class="button secondary">Ir a Ticket</a>
 
 ***
 
@@ -93,7 +93,7 @@ Ver todos los ticket vinculados al elemento.
 
 Esta pestaña se refiere a todos los problemas relacionados con el hardware. Los problemas también se pueden vincular a ticket, proyectos, etc. Esto le permite tener un escenario completo cuando sea necesario.
 
-<a href="https://help.glpi-project.org/glpi-12/tabs/problems.md" class="button secondary">Ir a problemas</a>
+<a href="../../tabs/problems.md" class="button secondary">Ir a problemas</a>
 
 ***
 
@@ -101,7 +101,7 @@ Esta pestaña se refiere a todos los problemas relacionados con el hardware. Los
 
 Cambio enumera todos los cambios relacionados con un material. Desde esta pestaña, no puedes vincular un cambio directamente, puedes hacerlo desde **`Assistance`** > **`Changes`** > **`Items`**. Puedes crear un nuevo cambio desde esta página, el cual se vinculará al material que hayas seleccionado.
 
-<a href="https://help.glpi-project.org/glpi-12/tabs/changes.md" class="button secondary">Ir a Cambio</a>
+<a href="../../tabs/changes.md" class="button secondary">Ir a Cambio</a>
 
 ***
 
@@ -109,7 +109,7 @@ Cambio enumera todos los cambios relacionados con un material. Desde esta pesta�
 
 La pestaña de reservas te permite reservar equipo, ver el programa de reservas o cancelar la posibilidad de reservar este equipo. De forma predeterminada, el equipo no se puede reservar; primero debes autorizar esta acción manualmente.
 
-<a href="https://help.glpi-project.org/glpi-12/tools/reservations.md" class="button secondary">Ir a Reservas</a>
+<a href="../../tools/reservations.md" class="button secondary">Ir a Reservas</a>
 
 ***
 

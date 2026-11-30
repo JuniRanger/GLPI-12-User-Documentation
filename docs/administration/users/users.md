@@ -1,4 +1,4 @@
-> Para ver el índice completo de la documentación, consulte [llms.txt](https://help.glpi-project.org/llms.txt). Las versiones en Markdown de las páginas de documentación están disponibles agregando `.md` a las URL de las páginas; esta página está disponible como [Markdown](https://help.glpi-project.org/glpi-12/administration/users/users.md). Los agentes también pueden buscar y leer esta documentación a través de su [servidor MCP](https://help.glpi-project.org/~gitbook/mcp).
+> Para ver el índice completo de la documentación, consulte [llms.txt](https://help.glpi-project.org/llms.txt). Las versiones en Markdown de las páginas de documentación están disponibles agregando `.md` a las URL de las páginas; esta página está disponible como [Markdown](users.md). Los agentes también pueden buscar y leer esta documentación a través de su [servidor MCP](https://help.glpi-project.org/~gitbook/mcp).
 
 # Usuarios
 
@@ -10,11 +10,11 @@ La pestaña Usuarios le permite administrar su información (correo, nombre, aut
 ![Global view user](https://304570660-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fuys4bnfAs7Oe2yWUUh3p%2Fuploads%2Fgit-blob-eb68ed6d363a3ea5ba830ddc0fbed89b4fb09033%2Fuser-view.png?alt=media)
 
 !!! tip
-    Puede importar usuarios. Puede consultar [importar usuarios](https://help.glpi-project.org/glpi-12/administration/users/usersimport.md)
+    Puede importar usuarios. Puede consultar [importar usuarios](usersimport.md)
 
 Es posible desactivar un usuario si es necesario. Si se desactiva, el usuario ya no se puede seleccionar en los menús desplegables de tickets o inventarios, pero mantiene los elementos y tickets asociados. Las fechas de validez también pueden definir el intervalo de tiempo de actividad del usuario: la cuenta de usuario se considerará activa solo después de la fecha de inicio y/o antes de la fecha de finalización. Ambas fechas se pueden definir de forma independiente.
 
-Se puede agregar una foto manualmente o importarla automáticamente desde un directorio (consulte [Autenticar usuarios con LDAP](https://help.glpi-project.org/glpi-12/setup/authentication/ldap.md)).
+Se puede agregar una foto manualmente o importarla automáticamente desde un directorio (consulte [Autenticar usuarios con LDAP](../../setup/authentication/ldap.md)).
 
 ***
 
@@ -89,7 +89,7 @@ Esta pestaña enumera los grupos asociados al usuario. La tabla incluye el nombr
 
 Si se otorga el permiso para modificar la autorización del usuario, también es posible asignar un grupo al usuario desde esta pestaña.
 
-<a href="https://help.glpi-project.org/glpi-12/administration/groups.md" class="button secondary">Ir a Grupos</a>
+<a href="../../../administration/groups.md" class="button secondary">Ir a Grupos</a>
 
 ***
 
@@ -97,9 +97,9 @@ Si se otorga el permiso para modificar la autorización del usuario, también es
 
 Esta pestaña permite editar la configuración del usuario. Para poder modificar los datos en esta pestaña, se debe otorgar la autorización de modificación de la configuración general.
 
-La información modificada en esta pestaña tiene prioridad sobre la [configuración general](https://help.glpi-project.org/glpi-12/setup/general/default_values.md) de glpi
+La información modificada en esta pestaña tiene prioridad sobre la [configuración general](../../setup/general/default_values.md) de glpi
 
-<a href="https://help.glpi-project.org/glpi-12/manage-my-preferences/manage-my-preferences.md" class="button secondary">Ir a Preferencias</a>
+<a href="../../../manage-my-preferences/manage-my-preferences.md" class="button secondary">Ir a Preferencias</a>
 
 ***
 
@@ -113,7 +113,7 @@ Elementos utilizados enumera los elementos para los cuales el usuario está defi
 
 Elementos administrados enumera los elementos para los cuales el usuario está definido en el campo *Técnico a cargo* del elemento o para los cuales el usuario es miembro del grupo definido en el campo *Grupo a cargo* del elemento.
 
-<a href="https://help.glpi-project.org/glpi-12/tabs/common_fields/technician_in_charge.md" class="button secondary">Ir a Técnico a cargo</a>
+<a href="../../../tabs/common_fields/technician_in_charge.md" class="button secondary">Ir a Técnico a cargo</a>
 
 ***
 
@@ -121,7 +121,7 @@ Elementos administrados enumera los elementos para los cuales el usuario está d
 
 Consumibles enumera todos los elementos asignados al usuario.
 
-<a href="https://help.glpi-project.org/glpi-12/assets/consumables.md" class="button secondary">Ir a Consumibles</a>
+<a href="../../../assets/consumables.md" class="button secondary">Ir a Consumibles</a>
 
 ***
 
@@ -129,7 +129,7 @@ Consumibles enumera todos los elementos asignados al usuario.
 
 Tickets hace referencia a todos los tickets creados por el usuario.
 
-<a href="https://help.glpi-project.org/glpi-12/assistance/tickets.md" class="button secondary">Ir a Tickets</a>
+<a href="../../../assistance/tickets.md" class="button secondary">Ir a Tickets</a>
 
 ***
 
@@ -137,7 +137,7 @@ Tickets hace referencia a todos los tickets creados por el usuario.
 
 Problemas hace referencia a todos los problemas creados y asignados al usuario.
 
-<a href="https://help.glpi-project.org/glpi-12/assistance/problems.md" class="button secondary">Ir a Problemas</a>
+<a href="../../../assistance/problems.md" class="button secondary">Ir a Problemas</a>
 
 ***
 
@@ -145,7 +145,7 @@ Problemas hace referencia a todos los problemas creados y asignados al usuario.
 
 Cambios hace referencia a todos los cambios creados y asignados al usuario.
 
-<a href="https://help.glpi-project.org/glpi-12/assistance/changes.md" class="button secondary">Ir a Cambios</a>
+<a href="../../../assistance/changes.md" class="button secondary">Ir a Cambios</a>
 
 ***
 
@@ -153,7 +153,7 @@ Cambios hace referencia a todos los cambios creados y asignados al usuario.
 
 La pestaña de documentos le permite vincular diferentes tipos de archivos a un material (PDF, txt, png, etc.). Puede adjuntar un documento ya cargado en GLPI o agregar uno nuevo directamente desde esta pestaña.
 
-<a href="https://help.glpi-project.org/glpi-12/tabs/documents.md" class="button secondary">Ir a Documentos</a>
+<a href="../../../tabs/documents.md" class="button secondary">Ir a Documentos</a>
 
 ***
 
@@ -161,7 +161,7 @@ La pestaña de documentos le permite vincular diferentes tipos de archivos a un 
 
 Esta pestaña enumera las reservaciones pasadas, actuales y futuras del usuario. Para poder ver esta pestaña, se debe otorgar la autorización de lectura sobre la gestión de reservaciones.
 
-<a href="https://help.glpi-project.org/glpi-12/tools/reservations.md" class="button secondary">Ir a Reservas</a>
+<a href="../../../tools/reservations.md" class="button secondary">Ir a Reservas</a>
 
 ***
 
@@ -175,7 +175,7 @@ Esta pestaña se muestra si se otorga el derecho *Actualizar autenticación y si
 
 Los enlaces ofrecen varias posibilidades. Enviar el archivo del objeto GLPI a otra URL de su elección, o generar un archivo RDP, por ejemplo.
 
-<a href="https://help.glpi-project.org/glpi-12/assets/tabs/links.md" class="button secondary">Ir a Enlaces</a>
+<a href="../../../assets/tabs/links.md" class="button secondary">Ir a Enlaces</a>
 
 ***
 
@@ -183,7 +183,7 @@ Los enlaces ofrecen varias posibilidades. Enviar el archivo del objeto GLPI a ot
 
 Vincule un certificado a su registro. Puede administrar los certificados en **`Management`** > **`Certificates`**
 
-<a href="https://help.glpi-project.org/glpi-12/management/certificates.md" class="button secondary">Ir a Certificados</a>
+<a href="../../../management/certificates.md" class="button secondary">Ir a Certificados</a>
 
 ***
 
@@ -203,7 +203,7 @@ Aquí están los campos disponibles en esta pestaña:
 * Expiración
 * Estado
 
-<a href="https://help.glpi-project.org/glpi-12/management/licenses.md" class="button secondary">Ir a Licencias</a>
+<a href="../../../management/licenses.md" class="button secondary">Ir a Licencias</a>
 
 ***
 
@@ -218,9 +218,9 @@ La gestión de contratos permite:
 * anticipar y dar seguimiento a la renovación de contratos.
 * Documentos
 
-La pestaña [documento](https://help.glpi-project.org/glpi-12/management/documents.md) permite vincular diferentes tipos de archivos a un material (PDF, txt, png, etc.). Puede adjuntar un documento ya cargado en GLPI o agregar uno nuevo directamente desde esta pestaña.
+La pestaña [documento](../../management/documents.md) permite vincular diferentes tipos de archivos a un material (PDF, txt, png, etc.). Puede adjuntar un documento ya cargado en GLPI o agregar uno nuevo directamente desde esta pestaña.
 
-<a href="https://help.glpi-project.org/glpi-12/tabs/contracts-1.md" class="button secondary">Ir a Contactos</a>
+<a href="../../../tabs/contracts-1.md" class="button secondary">Ir a Contactos</a>
 
 ***
 

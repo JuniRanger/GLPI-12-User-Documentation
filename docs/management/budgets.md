@@ -1,4 +1,4 @@
-> Para ver el índice completo de la documentación, consulte [llms.txt](https://help.glpi-project.org/llms.txt). Las versiones en Markdown de las páginas de documentación están disponibles añadiendo `.md` a las URL de las páginas; esta página está disponible como [Markdown](https://help.glpi-project.org/glpi-12/management/budgets.md). Los agentes también pueden buscar y leer esta documentación a través de su [servidor MCP](https://help.glpi-project.org/~gitbook/mcp).
+> Para ver el índice completo de la documentación, consulte [llms.txt](https://help.glpi-project.org/llms.txt). Las versiones en Markdown de las páginas de documentación están disponibles añadiendo `.md` a las URL de las páginas; esta página está disponible como [Markdown](budgets.md). Los agentes también pueden buscar y leer esta documentación a través de su [servidor MCP](https://help.glpi-project.org/~gitbook/mcp).
 
 # Presupuestos
 
@@ -17,7 +17,7 @@ Es posible seguir la evolución de un presupuesto mediante el seguimiento del va
     El monto total restante del presupuesto puede ser negativo si la suma de los valores de los elementos adjuntos es mayor que el monto del presupuesto.
 
 !!! info
-    Es posible usar [plantillas para generar este objeto](https://help.glpi-project.org/glpi-12/overview/template-management-in-glpi.md).
+    Es posible usar [plantillas para generar este objeto](../overview/template-management-in-glpi.md).
 
 ## Agregar un nuevo presupuesto
 
@@ -55,7 +55,7 @@ Para vincular un presupuesto a un elemento, debe ir al elemento en cuestión y v
 
 La pestaña de documentos le permite vincular diferentes tipos de archivos a un material (PDF, txt, png, etc.). Puede adjuntar un documento que ya se haya subido a GLPI o agregar uno nuevo directamente desde esta pestaña.
 
-<a href="https://help.glpi-project.org/glpi-12/tabs/documents.md" class="button secondary">Ir a Documentos</a>
+<a href="../../tabs/documents.md" class="button secondary">Ir a Documentos</a>
 
 ***
 
@@ -63,7 +63,7 @@ La pestaña de documentos le permite vincular diferentes tipos de archivos a un 
 
 La pestaña *Base de conocimiento* se utiliza para mostrar o agregar artículos vinculados de la base de conocimiento.
 
-<a href="https://help.glpi-project.org/glpi-12/tabs/knowledgebase.md" class="button secondary">Ir a Base de conocimiento</a>
+<a href="../../tabs/knowledgebase.md" class="button secondary">Ir a Base de conocimiento</a>
 
 ***
 
@@ -71,7 +71,7 @@ La pestaña *Base de conocimiento* se utiliza para mostrar o agregar artículos 
 
 Los enlaces ofrecen varias posibilidades. Enviar el archivo del objeto GLPI a otra URL de su elección, o generar un archivo RDP, por ejemplo.
 
-<a href="https://help.glpi-project.org/glpi-12/assets/tabs/links.md" class="button secondary">Ir a Enlaces</a>
+<a href="../../assets/tabs/links.md" class="button secondary">Ir a Enlaces</a>
 
 ***
 

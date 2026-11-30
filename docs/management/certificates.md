@@ -1,4 +1,4 @@
-> Para ver el índice completo de la documentación, consulte [llms.txt](https://help.glpi-project.org/llms.txt). Las versiones en Markdown de las páginas de documentación están disponibles agregando `.md` a las URL de las páginas; esta página está disponible como [Markdown](https://help.glpi-project.org/glpi-12/management/certificates.md). Los agentes también pueden buscar y leer esta documentación a través de su [servidor MCP](https://help.glpi-project.org/~gitbook/mcp).
+> Para ver el índice completo de la documentación, consulte [llms.txt](https://help.glpi-project.org/llms.txt). Las versiones en Markdown de las páginas de documentación están disponibles agregando `.md` a las URL de las páginas; esta página está disponible como [Markdown](certificates.md). Los agentes también pueden buscar y leer esta documentación a través de su [servidor MCP](https://help.glpi-project.org/~gitbook/mcp).
 
 # Certificados
 
@@ -12,24 +12,24 @@ La gestión de certificados en GLPI permite:
 ![Main fields of a certificate](https://content.gitbook.com/content/uys4bnfAs7Oe2yWUUh3p/blobs/75sNACAPi0XXEXZghyTL/certificates.png)
 
 !!! info
-    Es posible utilizar [plantillas para generar este objeto](https://help.glpi-project.org/glpi-12/overview/template-management-in-glpi.md).
+    Es posible utilizar [plantillas para generar este objeto](../overview/template-management-in-glpi.md).
 
 ## Lista de campos básicos
 
 * Nombre
-* [Estado](https://help.glpi-project.org/glpi-12/tabs/common_fields/status.md)
-* [Ubicación](https://help.glpi-project.org/glpi-12/tabs/common_fields/location.md)
-* [Técnico a cargo](https://help.glpi-project.org/glpi-12/tabs/common_fields/technician_in_charge.md)
-* [Grupo a cargo](https://help.glpi-project.org/glpi-12/tabs/common_fields/group_in_charge.md)
-* [Número de nombre de usuario alternativo](https://help.glpi-project.org/glpi-12/tabs/common_fields/alternate_username.md)
-* [Número de serie](https://help.glpi-project.org/glpi-12/tabs/common_fields/serial_number.md)
-* [Nombre de usuario alternativo](https://help.glpi-project.org/glpi-12/tabs/common_fields/alternate_user.md)
-* [Número de inventario](https://help.glpi-project.org/glpi-12/tabs/common_fields/inventory_number.md)
-* [Usuario](https://help.glpi-project.org/glpi-12/tabs/common_fields/user.md)
-* [Grupo](https://help.glpi-project.org/glpi-12/tabs/common_fields/group.md)
-* [Fabricante](https://help.glpi-project.org/glpi-12/tabs/common_fields/manufacturer.md)
-* [Número de inventario](https://help.glpi-project.org/glpi-12/tabs/common_fields/inventory_number.md)
-* [Comentarios](https://help.glpi-project.org/glpi-12/tabs/common_fields/comments.md)
+* [Estado](../tabs/common_fields/status.md)
+* [Ubicación](../tabs/common_fields/location.md)
+* [Técnico a cargo](../tabs/common_fields/technician_in_charge.md)
+* [Grupo a cargo](../tabs/common_fields/group_in_charge.md)
+* [Número de nombre de usuario alternativo](../tabs/common_fields/alternate_username.md)
+* [Número de serie](../tabs/common_fields/serial_number.md)
+* [Nombre de usuario alternativo](../tabs/common_fields/alternate_user.md)
+* [Número de inventario](../tabs/common_fields/inventory_number.md)
+* [Usuario](../tabs/common_fields/user.md)
+* [Grupo](../tabs/common_fields/group.md)
+* [Fabricante](../tabs/common_fields/manufacturer.md)
+* [Número de inventario](../tabs/common_fields/inventory_number.md)
+* [Comentarios](../tabs/common_fields/comments.md)
 
 ## Descripción de campos específicos
 
@@ -49,7 +49,7 @@ La gestión de certificados en GLPI permite:
 
 Esta pestaña muestra los elementos de GLPI vinculados a este presupuesto, así como su valor.
 
-<a href="https://help.glpi-project.org/glpi-12/tabs/item.md" class="button secondary">Ir a Elementos</a>
+<a href="../../tabs/item.md" class="button secondary">Ir a Elementos</a>
 
 ***
 
@@ -57,7 +57,7 @@ Esta pestaña muestra los elementos de GLPI vinculados a este presupuesto, así 
 
 Puede adjuntar Dominios a su equipo. Los dominios también están vinculados a otros objetos como registros, Problemas, etc.
 
-<a href="https://help.glpi-project.org/glpi-12/management/domains.md" class="button secondary">Ir a Dominios</a>
+<a href="../../management/domains.md" class="button secondary">Ir a Dominios</a>
 
 ***
 
@@ -65,7 +65,7 @@ Puede adjuntar Dominios a su equipo. Los dominios también están vinculados a o
 
 Gestión de información financiera y administrativa, esta información es visible en la pestaña 'Gestión' del formulario del equipo.
 
-<a href="https://help.glpi-project.org/glpi-12/tabs/management.md" class="button secondary">Ir a Información financiera y administrativa</a>
+<a href="../../tabs/management.md" class="button secondary">Ir a Información financiera y administrativa</a>
 
 ***
 
@@ -80,9 +80,9 @@ La gestión de contratos permite:
 * anticipar y dar seguimiento a la renovación de contratos.
 * Documentos
 
-La pestaña [document](https://help.glpi-project.org/glpi-12/management/documents.md) le permite vincular diferentes tipos de archivos a un material (PDF, txt, png, etc.) Puede adjuntar un documento ya cargado en GLPI o agregar uno nuevo directamente desde esta pestaña.
+La pestaña [document](documents.md) le permite vincular diferentes tipos de archivos a un material (PDF, txt, png, etc.) Puede adjuntar un documento ya cargado en GLPI o agregar uno nuevo directamente desde esta pestaña.
 
-<a href="https://help.glpi-project.org/glpi-12/tabs/contracts-1.md" class="button secondary">Ir a Contactos</a>
+<a href="../../tabs/contracts-1.md" class="button secondary">Ir a Contactos</a>
 
 ***
 
@@ -90,7 +90,7 @@ La pestaña [document](https://help.glpi-project.org/glpi-12/management/document
 
 La pestaña de documentos le permite vincular diferentes tipos de archivos a un material (PDF, txt, png, etc.) Puede adjuntar un documento ya cargado en GLPI o agregar uno nuevo directamente desde esta pestaña.
 
-<a href="https://help.glpi-project.org/glpi-12/tabs/documents.md" class="button secondary">Ir a Documentos</a>
+<a href="../../tabs/documents.md" class="button secondary">Ir a Documentos</a>
 
 ***
 
@@ -98,7 +98,7 @@ La pestaña de documentos le permite vincular diferentes tipos de archivos a un 
 
 La nota le permite agregar texto enriquecido y adjuntar un documento.
 
-<a href="https://help.glpi-project.org/glpi-12/tabs/notes.md" class="button secondary">Ir a Notas</a>
+<a href="../../tabs/notes.md" class="button secondary">Ir a Notas</a>
 
 ***
 

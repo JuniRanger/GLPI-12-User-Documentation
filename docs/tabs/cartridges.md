@@ -1,4 +1,3 @@
-[Para ver el índice completo de la documentación, consulte ](llms.txthttps://help.glpi-project.org/llms.txt)[. Las versiones Markdown de las páginas de documentación están disponibles añadiendo ]( a las URL de la página; esta página está disponible como https://help.glpi-project.org/glpi-12/tabs/cartridges.mdMarkdown)[](. Los agentes también pueden buscar y leer esta documentación a través de https://help.glpi-project.org/~gitbook/mcpServidor MCP)`.md`> .
 ![A cartridge form](https://content.gitbook.com/content/uys4bnfAs7Oe2yWUUh3p/blobs/6jbcdqXY1KZq3WGkEYSm/cartridges_add.png)Cartuchos
 
 La primera tabla enumera los cartuchos que son nuevos o están en uso. La segunda tabla enumera los cartuchos que se han identificado como "agotados".

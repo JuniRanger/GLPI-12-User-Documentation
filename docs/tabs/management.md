@@ -1,4 +1,3 @@
-[Para ver el índice completo de la documentación, consulte ](llms.txthttps://help.glpi-project.org/llms.txt)[. Las versiones Markdown de las páginas de documentación están disponibles añadiendo ]( a las URL de la página; esta página está disponible como https://help.glpi-project.org/glpi-12/tabs/management.mdMarkdown)[](. Los agentes también pueden buscar y leer esta documentación a través de https://help.glpi-project.org/~gitbook/mcpServidor MCP)`.md`> .
 ![Management screen](https://304570660-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fuys4bnfAs7Oe2yWUUh3p%2Fuploads%2F29hnrSNcFbzFvfIuLKb5%2Fmangement-financial-view.png?alt=media\&token=f4050726-6a56-49c6-ab47-698f9f319842)Gestión
 
 Gestión de la información financiera y administrativa; esta información es visible en la pestaña "Gestión" del formulario del elemento.
@@ -76,7 +75,7 @@ Todas las fechas definidas pueden gestionarse automáticamente en función de lo
 
 ## Consejos
 
-GLPI le permite configurar una notificación sobre la fecha de vencimiento de la garantía del hardware. Esto se puede configurar por entidad en [gestión de notificaciones](#configure_notifications) para definir los modelos y destinatarios utilizados y en [la administración de entidades](https://help.glpi-project.org/glpi-12/administration/entities.md) para habilitar o deshabilitar esta función, defina los valores predeterminados y anticipe el envío de la notificación, si es necesario.
+GLPI le permite configurar una notificación sobre la fecha de vencimiento de la garantía del hardware. Esto se puede configurar por entidad en [gestión de notificaciones](#configure_notifications) para definir los modelos y destinatarios utilizados y en [la administración de entidades](../administration/entities.md) para habilitar o deshabilitar esta función, defina los valores predeterminados y anticipe el envío de la notificación, si es necesario.
 
 GLPI puede realizar un cálculo simple del valor neto en libros, basado en la depreciación lineal o en el método de la tasa de depreciación decreciente. Para ello, se debe ingresar cierta cantidad de información (valor, fecha, etc.). El usuario también debe ingresar la fecha del año fiscal en la configuración general.
 

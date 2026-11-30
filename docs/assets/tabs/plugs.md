@@ -1,8 +1,8 @@
-> Para ver el índice completo de la documentación, consulte [llms.txt](https://help.glpi-project.org/llms.txt). Las versiones en Markdown de las páginas de documentación están disponibles agregando `.md` a las URL de las páginas; esta página está disponible como [Markdown](https://help.glpi-project.org/glpi-12/assets/tabs/plugs.md). Los agentes también pueden buscar y leer esta documentación a través de su [servidor MCP](https://help.glpi-project.org/~gitbook/mcp).
+> Para ver el índice completo de la documentación, consulte [llms.txt](https://help.glpi-project.org/llms.txt). Las versiones en Markdown de las páginas de documentación están disponibles agregando `.md` a las URL de las páginas; esta página está disponible como [Markdown](plugs.md). Los agentes también pueden buscar y leer esta documentación a través de su [servidor MCP](https://help.glpi-project.org/~gitbook/mcp).
 
 # Plugs
 
-Esta pestaña muestra la cantidad de conectores disponibles en una PDU. Este elemento se puede vincular a un [rack](https://help.glpi-project.org/glpi-12/assets/racks.md) o a un [gabinete](https://help.glpi-project.org/glpi-12/assets/enclosures.md).
+Esta pestaña muestra la cantidad de conectores disponibles en una PDU. Este elemento se puede vincular a un [rack](../racks.md) o a un [gabinete](../enclosures.md).
 
 ![View plugs on PDUs](https://content.gitbook.com/content/uys4bnfAs7Oe2yWUUh3p/blobs/Fk9DmxSocmhHNaoMl7DF/pdu-plugs.png)
 
