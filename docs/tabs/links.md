@@ -1,6 +1,5 @@
-{% hint style="info" %}Enlaces
-
-{% endhint %}
+!!! info
+    Enlaces
 Esta página debe ser eliminada
 
 # 

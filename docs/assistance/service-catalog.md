@@ -22,50 +22,26 @@ El Catálogo de servicios en GLPI 11.0 representa un rediseño importante de la 
 
 ### Habilitación del Catálogo de servicios
 
-{% stepper %}
-{% step %}
-
-### **Configuración global**
-
-1. Inicie sesión con una cuenta de administrador;
-2. Navegue a **`Administration` > `Entities`**;
-3. Seleccione la entidad raíz o la entidad de destino;
-4. Acceda a la pestaña **Inicio de la Mesa de ayuda**;
-
-![Entity configuration page, Helpdesk home tab](https://content.gitbook.com/content/uys4bnfAs7Oe2yWUUh3p/blobs/AGRp3c0N2SmA2W3jBqI2/setup_heldesk_home.png)
-{% endstep %}
-
-{% step %}
-
-### **Configuración del catálogo**
-
-Las opciones de configuración disponibles son:
-
-**Barra de búsqueda**:
-
-* **Opciones**: Habilitado/Deshabilitado;
-* **Para entidades hijas**: opción adicional "**Heredado de la entidad padre**";
-
-**Catálogo de servicios**:
-
-* **Opciones**: Habilitado/Deshabilitado
-* **Para entidades hijas**: opción adicional "**Heredado de la entidad padre**"
-
-**Expandir categorías en el catálogo de servicios**:
-
-* **Opciones**: Habilitado/Deshabilitado
-* **Para entidades hijas**: opción adicional "**Heredado de la entidad padre**"
-
-<figure><img src="https://content.gitbook.com/content/uys4bnfAs7Oe2yWUUh3p/blobs/RI2jvdU3A5O7v3mU1cGW/general_setup_heldpdesk_home.png" alt=""><figcaption><p>Opciones de configuración del catálogo de servicios (Parte inferior de <strong><code>Administration</code></strong> > <strong><code>Entities</code></strong> > pestaña Inicio de mesa de ayuda)</p></figcaption></figure>
-{% endstep %}
-
-{% step %}
-
-### **Guardar configuración**
-
-Haga clic en el botón **"Save general settings"** para aplicar los cambios.
-{% endstep %}
-{% endstepper %}
+1. **Configuración global**
+   1. Inicie sesión con una cuenta de administrador;
+   2. Navegue a **`Administration` > `Entities`**;
+   3. Seleccione la entidad raíz o la entidad de destino;
+   4. Acceda a la pestaña **Inicio de la Mesa de ayuda**;
+   ![Entity configuration page, Helpdesk home tab](https://content.gitbook.com/content/uys4bnfAs7Oe2yWUUh3p/blobs/AGRp3c0N2SmA2W3jBqI2/setup_heldesk_home.png)
+2. **Configuración del catálogo**
+   Las opciones de configuración disponibles son:
+   **Barra de búsqueda**:
+   * **Opciones**: Habilitado/Deshabilitado;
+   * **Para entidades hijas**: opción adicional "**Heredado de la entidad padre**";
+   **Catálogo de servicios**:
+   * **Opciones**: Habilitado/Deshabilitado
+   * **Para entidades hijas**: opción adicional "**Heredado de la entidad padre**"
+   **Expandir categorías en el catálogo de servicios**:
+   * **Opciones**: Habilitado/Deshabilitado
+   * **Para entidades hijas**: opción adicional "**Heredado de la entidad padre**"
+   <figure><img src="https://content.gitbook.com/content/uys4bnfAs7Oe2yWUUh3p/blobs/RI2jvdU3A5O7v3mU1cGW/general_setup_heldpdesk_home.png" alt=""><figcaption><p>Opciones de configuración del catálogo de servicios (Parte inferior de <strong><code>Administration</code></strong> > <strong><code>Entities</code></strong> > pestaña Inicio de mesa de ayuda)</p></figcaption></figure>
+3. **Guardar configuración**
+   Haga clic en el botón **"Save general settings"** para aplicar los cambios.
 
 ***
 
@@ -73,48 +49,26 @@ Haga clic en el botón **"Save general settings"** para aplicar los cambios.
 
 ### Creación de Categorías
 
-{% stepper %}
-{% step %}
-
-### **Acceso a la Gestión de Categorías**
-
-1. Navegue a **`Administration` > `Forms` > `Service catalog categories`**
-
-   <div align="left"><img src="https://content.gitbook.com/content/uys4bnfAs7Oe2yWUUh3p/blobs/ugzwdEHQ1V01h5WANTdL/view_category_service_catalog.png" alt="Service catalog categories button"></div>
-2. Haga clic en **Agregar** para crear una nueva categoría
-
-   ![Form categories list](https://content.gitbook.com/content/uys4bnfAs7Oe2yWUUh3p/blobs/okSRuPz0Ji0vWKltCDBy/add_category_service_catalog.png)
-   {% endstep %}
-
-{% step %}
-
-### **Configuración de categoría**
-
-| Campo            | Descripción                   | Requerido |
-| ---------------- | ----------------------------- | -------- |
-| **Nombre**         | Nombre mostrado en el catálogo | ✅ Sí     |
-| **Descripción**  | Descripción enriquecida (HTML)       | ❌ No     |
-| **Ilustración** | Imagen representativa          | ❌ No     |
-| **Categoría**     | Jerarquía superior (opcional)   | ❌ No     |
-
-![Category creation form](https://content.gitbook.com/content/uys4bnfAs7Oe2yWUUh3p/blobs/OZRYJJcUFilaCU2XRfM2/general_view_category.png)
-{% endstep %}
-
-{% step %}
-
-### **Configuración visual**
-
-**Ilustración**:
-
-* Formatos admitidos: PNG, JPG;
-* Tamaño recomendado: 400x300px;
-* Ilustración predeterminada si no se especifica;
-
-**Descripción enriquecida**:
-
-* Soporte HTML limitado (sin imágenes)
-  {% endstep %}
-  {% endstepper %}
+1. **Acceso a la Gestión de Categorías**
+   1. Navegue a **`Administration` > `Forms` > `Service catalog categories`**
+      <div align="left"><img src="https://content.gitbook.com/content/uys4bnfAs7Oe2yWUUh3p/blobs/ugzwdEHQ1V01h5WANTdL/view_category_service_catalog.png" alt="Service catalog categories button"></div>
+   2. Haga clic en **Agregar** para crear una nueva categoría
+      ![Form categories list](https://content.gitbook.com/content/uys4bnfAs7Oe2yWUUh3p/blobs/okSRuPz0Ji0vWKltCDBy/add_category_service_catalog.png)
+2. **Configuración de categoría**
+   | Campo            | Descripción                   | Requerido |
+   | ---------------- | ----------------------------- | -------- |
+   | **Nombre**         | Nombre mostrado en el catálogo | ✅ Sí     |
+   | **Descripción**  | Descripción enriquecida (HTML)       | ❌ No     |
+   | **Ilustración** | Imagen representativa          | ❌ No     |
+   | **Categoría**     | Jerarquía superior (opcional)   | ❌ No     |
+   ![Category creation form](https://content.gitbook.com/content/uys4bnfAs7Oe2yWUUh3p/blobs/OZRYJJcUFilaCU2XRfM2/general_view_category.png)
+3. **Configuración visual**
+   **Ilustración**:
+   * Formatos admitidos: PNG, JPG;
+   * Tamaño recomendado: 400x300px;
+   * Ilustración predeterminada si no se especifica;
+   **Descripción enriquecida**:
+   * Soporte HTML limitado (sin imágenes)
 
 ***
 
@@ -135,14 +89,13 @@ Haga clic en el botón **"Save general settings"** para aplicar los cambios.
     └── 📋 Training
 ```
 
-{% hint style="success" icon="lightbulb-on" %}
-**Mejores prácticas**:
+!!! tip
+    **Mejores prácticas**:
 
-* Máximo 3 niveles de profundidad
-* Nombres cortos y explícitos
-* Ilustraciones consistentes por tema
-* Descripciones claras y concisas
-  {% endhint %}
+    * Máximo 3 niveles de profundidad
+    * Nombres cortos y explícitos
+    * Ilustraciones consistentes por tema
+    * Descripciones claras y concisas
 
 ***
 
@@ -150,55 +103,31 @@ Haga clic en el botón **"Save general settings"** para aplicar los cambios.
 
 ### Agregar un formulario al catálogo
 
-{% stepper %}
-{% step %}
-
-### **Creación/Edición de formularios**
-
-1. Navegue a **`Administration` > `Forms`**
-2. Cree un nuevo formulario o edite uno existente
-3. Acceda a la pestaña **Catálogo de servicios**
-
-   <div align="left"><img src="https://content.gitbook.com/content/uys4bnfAs7Oe2yWUUh3p/blobs/3Q23MDb3l5bE93VK0U0j/adding_form_catalog.png" alt="Form Service catalog tab"></div>
-
-{% endstep %}
-
-{% step %}
-
-### **Configuración del catálogo**
-
-**Información del catálogo**:
-
-| Campo            | Descripción           | Uso                             |
-| ---------------- | --------------------- | ------------------------------- |
-| **Descripción**  | Descripción HTML enriquecida | Se muestra en la tarjeta de servicio       |
-| **Ilustración** | Imagen de servicio         | Imagen de tarjeta (400x300px)         |
-| ZXQ00013QxZCategoría**     | Categoría asociada   | Organización jerárquica       |
-| **Fijar arriba**   | Servicio prioritario      | Se muestra primero, no filtrable |
-
-![Catalog metadata configuration](https://content.gitbook.com/content/uys4bnfAs7Oe2yWUUh3p/blobs/w74KR3hZqyfwaZHCxynC/setup_option_form.png)
-{% endstep %}
-
-{% step %}
-
-### **Metadatos avanzados**
-
-**Descripción optimizada**:
-
-* Usar editor enriquecido para formato
-* Evitar imágenes (no compatibles)
-* Mantener conciso (3-4 líneas máx.)
-* Incluir palabras clave para búsqueda
-
-**Ilustración personalizada**:
-
-* Selector de ilustración integrado
-* Biblioteca de iconos predeterminada
-* Carga de imagen personalizada
-
-<figure><img src="https://content.gitbook.com/content/uys4bnfAs7Oe2yWUUh3p/blobs/tSre7VRsU4u3po8R0mnY/add_custom_image.png" alt=""><figcaption><p>Sube tu ilustración</p></figcaption></figure>
-{% endstep %}
-{% endstepper %}
+1. **Creación/Edición de formularios**
+   1. Navegue a **`Administration` > `Forms`**
+   2. Cree un nuevo formulario o edite uno existente
+   3. Acceda a la pestaña **Catálogo de servicios**
+      <div align="left"><img src="https://content.gitbook.com/content/uys4bnfAs7Oe2yWUUh3p/blobs/3Q23MDb3l5bE93VK0U0j/adding_form_catalog.png" alt="Form Service catalog tab"></div>
+2. **Configuración del catálogo**
+   **Información del catálogo**:
+   | Campo            | Descripción           | Uso                             |
+   | ---------------- | --------------------- | ------------------------------- |
+   | **Descripción**  | Descripción HTML enriquecida | Se muestra en la tarjeta de servicio       |
+   | **Ilustración** | Imagen de servicio         | Imagen de tarjeta (400x300px)         |
+   | ZXQ00013QxZCategoría**     | Categoría asociada   | Organización jerárquica       |
+   | **Fijar arriba**   | Servicio prioritario      | Se muestra primero, no filtrable |
+   ![Catalog metadata configuration](https://content.gitbook.com/content/uys4bnfAs7Oe2yWUUh3p/blobs/w74KR3hZqyfwaZHCxynC/setup_option_form.png)
+3. **Metadatos avanzados**
+   **Descripción optimizada**:
+   * Usar editor enriquecido para formato
+   * Evitar imágenes (no compatibles)
+   * Mantener conciso (3-4 líneas máx.)
+   * Incluir palabras clave para búsqueda
+   **Ilustración personalizada**:
+   * Selector de ilustración integrado
+   * Biblioteca de iconos predeterminada
+   * Carga de imagen personalizada
+   <figure><img src="https://content.gitbook.com/content/uys4bnfAs7Oe2yWUUh3p/blobs/tSre7VRsU4u3po8R0mnY/add_custom_image.png" alt=""><figcaption><p>Sube tu ilustración</p></figcaption></figure>
 
 ***
 

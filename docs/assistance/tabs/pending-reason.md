@@ -40,9 +40,8 @@ Un motivo de espera le permite poner un ticket en pausa, enviar recordatorios au
 !!! tip
     Después de que el usuario haya respondido al último seguimiento, se cancela el motivo de espera. Si es necesario, deberá aplicarse durante el siguiente seguimiento.
 
-{% hint style="warning" icon="bell" %}
-Para que se envíen sus seguimientos, debe habilitar la [notificación](../../setup/notifications.md) **Automated reminder**, desde el menú **`Setup`** > **`Notifications`**.
-{% endhint %}
+!!! warning
+    Para que se envíen sus seguimientos, debe habilitar la [notificación](../../setup/notifications.md) **Automated reminder**, desde el menú **`Setup`** > **`Notifications`**.
 
 [^1]: * Todos los días
     * Cada dos días

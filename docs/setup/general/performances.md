@@ -13,10 +13,10 @@ Muestra información relacionada con los diferentes sistemas de almacenamiento e
   * Puede utilizar el comando "php bin/console cache:configure" para configurar el sistema de caché.
   * "sistema" de caché del sistema de archivos se utiliza
 * **Almacenamiento en caché de traducción** - Caché utilizado para las traducciones, para evitar tener que leer los archivos de configuración para todas las traducciones.
-{% hint style="info" %}"sistema" de caché de "filesystem" se utiliza
+"sistema" de caché de "filesystem" se utiliza
 
   * 
-Los sistemas de caché para datos de usuario y traducciones se pueden modificar o configurar desde `cache:configure`{% endhint %}** Comando de línea de comandos.
+Los sistemas de caché para datos de usuario y traducciones se pueden modificar o configurar desde `cache:configure`** Comando de línea de comandos.
 **
 
 ***

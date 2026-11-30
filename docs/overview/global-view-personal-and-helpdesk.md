@@ -18,9 +18,8 @@ La **vista personal** será modificada por el usuario para uno o más objetos el
 
 La **vista de helpdesk** puede ser modificada por el usuario con los permisos necesarios.
 
-{% hint style="success" icon="lightbulb-on" %}
-Los permisos para modificar vistas se encuentran en **`Administration`** > **`Profiles`** > *Perfil_ de *My > **`Setup`** > **`Search result display`**
-{% endhint %}
+!!! tip
+    Los permisos para modificar vistas se encuentran en **`Administration`** > **`Profiles`** > *Perfil_ de *My > **`Setup`** > **`Search result display`**
 
 
 ---

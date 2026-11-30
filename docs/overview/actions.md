@@ -14,7 +14,7 @@ Esta página describe únicamente las acciones principales que pueden aplicarse 
 
 ## Creación <a href="#action-add" id="action-add"></a>
 
-{% @arcade/embed url="<https://app.arcade.software/share/B5g5420tGgGiOJ20W1Tf>" flowId="B5g5420tGgGiOJ20W1Tf" %}
+[Abrir demostración interactiva](https://app.arcade.software/share/B5g5420tGgGiOJ20W1Tf)
 
 El permiso para crear un objeto depende del permiso definido en el perfil de usuario.
 
@@ -33,7 +33,7 @@ Una opción ubicada en las preferencias de usuario, *Después de la creación, i
 
 ## Modificación
 
-{% @arcade/embed url="<https://app.arcade.software/share/rteleSYVHLwmVuRPGnih>" flowId="rteleSYVHLwmVuRPGnih" %}
+[Abrir demostración interactiva](https://app.arcade.software/share/rteleSYVHLwmVuRPGnih)
 
 El permiso para modificar un objeto depende del permiso definido en el Perfil de usuario.
 
@@ -62,7 +62,7 @@ Para todos los objetos de inventario, la creación se realiza de la misma manera
 
 ## Visualización
 
-{% @arcade/embed url="<https://app.arcade.software/share/d7cl1OwlnYvuLB8WcnFI>" flowId="d7cl1OwlnYvuLB8WcnFI" %}
+[Abrir demostración interactiva](https://app.arcade.software/share/d7cl1OwlnYvuLB8WcnFI)
 
 El permiso para mostrar un objeto depende del permiso `read` en el Perfil de usuario.
 
@@ -79,7 +79,7 @@ Para todos los objetos de inventario, mostrar un objeto se realiza de la misma m
 
 ## Adjuntar un documento
 
-{% @arcade/embed url="<https://app.arcade.software/share/4ijQ5fHnGNf0Q8kLHvEl>" flowId="4ijQ5fHnGNf0Q8kLHvEl" %}
+[Abrir demostración interactiva](https://app.arcade.software/share/4ijQ5fHnGNf0Q8kLHvEl)
 
 Cuando esté disponible para el tipo de elemento, adjuntar un documento se realiza de la misma manera:
 
@@ -107,7 +107,7 @@ GLPI mostrará entonces el formulario del objeto con el documento recién adjunt
 
 ## Adjuntar un contrato
 
-{% @arcade/embed url="<https://app.arcade.software/share/CLSErvhhBZK2J0E8OqXe>" flowId="CLSErvhhBZK2J0E8OqXe" %}
+[Abrir demostración interactiva](https://app.arcade.software/share/CLSErvhhBZK2J0E8OqXe)
 
 Cuando esté disponible para el tipo de elemento, adjuntar un contrato se realiza de la misma manera:
 
@@ -135,7 +135,7 @@ Luego, GLPI mostrará el formulario del objeto con el contrato recién adjuntado
 
 ## Transferencia entre entidades
 
-{% @arcade/embed url="<https://app.arcade.software/share/DmZ281PDCO010MfNetdV>" flowId="DmZ281PDCO010MfNetdV" %}
+[Abrir demostración interactiva](https://app.arcade.software/share/DmZ281PDCO010MfNetdV)
 
 Las Entidades abren la posibilidad de definir perfiles de transferencia para mover elementos entre entidades. Esto permite de manera notable la transición de un GLPI de una sola entidad a un GLPI multientidad.
 
@@ -165,7 +165,7 @@ Para realizar una transferencia:
 
 ## Eliminación
 
-{% @arcade/embed url="<https://app.arcade.software/share/HVdg4r3pQ0wQkL2WhCdX>" flowId="HVdg4r3pQ0wQkL2WhCdX" %}
+[Abrir demostración interactiva](https://app.arcade.software/share/HVdg4r3pQ0wQkL2WhCdX)
 
 El permiso para eliminar un objeto depende del permiso `delete` en el perfil de usuario.
 

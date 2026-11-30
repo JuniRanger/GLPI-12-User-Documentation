@@ -1,8 +1,7 @@
-{% hint style="warning" %}Plugins
+!!! warning
+    Plugins
 
-Añadir y mantener extensiones (plugins) en GLPI.
-
-{% endhint %}
+    Añadir y mantener extensiones (plugins) en GLPI.
 Antes de instalar o actualizar un complemento, se recomienda realizar una copia de seguridad de la base de datos de GLPI.
 `Setup > Plugins`
 

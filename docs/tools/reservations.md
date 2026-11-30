@@ -1,15 +1,15 @@
-{% hint style="info" %}Reservas
+!!! info
+    Reservas
 
-GLPI incluye una herramienta para la reserva de equipos que permite seleccionar activos para reservarlos durante un período de tiempo. Para reservas repetitivas, es posible declarar una reserva como recurrente.
+    GLPI incluye una herramienta para la reserva de equipos que permite seleccionar activos para reservarlos durante un período de tiempo. Para reservas repetitivas, es posible declarar una reserva como recurrente.
 
-`Reservation`
-Por defecto, un equipo no es reservable.
+    `Reservation`
+    Por defecto, un equipo no es reservable.
 
-Hacer que un equipo sea reservable se realiza desde el <img src="https://304570660-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fuys4bnfAs7Oe2yWUUh3p%2Fuploads%2Fgit-blob-3f095188f9c0663619aa2845069400c68ec30c9c%2Freservation-authorize.png?alt=media" alt="" data-size="original"> pestaña del formulario del equipo.
+    Hacer que un equipo sea reservable se realiza desde el <img src="https://304570660-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fuys4bnfAs7Oe2yWUUh3p%2Fuploads%2Fgit-blob-3f095188f9c0663619aa2845069400c68ec30c9c%2Freservation-authorize.png?alt=media" alt="" data-size="original"> pestaña del formulario del equipo.
 
 
-# 
-{% endhint %}
+    # 
 
 ![Characteristics of a reservation](https://304570660-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fuys4bnfAs7Oe2yWUUh3p%2Fuploads%2Fgit-blob-055e391d483aa90a52515a63035b7c4a8e0ba0bc%2Freservation-view.png?alt=media)
 

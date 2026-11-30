@@ -26,11 +26,11 @@ También es posible utilizar réplicas para el motor de búsqueda, dependiendo d
 * **Si se sincronizan (todos los cambios)** GLPI verificará la sincronización y utilizará la réplica si todos los cambios se han replicado.
 * **Si se sincroniza (el usuario actual realiza cambios)** GLPI verificará la sincronización y utilizará la réplica si todos los cambios realizados por el usuario actual se han replicado. Si se utiliza una cuenta de solo lectura, siempre se utilizará la réplica.
 * **Si se trata de una cuenta sincronizada o de solo lectura** GLPI verificará la sincronización y utilizará la réplica si todos los cambios se han replicado. Si se utiliza una cuenta de solo lectura, siempre se utilizará la réplica.
-{% hint style="danger" %}* Siempre**
+!!! danger
+    * Siempre**
 
-**
-Cuando **siempre** utilizando el réplica, es posible que los resultados sean **desactualizado**. Se debería considerar una opción diferente antes de esta.
-{% endhint %}
+    **
+    Cuando **siempre** utilizando el réplica, es posible que los resultados sean **desactualizado**. Se debería considerar una opción diferente antes de esta.
 
 !!! info
     La configuración de replicación de su base de datos no es gestionada por GLPI. Todavía debe configurarla utilizando las herramientas adecuadas para su sistema de gestión de bases de datos.

@@ -1,6 +1,5 @@
-{% hint style="info" %}Puertos
-
-{% endhint %}
+!!! info
+    Puertos
 Esta página debe ser eliminada
 
 # 

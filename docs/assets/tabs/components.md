@@ -36,7 +36,7 @@ La selección a la derecha de la columna de tipo (línea gris) permite seleccion
     > * [Pestaña "Contrato"](../../tabs/contracts.md) : gestión de contratos
     > * [Pestaña "Depuración"](../../tabs/debug.md) : solo si está conectado en modo de depuración
     > * [Pestaña "Todo"](../../tabs/all.md) : toda la información se muestra en una sola página
-    >   {% endhint %}
+    >   
 
 !!! info
     Cada eliminación o adición de un componente se registra en el historial del equipo.

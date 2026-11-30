@@ -11,6 +11,7 @@ from pathlib import Path
 
 from dotenv import load_dotenv
 from openai import APIConnectionError, APIStatusError, OpenAI, RateLimitError
+from normalize_gitbook import normalize_gitbook_text
 
 ROOT = Path(__file__).resolve().parents[1]
 RAW = ROOT / "raw_md"
@@ -45,23 +46,6 @@ HINT_TYPES = {
     "important": "warning",
 }
 last_request = 0.0
-
-
-def convert_hints(text: str) -> str:
-    lines, out, active = text.splitlines(), [], False
-    for line in lines:
-        match = HINT.match(line.strip())
-        if match:
-            kind = HINT_TYPES.get(match.group(1).lower(), "note")
-            out.append(f"!!! {kind}")
-            active = True
-        elif HINT_END.match(line.strip()) and active:
-            active = False
-        elif active and line.strip():
-            out.append("    " + line)
-        else:
-            out.append(line)
-    return "\n".join(out)
 
 
 def protect(text: str) -> tuple[str, list[str]]:
@@ -224,7 +208,7 @@ def main() -> None:
             continue
         target.parent.mkdir(parents=True, exist_ok=True)
         print(f"[{i + 1}/{len(sources)}] traduciendo: {source.relative_to(RAW)}", flush=True)
-        translated = convert_hints(
+        translated = normalize_gitbook_text(
             translate_text(client, model, source.read_text(encoding="utf-8"), request_interval)
         )
         temporary = target.with_suffix(target.suffix + ".tmp")

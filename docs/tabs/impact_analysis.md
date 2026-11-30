@@ -1,11 +1,10 @@
-{% hint style="info" %}Análisis de impacto
+!!! info
+    Análisis de impacto
 
-El análisis de impacto permite elaborar un diagrama de infraestructura, que muestre las dependencias y los impactos en caso de pérdida de equipos. Esto se puede guardar y exportar.
+    El análisis de impacto permite elaborar un diagrama de infraestructura, que muestre las dependencias y los impactos en caso de pérdida de equipos. Esto se puede guardar y exportar.
 
-<img src="https://304570660-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fuys4bnfAs7Oe2yWUUh3p%2Fuploads%2Fgit-blob-0d528514dcd34eae59e65a915976882527bf7cf7%2Fanalysis_impact-1%20(1).png?alt=media" alt="module assets - example analysis impact" data-size="original">
-Tomaremos un ejemplo sencillo. Un router está conectado a un switch, al cual está conectado una torre que contiene un servidor.
-
-{% endhint %}
+    <img src="https://304570660-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fuys4bnfAs7Oe2yWUUh3p%2Fuploads%2Fgit-blob-0d528514dcd34eae59e65a915976882527bf7cf7%2Fanalysis_impact-1%20(1).png?alt=media" alt="module assets - example analysis impact" data-size="original">
+    Tomaremos un ejemplo sencillo. Un router está conectado a un switch, al cual está conectado una torre que contiene un servidor.
 
 # 
 
@@ -14,11 +13,11 @@ Tomaremos un ejemplo sencillo. Un router está conectado a un switch, al cual es
 Es necesario comprender dos conceptos:
 
 * **Impacto**: representado por defecto por una flecha roja. Si este elemento encuentra un problema, esto afectará a todos los elementos relacionados.
-{% hint style="info" %}* Dependencia**: representado por defecto por una flecha azul. Una dependencia es un elemento que se verá directamente afectado por el impacto. Una dependencia no necesariamente afecta a los elementos a los que está relacionada.
+!!! info
+    * Dependencia**: representado por defecto por una flecha azul. Una dependencia es un elemento que se verá directamente afectado por el impacto. Una dependencia no necesariamente afecta a los elementos a los que está relacionada.
 
-**
-Un elemento importante a comprender es que debe situarse en el contexto del elemento en cuestión. Si selecciona un interruptor, los impactos y las dependencias serán diferentes si selecciona un elemento relacionado con el interruptor.
-{% endhint %}
+    **
+    Un elemento importante a comprender es que debe situarse en el contexto del elemento en cuestión. Si selecciona un interruptor, los impactos y las dependencias serán diferentes si selecciona un elemento relacionado con el interruptor.
 
 ***
 

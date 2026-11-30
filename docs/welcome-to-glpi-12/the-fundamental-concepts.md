@@ -48,21 +48,10 @@ El "concepto" de entidades es fundamental para estructurar una instancia. Permit
     └── 📦 Department: Logistics
 ```
 
-{% stepper %}
-{% step %}
-**La entidad raíz**: a menudo accesible para los administradores para la gestión de GLPI. Si se ha otorgado explícitamente acceso a las subentidades, el administrador tendrá acceso a todas las entidades y subentidades.
-{% endstep %}
-
-{% step %}
-**Segregación (Aislamiento)**: Un administrador de la entidad `IT (CIO)` ve todo dentro de su entidad, así como dentro de `Technical Support`, `Infrastructure`, etc. Sin embargo, no ve lo que está dentro de `Human Resources`.
-
-Un ticket creado en la entidad Sitio de producción (Lyon) es completamente invisible para los usuarios de la Sede (París), a menos que un administrador global tenga acceso a él. Esto resuelve problemas de confidencialidad o gestión multiempresa.
-{% endstep %}
-
-{% step %}
-**Asignación**: Cada equipo (PC, servidor, etc.) y cada ticket deben asignarse a una entidad específica dentro de esta jerarquía.
-{% endstep %}
-{% endstepper %}
+1. **La entidad raíz**: a menudo accesible para los administradores para la gestión de GLPI. Si se ha otorgado explícitamente acceso a las subentidades, el administrador tendrá acceso a todas las entidades y subentidades.
+2. **Segregación (Aislamiento)**: Un administrador de la entidad `IT (CIO)` ve todo dentro de su entidad, así como dentro de `Technical Support`, `Infrastructure`, etc. Sin embargo, no ve lo que está dentro de `Human Resources`.
+   Un ticket creado en la entidad Sitio de producción (Lyon) es completamente invisible para los usuarios de la Sede (París), a menos que un administrador global tenga acceso a él. Esto resuelve problemas de confidencialidad o gestión multiempresa.
+3. **Asignación**: Cada equipo (PC, servidor, etc.) y cada ticket deben asignarse a una entidad específica dentro de esta jerarquía.
 
 <a href="../../administration/entities.md" class="button secondary" data-icon="layer-group">Más información sobre entidades</a>
 
@@ -79,12 +68,11 @@ Hay 2 interfaces disponibles para los perfiles:
 
 <a href="broken://pages/a831cf59e5faa77210ec1b67656f79ae3c9512c0" class="button secondary" data-icon="laptop">Ver detalles de la interfaz</a>
 
-{% hint style="success" icon="head-side-brain" %}
-**Regla de oro**\
-Un usuario por sí solo no tiene permisos. Es necesaria una autorización, es decir, un Perfil *aplicado a* una Entidad específica.\
-\
-Ejemplo: Soy "Técnico" para la entidad "Soporte técnico (Helpdesk)", pero "Autoservicio" para otras entidades.
-{% endhint %}
+!!! tip
+    **Regla de oro**\
+    Un usuario por sí solo no tiene permisos. Es necesaria una autorización, es decir, un Perfil *aplicado a* una Entidad específica.\
+    \
+    Ejemplo: Soy "Técnico" para la entidad "Soporte técnico (Helpdesk)", pero "Autoservicio" para otras entidades.
 
 La fórmula que debe comprenderse es:
 

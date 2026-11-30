@@ -52,13 +52,12 @@ La solicitud no ofrece opciones: GLPI selecciona el método más seguro disponib
 
 Los complementos pueden agregar su propio método, por ejemplo, una confirmación a través del proveedor de identidad con el que inicia sesión (SSO). Cuando se instala un método de este tipo y se aplica a su cuenta, el mensaje lo muestra en su lugar.
 
-{% hint style="danger" icon="shield-exclamation" %}
-**Importante: cuentas que solo obtienen una confirmación.**
+!!! danger
+    **Importante: cuentas que solo obtienen una confirmación.**
 
-Una cuenta que no tiene contraseña local, ni contraseña de directorio, ni 2FA (típicamente una cuenta de SSO puro) no se puede verificar realmente: el mensaje entonces solo solicita un clic de confirmación. Mantiene la pausa deliberada, pero **no** es una comprobación de identidad.
+    Una cuenta que no tiene contraseña local, ni contraseña de directorio, ni 2FA (típicamente una cuenta de SSO puro) no se puede verificar realmente: el mensaje entonces solo solicita un clic de confirmación. Mantiene la pausa deliberada, pero **no** es una comprobación de identidad.
 
-Habilitar la autenticación de dos factores en dichas cuentas —especialmente en las cuentas de administrador— restaura la protección.
-{% endhint %}
+    Habilitar la autenticación de dos factores en dichas cuentas —especialmente en las cuentas de administrador— restaura la protección.
 
 ***
 

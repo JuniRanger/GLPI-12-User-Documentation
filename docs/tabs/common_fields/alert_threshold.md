@@ -1,15 +1,15 @@
-{% hint style="info" %}Umbral de alerta
+!!! info
+    Umbral de alerta
 
-El umbral de alerta es el valor mínimo en el que se activa una alerta. Puede establecer este campo entre "nunca" y 100.
+    El umbral de alerta es el valor mínimo en el que se activa una alerta. Puede establecer este campo entre "nunca" y 100.
 
-Un umbral de reposición que representa la cantidad que desea tener en stock después de realizar un pedido.
+    Un umbral de reposición que representa la cantidad que desea tener en stock después de realizar un pedido.
 
-Por ejemplo, desea tener 10 unidades de un determinado cartucho en stock, pero no vale la pena pedirlas hasta que tenga 2 o menos en stock (debido a descuentos por volumen, costos de procesamiento, etc.). Puede establecer su umbral de alerta en 2 y su valor de reposición en 10. Cuando reciba la notificación de alerta, le indicará cuál es el valor de reposición y le dirá claramente cuántas unidades debe ordenar para alcanzar ese valor (configurable en las plantillas de notificación).
+    Por ejemplo, desea tener 10 unidades de un determinado cartucho en stock, pero no vale la pena pedirlas hasta que tenga 2 o menos en stock (debido a descuentos por volumen, costos de procesamiento, etc.). Puede establecer su umbral de alerta en 2 y su valor de reposición en 10. Cuando reciba la notificación de alerta, le indicará cuál es el valor de reposición y le dirá claramente cuántas unidades debe ordenar para alcanzar ese valor (configurable en las plantillas de notificación).
 
 
-# 
-Para que las alertas sean efectivas, las notificaciones deben estar activadas; consulte [gestión de notificaciones](#configure_notifications).
-{% endhint %}
+    # 
+    Para que las alertas sean efectivas, las notificaciones deben estar activadas; consulte [gestión de notificaciones](#configure_notifications).
 
 Para que un cartucho sea instalable en una impresora, debe declararse como compatible con esta impresora.
 

@@ -107,7 +107,7 @@ La tabla `*History` se utiliza para mostrar cualquier cambio realizado en un ele
 
 La descripción del cambio representa tanto la diferencia entre el valor antiguo y el nuevo como la explicación de la acción realizada (Por ejemplo: "Cambio HQ a Remote Office A"). También puede representar una explicación de la acción realizada (Por ejemplo: "Desinstalación de software: 'Gimp 2.0'").
 
-**{% hint style="info" %}**
+****
 
 Para los dropdowns o objetos con relación de padre/hijo, el cambio en un hijo se reflejará en la historia del elemento padre.
 

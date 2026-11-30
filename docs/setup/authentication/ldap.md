@@ -208,8 +208,8 @@ La pestaña *Historial* permite ver todas las modificaciones realizadas en un el
 
 La descripción de la modificación representa la diferencia entre el valor anterior y el nuevo (Ejemplo con el campo ubicación: Cambio de Sede central a Oficina remota A) o la explicación de la acción realizada (Ejemplo: Desinstalación de software: "Gimp 2.0").
 
-{% hint style="info" %} En el caso de listas desplegables u objetos con una relación padre/hijo, la modificación de un hijo aparecerá en el historial del elemento padre.
-{% endhint %}
+!!! info
+    En el caso de listas desplegables u objetos con una relación padre/hijo, la modificación de un hijo aparecerá en el historial del elemento padre.
 
 ### Todo
 

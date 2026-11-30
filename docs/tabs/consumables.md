@@ -10,11 +10,11 @@ La primera tabla enumera los consumibles que son nuevos. La segunda tabla enumer
 ## Añadir un elemento consumible en el nuevo estado
 
 * Cuando se crea un artículo, puede seleccionar la cantidad de artículos que necesita.
-{% hint style="info" %}haga clic * Añadir consumibles**
+!!! info
+    haga clic * Añadir consumibles**
 
-**
-Puede agregar uno o más elementos consumibles.
-{% endhint %}
+    **
+    Puede agregar uno o más elementos consumibles.
 
 !!! info
     El estado predeterminado del artículo es **nuevo**
@@ -52,11 +52,11 @@ cuando se utiliza el activo, puede cambiar el propietario de este artículo repi
 * Para eliminar un activo, seleccione la casilla de verificación correspondiente.
 * Haga clic en **Acciones** botón
 * Seleccionar **Eliminar permanentemente**
-{% hint style="info" %}Haz clic en * Publicación**
+!!! info
+    Haz clic en * Publicación**
 
-**
-Puede eliminar un activo, independientemente de si es **nuevo** o **utilizado**
-{% endhint %}
+    **
+    Puede eliminar un activo, independientemente de si es **nuevo** o **utilizado**
 
 
 ---

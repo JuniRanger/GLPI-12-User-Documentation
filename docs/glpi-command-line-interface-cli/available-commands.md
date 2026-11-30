@@ -141,27 +141,14 @@ Cada comando puede tener cero o más argumentos u opciones. Los argumentos son p
 
 #### Instalación estática
 
-{% stepper %}
-{% step %}
-Genera el script en un archivo de autocompletado global y reinicia tu shell:
-
-**`bin/console completion nologin | sudo tee /etc/bash_completion.d/console`**
-
-O guarda el script en un archivo local y ejecútalo:
-
-**`bin/console completion nologin > completion.sh`**
-{% endstep %}
-
-{% step %}
-Carga el archivo con source en cada uso del proyecto:
-
-**`source completion.sh`**
-
-O agregue esta línea al final de su archivo `~/.bashrc`:
-
-**`source /path/to/completion.sh`**
-{% endstep %}
-{% endstepper %}
+1. Genera el script en un archivo de autocompletado global y reinicia tu shell:
+   **`bin/console completion nologin | sudo tee /etc/bash_completion.d/console`**
+   O guarda el script en un archivo local y ejecútalo:
+   **`bin/console completion nologin > completion.sh`**
+2. Carga el archivo con source en cada uso del proyecto:
+   **`source completion.sh`**
+   O agregue esta línea al final de su archivo `~/.bashrc`:
+   **`source /path/to/completion.sh`**
 
 #### Instalación dinámica
 

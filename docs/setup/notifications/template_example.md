@@ -185,13 +185,13 @@ Consideremos el caso en el que tenemos usuarios que solo entienden un idioma (in
 
 Repetir los pasos del 3 al 12 para todos los idiomas útiles.
 
-{% hint style="warning" %}**
+!!! warning
+    **
 
-## Avanzando con HTML y CSS
+    ## Avanzando con HTML y CSS
 
-*
-Ideal para personas que ya están familiarizadas con HTML y CSS.
-{% endhint %}
+    *
+    Ideal para personas que ya están familiarizadas con HTML y CSS.
 
 Todo lo que hayamos hecho en el campo "Cuerpo HTML del correo electrónico" se convierte en código HTML, que puede editar a través de **clic derecho** > **Código fuente**. Por lo tanto, si está familiarizado con HTML, puede editar el código directamente. Dependiendo del caso y de sus habilidades, a veces esto es más fácil.
 

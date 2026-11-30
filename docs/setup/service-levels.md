@@ -11,11 +11,11 @@ La gestión de niveles de servicio es uno de los pilares de un servicio de sopor
 GLPI distingue entre dos tipos de acuerdos de nivel de servicio: SLA, que es el acuerdo entre un proveedor de TI y su cliente, y OLA, que es el acuerdo entre grupos o departamentos internos del mismo proveedor:
 
 * El **Nivel de servicio** formaliza el compromiso realizado con el cliente final (usuario, entidad, empresa que se beneficia del soporte, etc.). Es un acuerdo documentado entre un proveedor de servicios de TI y un cliente, que define los servicios requeridos y el nivel de servicio esperado. GLPI permite registrar estos SLAs para que el servicio proporcionado siga siendo conforme al contrato firmado entre las dos partes.
-{% hint style="success" icon="trophy" %}El * OLA** es un servicio de nivel de IT puramente interno: se utiliza, por ejemplo, para definir el plazo en el que un equipo de soporte debe transferir un Ticket a otro equipo, sin que este compromiso sea visible o exigible para el cliente.
+!!! tip
+    El * OLA** es un servicio de nivel de IT puramente interno: se utiliza, por ejemplo, para definir el plazo en el que un equipo de soporte debe transferir un Ticket a otro equipo, sin que este compromiso sea visible o exigible para el cliente.
 
-**
-El SLA protege la relación con el cliente; el OLA organiza los mecanismos internos que permiten cumplir con esta promesa.
-{% endhint %}
+    **
+    El SLA protege la relación con el cliente; el OLA organiza los mecanismos internos que permiten cumplir con esta promesa.
 
 ***
 
@@ -56,93 +56,51 @@ Por eso, el primer paso en cualquier configuración seria es definir los calenda
 
 La creación de un SLA se realiza desde `Configuration``Service Levels`** > ******.
 
-{% stepper %}
-{% step %}
-
-### **Crear el registro del SLA**
-
-`+ Add`Haga clic en * ****
-* Proporcione al SLA una definición explícita **nombre** (por ejemplo, "Soporte estándar – 5 días").
-{% hint style="warning" icon="calendar-days" %}Seleccione * calendario** para seleccionar desde la lista desplegable, o crear una nueva si ninguna es adecuada.
-
-**
-Este paso del calendario es crucial: determina las franjas de tiempo de apertura o intervención que se tienen en cuenta en todos los cálculos de plazos.
-{% endhint %}
-
-`+ Add`Haga clic en * ****
-
-<figure><img src="https://304570660-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fuys4bnfAs7Oe2yWUUh3p%2Fuploads%2Fgit-blob-7dfd28b5d2de79a647cee5be090fd883016bbd3e%2Fsla-add.png?alt=media" alt=""><figcaption><p>Añadir un nuevo SLA</p></figcaption></figure>
-{% endstep %}
-
-{% step %}
-
-### Agregar un valor de "Tiempo de propiedad" (TTO)
-
-En el registro del SLA:
-
-`Add a new item`Haz clic en * ****.
-* Seleccionar **TTO** bajo **Es hora de tomar posesión**.
-* Introduzca el valor esperado, que generalmente se establece en el contrato (por ejemplo, 4 horas).
-* También, introduzca la frecuencia.
-`+ Add`Validar con * ****.
-
-<figure><img src="https://304570660-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fuys4bnfAs7Oe2yWUUh3p%2Fuploads%2Fgit-blob-b93cf0e08ea92c0e145d75d177791c24e7eb20d1%2Fsla-add-tto.png?alt=media" alt=""><figcaption><p>Añadir un TTO</p></figcaption></figure>
-{% endstep %}
-
-{% step %}
-
-### Agregar un tiempo de resolución (TTR)
-
-`Add a new item`Haga clic nuevamente en * ****.
-* Seleccionar **Tiempo para resolver**.
-* Introduzca el valor deseado (por ejemplo, 5 días).
-* Indique si el último día del plazo debe ser un día hábil.
-`+ Add`Validar con * ****.
-
-<figure><img src="https://304570660-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fuys4bnfAs7Oe2yWUUh3p%2Fuploads%2Fgit-blob-bf22d3b4ef712bada76d7fc1b860389cc94c954b%2Fsla-add-ttr.png?alt=media" alt=""><figcaption><p>Añadir un TTR</p></figcaption></figure>
-
-Al final de estos dos pasos, el compromiso es claro y fácil de entender: un ticket asociado a este SLA debe ser asignado dentro de las 4 horas y resuelto dentro de los 5 días hábiles.
-{% endstep %}
-
-{% step %}
-
-### Crear un OLA
-
-Crear un OLA sigue un procedimiento idéntico al de un SLA:
-
-* nombre,
-* calendario
-* a continuación, se puede añadir opcionalmente un TTO y/o un TTR.
-
-La única diferencia es conceptual: la OLA formaliza un compromiso interno (entre niveles de soporte, entre equipos) en lugar de un compromiso contractual con el cliente.
-
-Nota, **una evolución significativa introducida por GLPI 12**: ahora se pueden asignar múltiples OLAs al mismo ticket. Esto permite, por ejemplo, modelar el soporte en varios niveles: si el nivel 1 de soporte no resuelve un ticket dentro de las 48 horas, se remite al nivel 2, que a su vez tiene su propio tiempo de procesamiento interno, todo sin afectar al SLA contractual con el cliente.
-
-<figure><img src="https://304570660-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fuys4bnfAs7Oe2yWUUh3p%2Fuploads%2Fgit-blob-165cf203270ad68a37bc3f0fe07161cb6b569304%2Fsla-multiple-ola.png?alt=media" alt=""><figcaption></figcaption></figure>
-{% endstep %}
-
-{% step %}
-
-### Asignar automáticamente los SLA/OLA a los tickets
-
-Para evitar la entrada manual de un SLA para cada ticket, GLPI permite automatizar esta asignación a través de **motor de reglas de negocio para tickets** (reglas de negocio para el tipo de ticket).
-
-**El principio**: define criterios (categoría, entidad, prioridad, tipo de solicitud, etc.) y, cuando un ticket cumple con estos criterios, la regla asigna automáticamente el SLA y/o OLA correspondiente. Por lo tanto, es posible tener múltiples niveles de servicio coexistiendo: uno para una categoría de ticket específica y otro para el resto.
-
-**Dos puntos de precaución**:
-
-* Si un SLA o OLA se asigna manualmente al abrir un ticket (por el usuario o a través de una plantilla de ticket), las reglas de negocio no pueden redefinirlo posteriormente.
-* Tan pronto como se asigna un SLA/OLA a un ticket, se reproduce completamente, lo que desencadena la ejecución de las acciones asociadas con sus niveles de escalamiento.
-
-**Ejemplo de una regla de asignación de SLA**:
-
-<figure><img src="https://304570660-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fuys4bnfAs7Oe2yWUUh3p%2Fuploads%2Fgit-blob-7a735e629d4ee5a213cb419f4e6d8ddc8430302c%2Fsla-rules.png?alt=media" alt=""><figcaption><p>Ejemplo de asignación de SLA</p></figcaption></figure>
-{% endstep %}
-{% endstepper %}
+1. **Crear el registro del SLA**
+   `+ Add`Haga clic en * ****
+   * Proporcione al SLA una definición explícita **nombre** (por ejemplo, "Soporte estándar – 5 días").
+   !!! warning
+       Seleccione * calendario** para seleccionar desde la lista desplegable, o crear una nueva si ninguna es adecuada.
+       **
+       Este paso del calendario es crucial: determina las franjas de tiempo de apertura o intervención que se tienen en cuenta en todos los cálculos de plazos.
+   `+ Add`Haga clic en * ****
+   <figure><img src="https://304570660-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fuys4bnfAs7Oe2yWUUh3p%2Fuploads%2Fgit-blob-7dfd28b5d2de79a647cee5be090fd883016bbd3e%2Fsla-add.png?alt=media" alt=""><figcaption><p>Añadir un nuevo SLA</p></figcaption></figure>
+2. **Agregar un valor de "Tiempo de propiedad" (TTO)**
+   En el registro del SLA:
+   `Add a new item`Haz clic en * ****.
+   * Seleccionar **TTO** bajo **Es hora de tomar posesión**.
+   * Introduzca el valor esperado, que generalmente se establece en el contrato (por ejemplo, 4 horas).
+   * También, introduzca la frecuencia.
+   `+ Add`Validar con * ****.
+   <figure><img src="https://304570660-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fuys4bnfAs7Oe2yWUUh3p%2Fuploads%2Fgit-blob-b93cf0e08ea92c0e145d75d177791c24e7eb20d1%2Fsla-add-tto.png?alt=media" alt=""><figcaption><p>Añadir un TTO</p></figcaption></figure>
+3. **Agregar un tiempo de resolución (TTR)**
+   `Add a new item`Haga clic nuevamente en * ****.
+   * Seleccionar **Tiempo para resolver**.
+   * Introduzca el valor deseado (por ejemplo, 5 días).
+   * Indique si el último día del plazo debe ser un día hábil.
+   `+ Add`Validar con * ****.
+   <figure><img src="https://304570660-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fuys4bnfAs7Oe2yWUUh3p%2Fuploads%2Fgit-blob-bf22d3b4ef712bada76d7fc1b860389cc94c954b%2Fsla-add-ttr.png?alt=media" alt=""><figcaption><p>Añadir un TTR</p></figcaption></figure>
+   Al final de estos dos pasos, el compromiso es claro y fácil de entender: un ticket asociado a este SLA debe ser asignado dentro de las 4 horas y resuelto dentro de los 5 días hábiles.
+4. **Crear un OLA**
+   Crear un OLA sigue un procedimiento idéntico al de un SLA:
+   * nombre,
+   * calendario
+   * a continuación, se puede añadir opcionalmente un TTO y/o un TTR.
+   La única diferencia es conceptual: la OLA formaliza un compromiso interno (entre niveles de soporte, entre equipos) en lugar de un compromiso contractual con el cliente.
+   Nota, **una evolución significativa introducida por GLPI 12**: ahora se pueden asignar múltiples OLAs al mismo ticket. Esto permite, por ejemplo, modelar el soporte en varios niveles: si el nivel 1 de soporte no resuelve un ticket dentro de las 48 horas, se remite al nivel 2, que a su vez tiene su propio tiempo de procesamiento interno, todo sin afectar al SLA contractual con el cliente.
+   <figure><img src="https://304570660-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fuys4bnfAs7Oe2yWUUh3p%2Fuploads%2Fgit-blob-165cf203270ad68a37bc3f0fe07161cb6b569304%2Fsla-multiple-ola.png?alt=media" alt=""><figcaption></figcaption></figure>
+5. **Asignar automáticamente los SLA/OLA a los tickets**
+   Para evitar la entrada manual de un SLA para cada ticket, GLPI permite automatizar esta asignación a través de **motor de reglas de negocio para tickets** (reglas de negocio para el tipo de ticket).
+   **El principio**: define criterios (categoría, entidad, prioridad, tipo de solicitud, etc.) y, cuando un ticket cumple con estos criterios, la regla asigna automáticamente el SLA y/o OLA correspondiente. Por lo tanto, es posible tener múltiples niveles de servicio coexistiendo: uno para una categoría de ticket específica y otro para el resto.
+   **Dos puntos de precaución**:
+   * Si un SLA o OLA se asigna manualmente al abrir un ticket (por el usuario o a través de una plantilla de ticket), las reglas de negocio no pueden redefinirlo posteriormente.
+   * Tan pronto como se asigna un SLA/OLA a un ticket, se reproduce completamente, lo que desencadena la ejecución de las acciones asociadas con sus niveles de escalamiento.
+   **Ejemplo de una regla de asignación de SLA**:
+   <figure><img src="https://304570660-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fuys4bnfAs7Oe2yWUUh3p%2Fuploads%2Fgit-blob-7a735e629d4ee5a213cb419f4e6d8ddc8430302c%2Fsla-rules.png?alt=media" alt=""><figcaption><p>Ejemplo de asignación de SLA</p></figcaption></figure>
 
 ***
 
-{% stepper %}Niveles de escalamiento
+### Niveles de escalamiento
 
 Un SLA o OLA sin un nivel de escalamiento simplemente establece un plazo teórico. ## niveles de escalada** que transformen este plazo en acciones concretas.
 
@@ -151,44 +109,25 @@ Cada nivel de escalamiento desencadena acciones automáticas diseñadas para res
 Estos niveles pueden estar condicionados por criterios: sin criterios, el nivel se activa sistemáticamente; con criterios, estos se verifican antes de su aplicación (por ejemplo, enviar un recordatorio al administrador solo si el ticket aún está en estado "Nuevo").
 
 **
-{% step %}
-
-### Configurar un nivel de escalamiento en un TTO
-
-De `Configuration``Service Levels`** > ******, abra la pestaña SLA (o OLA) y haga clic en el TTO correspondiente:
-
-* En **Nivel de escalada** pulsar la tecla Tab, introducir un nombre
-* Indicar el tiempo de ejecución (antes, después o al finalizar el plazo TTO)
-* Activar el nivel de escalamiento
-`+ Add`Haga clic en * ****
-
-<figure><img src="https://304570660-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fuys4bnfAs7Oe2yWUUh3p%2Fuploads%2Fgit-blob-ff6071cb5f156014be490e230b72452978c7a915%2Fsla-escalation-levels.png?alt=media" alt=""><figcaption><p>Adición de un nivel de escalamiento al SLA</p></figcaption></figure>
-
-Se redirigirá a la configuración del nivel de escalamiento para definir la regla correspondiente:
-
-* **Criterios** fila: por ejemplo, "Estado es Nuevo".
-* **Acciones** fila: por ejemplo, asignar un grupo de técnicos, y luego cambiar la prioridad a "Muy alta".
-
-<figure><img src="https://304570660-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fuys4bnfAs7Oe2yWUUh3p%2Fuploads%2Fgit-blob-d306fd2a274aab569c46c902c8966ea4cf91a6ad%2Fsla-climbing-level-rule.png?alt=media" alt=""><figcaption><p>Regla de nivel de escalada</p></figcaption></figure>
-
-{% hint style="info" icon="vial" %}
-Ejemplo: si el ticket aún está en " **Nuevo** " estado en el momento en que el equipo de TTO se acerca, un **grupo de técnicos** es automáticamente **asignado**, y **prioridad** se eleva a " **Muy alto** ."
-{% endhint %}
-{% endstep %}
-
-{% step %}
-
-### Configurar un nivel de escalamiento en un TTR
-
-La lógica es idéntica, con una sutil diferencia: cuando desea cubrir todos los "tickets pendientes", generalmente necesita combinar dos criterios utilizando el operador lógico. {% hint style="info" icon="vial" %}O{% endhint %} en lugar de "Y", por ejemplo, "El estado no es 'Cerrado' O 'El estado no es 'Resuelto'". Una acción típica consiste entonces en activar el envío de recordatorios automáticos de SLA.
-
-**
-Ejemplo: dos días antes de la fecha límite de TTR, si el ticket no está cerrado ni resuelto, se envía automáticamente un recordatorio para indicar que se acerca la fecha límite de resolución.
-**
-
-Este mismo mecanismo de escalamiento se repite de forma idéntica para las OLA.
-{% endstep %}
-{% endstepper %}
+1. **Configurar un nivel de escalamiento en un TTO**
+   De `Configuration``Service Levels`** > ******, abra la pestaña SLA (o OLA) y haga clic en el TTO correspondiente:
+   * En **Nivel de escalada** pulsar la tecla Tab, introducir un nombre
+   * Indicar el tiempo de ejecución (antes, después o al finalizar el plazo TTO)
+   * Activar el nivel de escalamiento
+   `+ Add`Haga clic en * ****
+   <figure><img src="https://304570660-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fuys4bnfAs7Oe2yWUUh3p%2Fuploads%2Fgit-blob-ff6071cb5f156014be490e230b72452978c7a915%2Fsla-escalation-levels.png?alt=media" alt=""><figcaption><p>Adición de un nivel de escalamiento al SLA</p></figcaption></figure>
+   Se redirigirá a la configuración del nivel de escalamiento para definir la regla correspondiente:
+   * **Criterios** fila: por ejemplo, "Estado es Nuevo".
+   * **Acciones** fila: por ejemplo, asignar un grupo de técnicos, y luego cambiar la prioridad a "Muy alta".
+   <figure><img src="https://304570660-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fuys4bnfAs7Oe2yWUUh3p%2Fuploads%2Fgit-blob-d306fd2a274aab569c46c902c8966ea4cf91a6ad%2Fsla-climbing-level-rule.png?alt=media" alt=""><figcaption><p>Regla de nivel de escalada</p></figcaption></figure>
+   !!! info
+       Ejemplo: si el ticket aún está en " **Nuevo** " estado en el momento en que el equipo de TTO se acerca, un **grupo de técnicos** es automáticamente **asignado**, y **prioridad** se eleva a " **Muy alto** ."
+2. **Configurar un nivel de escalamiento en un TTR**
+   La lógica es idéntica, con una sutil diferencia: cuando desea cubrir todos los "tickets pendientes", generalmente necesita combinar dos criterios utilizando el operador lógico. O en lugar de "Y", por ejemplo, "El estado no es 'Cerrado' O 'El estado no es 'Resuelto'". Una acción típica consiste entonces en activar el envío de recordatorios automáticos de SLA.
+   **
+   Ejemplo: dos días antes de la fecha límite de TTR, si el ticket no está cerrado ni resuelto, se envía automáticamente un recordatorio para indicar que se acerca la fecha límite de resolución.
+   **
+   Este mismo mecanismo de escalamiento se repite de forma idéntica para las OLA.
 
 ***
 

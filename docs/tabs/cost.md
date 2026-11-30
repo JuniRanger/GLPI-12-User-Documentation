@@ -8,8 +8,8 @@ Para administrar su presupuesto </a>ir a Presupuesto
 Puede agregar costos a su cambio. Estos pueden ser:
 
 * Costo de tiempo
-{% hint style="warning" %}Costo fijo
-{% endhint %} Costo de materiales
+Costo fijo
+ Costo de materiales
 
 * 
 No se puede agregar un coste una vez que se ha cerrado o resuelto el problema.

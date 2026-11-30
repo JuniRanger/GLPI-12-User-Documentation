@@ -35,11 +35,11 @@ GLPI admite múltiples versiones de SNMP:
 
 * **SNMP v1**Versión básica, sin seguridad.
 * **SNMP v2c**: Rendimiento mejorado, pero aún sin una seguridad sólida.
-{% hint style="success" %}* SNMP v3**: Seguridad avanzada (autenticación y cifrado).
+!!! tip
+    * SNMP v3**: Seguridad avanzada (autenticación y cifrado).
 
-**
-Para SNMP v3, se requieren credenciales de usuario con claves de autenticación y encriptación. Siempre que sea posible, recomendamos este método, ya que es más seguro.
-{% endhint %}
+    **
+    Para SNMP v3, se requieren credenciales de usuario con claves de autenticación y encriptación. Siempre que sea posible, recomendamos este método, ya que es más seguro.
 
 ### OID (Objetos de credenciales)
 

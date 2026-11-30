@@ -18,11 +18,11 @@ Este campo define el tipo de cartucho (láser, de inyección de tinta, etc.)
 ![list a cartridge type](https://content.gitbook.com/content/uys4bnfAs7Oe2yWUUh3p/blobs/24T44aRodkQcwvDEfFtr/cartridge_type_list.png)
 
 * Haz clic en el cartucho que deseas eliminar
-{% hint style="info" %}Luego, haga clic en * eliminar permanentemente**
+!!! info
+    Luego, haga clic en * eliminar permanentemente**
 
-**
-Utilice acciones masivas para eliminar varios tipos de cartuchos al mismo tiempo.
-{% endhint %}
+    **
+    Utilice acciones masivas para eliminar varios tipos de cartuchos al mismo tiempo.
 
 
 ---

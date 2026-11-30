@@ -1,8 +1,7 @@
-{% hint style="success" icon="clone" %}Tareas del proyecto
+!!! tip
+    Tareas del proyecto
 
-Puede crear tareas (sin límite en el número) para programar y realizar un seguimiento de sus proyectos. Puede agregar tareas, recordatorios, documentos, etc.
-
-{% endhint %}
+    Puede crear tareas (sin límite en el número) para programar y realizar un seguimiento de sus proyectos. Puede agregar tareas, recordatorios, documentos, etc.
 Puede utilizar plantillas para añadir una nueva tarea a un proyecto.
 
 # 
@@ -58,16 +57,16 @@ Esta sección permite realizar un seguimiento y coordinar las tareas que están 
 * Recordatorio: Añadir un recordatorio que oscile entre 0 minutos y 1 año.
 * Duración prevista
 * Duración efectiva
-{% hint style="info" icon="alarm-exclamation" %}Duración de los tickets
-*  Duración total
+!!! info
+    Duración de los tickets
+    *  Duración total
 
-*
-**Recordatorio**
+    *
+    **Recordatorio**
 
-Una nueva acción automática está disponible para activar notificaciones de recordatorio: `projecttaskreminder``Setup``Automatic actions` (****** > ******)
+    Una nueva acción automática está disponible para activar notificaciones de recordatorio: `projecttaskreminder``Setup``Automatic actions` (****** > ******)
 
-El proceso funciona de la siguiente manera: cuando se acerca la fecha de finalización programada y se configura una notificación, el `projecttaskreminder` El trabajo programado activa y envía la notificación de recordatorio relacionada con la tarea a todos los usuarios o grupos asociados a esa tarea.
-{% endhint %}
+    El proceso funciona de la siguiente manera: cuando se acerca la fecha de finalización programada y se configura una notificación, el `projecttaskreminder` El trabajo programado activa y envía la notificación de recordatorio relacionada con la tarea a todos los usuarios o grupos asociados a esa tarea.
 
 #### Etiquetas y notificaciones
 
@@ -75,9 +74,8 @@ Nuevos marcadores (`##project.*##`) ya están disponibles para todos **Tarea del
 
 <figure><img src="https://304570660-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fuys4bnfAs7Oe2yWUUh3p%2Fuploads%2Fgit-blob-e4d8dcbbe865f0b4e215131982d1c0e7a89846a1%2Ftag-project-task.png?alt=media" alt=""><figcaption><p>Etiquetas de notificaciones</p></figcaption></figure>
 
-{% hint style="success" icon="lightbulb-on" %}
-Todos los campos de marcador están disponibles bajo `Setup``Notifications``Notification templates` > `Project Tasks``Template translation``View list of available tags` > ****** > ****** > ****** > ******
-{% endhint %}
+!!! tip
+    Todos los campos de marcador están disponibles bajo `Setup``Notifications``Notification templates` > `Project Tasks``Template translation``View list of available tags` > ****** > ****** > ****** > ******
 
 ***
 

@@ -1,6 +1,5 @@
-{% hint style="info" %}Tipo de activo
-
-{% endhint %}
+!!! info
+    Tipo de activo
 Este campo se utiliza de la misma manera para muchos objetos de GLPI (impresora, computadora, periférico, etc.). Utilizaremos las computadoras como ejemplo, pero el proceso es idéntico para otros objetos de GLPI.
 !!! tip
 

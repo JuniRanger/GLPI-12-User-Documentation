@@ -1,9 +1,9 @@
-{% hint style="info" %}Plantillas
+!!! info
+    Plantillas
 
 
-# 
-Es posible utilizar [plantillas para generar este objeto](broken://pages/urokXpwsBqN6OGeviODc).
-{% endhint %}
+    # 
+    Es posible utilizar [plantillas para generar este objeto](broken://pages/urokXpwsBqN6OGeviODc).
 
 
 ---

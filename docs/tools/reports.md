@@ -33,13 +33,13 @@ La tabla generada enumera, ordenadas por tipo de artículo, nombre, entidad, val
 * **Préstamo**
 
   Este informe muestra un resumen de las reservas actuales, futuras y pasadas de un usuario específico.
-{% hint style="info" %}* Estado**
+!!! info
+    * Estado**
 
-  Este informe muestra un resumen de diferentes estados, ordenados por tipo de equipo.
+      Este informe muestra un resumen de diferentes estados, ordenados por tipo de equipo.
 
-**
-El rango de informes posibles se puede ampliar añadiendo al GLPI el siguiente complemento: <https://plugins.glpi-project.org/#/plugin/reports>
-{% endhint %}
+    **
+    El rango de informes posibles se puede ampliar añadiendo al GLPI el siguiente complemento: <https://plugins.glpi-project.org/#/plugin/reports>
 
 
 ---

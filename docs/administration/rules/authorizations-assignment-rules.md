@@ -69,7 +69,7 @@ Un atributo LDAP de un usuario se puede utilizar como fuente para asignarle perm
 
 Dado un directorio LDAP donde la organización de las sucursales (unidades organizativas) corresponde a la organización de las Entidades de GLPI. Cada unidad organizativa (`ou`) contiene usuarios, ya sea directamente o en una sub-sucursal. Cada una de estas sucursales se puede utilizar para establecer una regla para asignar un usuario a una Entidad. El caso de los usuarios que pertenecen a múltiples Entidades debe manejarse en otra parte. Este modelo es relevante cuando se puede asignar un Perfil predeterminado a la mayoría de los usuarios. La asignación de Perfiles no estándar debe manejarse en otra parte. La información del usuario enviada por el directorio es suficiente para crear las reglas de asignación en GLPI.
 
-{% hint style="info" icon="vial" %}
+
 **Ejemplo**
 
 Considere un árbol LDAP de la siguiente forma:
@@ -107,11 +107,10 @@ El usuario tiene dos opciones: un conjunto de reglas estáticas o una regla adap
   * Acciones: asignar valor de expresión regular del nombre completo de la Entidad: Entidad raíz > `#0`
 
 La ejecución de la regla recupera la unidad organizativa (`ou`) del *nombre único* del usuario. Luego la comparará con los valores del atributo "información LDAP que representa la Entidad" en la base de datos. Si una Entidad tiene el atributo cuyo valor coincide, entonces este atributo se utiliza como resultado de la regla.
-{% endhint %}
 
-{% hint style="success" icon="lightbulb-on" %}
-El valor `#0` en la acción indica que se debe usar el primer resultado de la expresión regular. `#1` indica el segundo, y así sucesivamente. El botón **Test** en el formulario permite probar valores y ver el resultado obtenido.
-{% endhint %}
+
+!!! tip
+    El valor `#0` en la acción indica que se debe usar el primer resultado de la expresión regular. `#1` indica el segundo, y así sucesivamente. El botón **Test** en el formulario permite probar valores y ver el resultado obtenido.
 
 #### Autorizaciones basadas en atributos de grupo o usuario en un directorio LDAP
 

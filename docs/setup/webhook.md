@@ -40,10 +40,10 @@ Un **Webhook** es un mecanismo que permite a GLPI enviar automáticamente notifi
   * **ACTUALIZAR**: los datos del webhook se envían en el **cuerpo** a **actualizar un recurso existente** en el sistema de destino.
   * **PARCHE**: los datos del webhook se envían en **cuerpo** a **actualización parcial** un recurso existente, modificando únicamente los campos especificados.
   * **PUT**: los datos del webhook se envían en **cuerpo** a **reemplazar un recurso existente** completamente en el sistema de destino.
-{% hint style="warning" %}* Guardar el cuerpo de la respuesta**Almacena la respuesta devuelta por el sistema de destino después de la llamada al webhook.
+* Guardar el cuerpo de la respuesta**Almacena la respuesta devuelta por el sistema de destino después de la llamada al webhook.
 
 **
-{% endhint %}Advertencia**: Almacenar respuestas grandes puede afectar el rendimiento de GLPI y el tamaño de la base de datos.
+Advertencia**: Almacenar respuestas grandes puede afectar el rendimiento de GLPI y el tamaño de la base de datos.
 **
 
 * **Ver el historial del artículo**: registra la ejecución del webhook y su respuesta en el historial del elemento de GLPI que lo desencadenó.
@@ -127,10 +127,10 @@ Al personalizar el payload del webhook, el `{{`editor de carga** incluye **funci
 
 Esta función le ayuda a insertar rápidamente variables dinámicas relacionadas con el elemento que desencadena el evento, como `{{item.id}}`, `{{item.name}}`, o `{{item.status.name}}`, etc.
 
-Estas variables son {% hint style="info" %}reemplazado automáticamente** con los valores reales del elemento que activó el webhook, como un ticket, activo o usuario, asegurando que la carga útil enviada a los sistemas externos siempre sea precisa y relevante.
+Estas variables son reemplazado automáticamente** con los valores reales del elemento que activó el webhook, como un ticket, activo o usuario, asegurando que la carga útil enviada a los sistemas externos siempre sea precisa y relevante.
 
 **
-GLPI no impone un formato específico para los datos; es compatible con {% endhint %}texto plano, HTML, XML, JSON**, o cualquier otro formato personalizado.
+GLPI no impone un formato específico para los datos; es compatible con texto plano, HTML, XML, JSON**, o cualquier otro formato personalizado.
 **
 
 #### Ejemplo de un Payload de Webhook para Mattermost
@@ -177,11 +177,11 @@ Los encabezados personalizados pueden tener varios propósitos clave:
 `Authorization``API-Key`Autenticación y autorización* : Encabezados como **, **, o se pueden agregar tokens personalizados para autenticar la solicitud del webhook con el sistema de destino;
 `Content-Type: application/json``Content-Type: application/xml`Especificación de tipo de contenido* : Puede definir explícitamente el formato del payload (por ejemplo, **, **) para asegurar que el sistema de destino interprete correctamente los datos;
 * **Metadatos y contexto**: Los encabezados personalizados pueden incluir metadatos adicionales, como identificadores de solicitud, marcas de tiempo o detalles específicos del entorno, que ayudan al sistema de destino a procesar o enrutar la solicitud de manera adecuada.
-{% hint style="success" %}* Compatibilidad con APIs**: Muchas APIs de terceros requieren encabezados específicos para funcionar correctamente. Los encabezados personalizados permiten que los webhooks de GLPI cumplan con estos requisitos sin problemas.
+!!! tip
+    * Compatibilidad con APIs**: Muchas APIs de terceros requieren encabezados específicos para funcionar correctamente. Los encabezados personalizados permiten que los webhooks de GLPI cumplan con estos requisitos sin problemas.
 
-**
-La función de autocompletado, que se activa tan pronto como empiezas a escribir `{{`, también está disponible para encabezados personalizados.
-{% endhint %}
+    **
+    La función de autocompletado, que se activa tan pronto como empiezas a escribir `{{`, también está disponible para encabezados personalizados.
 
 ### Registros de consultas
 

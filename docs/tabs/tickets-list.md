@@ -4,13 +4,13 @@ La pestaña "Tickets" le permite crear un ticket para asociarlo con el elemento 
 
 <figure><img src="https://304570660-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fuys4bnfAs7Oe2yWUUh3p%2Fuploads%2FgDh54wWf5N5Rbz7JS3wb%2Flist-tickets-associated.png?alt=media&amp;token=0307d96a-4928-4a5b-91cb-010cccb144b6" alt=""><figcaption><p>Imagen de la lista de tickets</p></figcaption></figure>
 
-Puede crear un nuevo ticket y vincularlo haciendo clic en "`New ticket for this item`{% hint style="warning" %}**."
+Puede crear un nuevo ticket y vincularlo haciendo clic en "`New ticket for this item`**."
 
 **
 No es posible vincular un ticket existente aquí. Para hacerlo, vaya a `Assitance``Tickets`**> ******, seleccione el ticket correspondiente y luego acceda a la pestaña del elemento.
 
 <a href="../../assistance/tickets/ticketopening.md" class="button secondary">Ir a Tickets</a>
-{% endhint %}
+
 
 !!! info
     Cualquier eliminación o adición de un Ticket se registra en el historial.

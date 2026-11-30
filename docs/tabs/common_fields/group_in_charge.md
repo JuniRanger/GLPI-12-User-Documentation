@@ -41,13 +41,13 @@ Para eliminar un grupo, utilice la acción masiva con ![delete location](https:/
 
 **
 
-O bien, ingrese al grupo que desee y haga clic en ![delete location](https://content.gitbook.com/content/uys4bnfAs7Oe2yWUUh3p/blobs/SG1RLTiC9gAPUvni0Cqq/delete-individual-group.png)Eliminar permanentemente{% hint style="info" %}
+O bien, ingrese al grupo que desee y haga clic en ![delete location](https://content.gitbook.com/content/uys4bnfAs7Oe2yWUUh3p/blobs/SG1RLTiC9gAPUvni0Cqq/delete-individual-group.png)Eliminar permanentemente
 
 **
 
 **
 Para obtener más información, consulte [grupos](../../administration/groups.md)
-{% endhint %}
+
 
 
 ---

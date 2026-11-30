@@ -56,15 +56,15 @@ El *Historia* El indicador se utiliza para mostrar todas las modificaciones real
 
 * ID de modificación.
 * Fecha y hora de la modificación.
-{% hint style="info" %}Usuario que realizó la modificación. Si este campo no está completado, significa que la acción se realizó automáticamente (por ejemplo, actualización automática del inventario).
-*  Campo que fue modificado.
-* Descripción de la modificación que se realizó.
+!!! info
+    Usuario que realizó la modificación. Si este campo no está completado, significa que la acción se realizó automáticamente (por ejemplo, actualización automática del inventario).
+    *  Campo que fue modificado.
+    * Descripción de la modificación que se realizó.
 
-La descripción de la modificación representa la diferencia entre el valor antiguo y el nuevo (por ejemplo, en el campo de ubicación: Cambio de "Sede" a "Oficina Remota A"), o la explicación de la acción que se llevó a cabo (por ejemplo, "Desinstalación de software: "Gimp 2.0").
+    La descripción de la modificación representa la diferencia entre el valor antiguo y el nuevo (por ejemplo, en el campo de ubicación: Cambio de "Sede" a "Oficina Remota A"), o la explicación de la acción que se llevó a cabo (por ejemplo, "Desinstalación de software: "Gimp 2.0").
 
-*
-Para listas desplegables o objetos con una relación padre/hijo, la modificación del hijo se mostrará en el historial del elemento padre.
-{% endhint %}
+    *
+    Para listas desplegables o objetos con una relación padre/hijo, la modificación del hijo se mostrará en el historial del elemento padre.
 
 ***
 

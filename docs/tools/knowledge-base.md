@@ -1,14 +1,14 @@
-{% hint style="success" %}Base de conocimiento
+!!! tip
+    Base de conocimiento
 
-La base de conocimiento de GLPI tiene dos objetivos principales:
+    La base de conocimiento de GLPI tiene dos objetivos principales:
 
 
-#  Recopilar el conocimiento interno para los técnicos;
-* Proporcionar información en forma de una sección de preguntas frecuentes pública para que los usuarios puedan resolver problemas sencillos por sí mismos.
+    #  Recopilar el conocimiento interno para los técnicos;
+    * Proporcionar información en forma de una sección de preguntas frecuentes pública para que los usuarios puedan resolver problemas sencillos por sí mismos.
 
-*
-Solo los artículos de la sección de preguntas frecuentes pública son visibles para los usuarios de la interfaz simplificada. Los demás elementos solo son visibles para los técnicos a través de la interfaz estándar.
-{% endhint %}
+    *
+    Solo los artículos de la sección de preguntas frecuentes pública son visibles para los usuarios de la interfaz simplificada. Los demás elementos solo son visibles para los técnicos a través de la interfaz estándar.
 
 Cada artículo de la base de conocimiento debe tener uno o más destinatarios, ya sean entidades, grupos, perfiles o usuarios, para que sea legible.
 
@@ -20,7 +20,7 @@ También es posible adjuntar documentos a los artículos de la base de conocimie
 
     * La aplicación de la segmentación se aplica de la misma manera, independientemente de si el artículo se encuentra en las preguntas frecuentes o solo en la base de conocimiento.
     [Puede publicar un artículo para todos, dirigiendo la publicación a la entidad raíz. ](permisosfile:///#autorisations)*  Existen varias opciones.
-    {% endhint %}Un artículo puede hacerse visible durante un período definido especificando una fecha de inicio y una fecha de finalización.
+    Un artículo puede hacerse visible durante un período definido especificando una fecha de inicio y una fecha de finalización.
 !!! warning
 
     * 
@@ -71,87 +71,44 @@ o utilizando atajos:
 
 ### Agregar / Desvincular un documento
 
-{% stepper %}
-{% step %}
-
-#### Agregar
-
-Es posible agregar un documento desde su computadora o vincular un documento existente.
-
-`+ Add a document`Haz clic * ****
-`Upload a file`Seleccionar `Link a document`* ** para elegir uno de su ordenador o ****** para elegir uno de la biblioteca de documentos. Si sube un documento desde su computadora, puede agregar una descripción (opcional).
-
-<figure><img src="https://304570660-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fuys4bnfAs7Oe2yWUUh3p%2Fuploads%2Fgit-blob-f6b16c526bd32fccf1688f9951f6bcaa444ca4c1%2Fkb-add-doc.png?alt=media" alt=""><figcaption><p>Cargar un documento</p></figcaption></figure>
-
-<figure><img src="https://304570660-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fuys4bnfAs7Oe2yWUUh3p%2Fuploads%2Fgit-blob-d2346d4f2ffd430587119ae907d8bbbbf37f1bc0%2Fkb-link-doc.png?alt=media" alt=""><figcaption><p>Enlazar un documento existente</p></figcaption></figure>
-{% endstep %}
-
-{% step %}
-
-#### Desvincular
-
-`Unlink`Para desvincular un documento, haga clic en la "X" que aparece junto al documento, y luego haga clic en. * ****.
-
-<figure><img src="https://304570660-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fuys4bnfAs7Oe2yWUUh3p%2Fuploads%2Fgit-blob-00096b0416c81e6c5b130c2e0c6a6707067a4367%2Fkb-unlink-doc.png?alt=media" alt=""><figcaption></figcaption></figure>
-{% endstep %}
-{% endstepper %}
+1. **Agregar**
+   Es posible agregar un documento desde su computadora o vincular un documento existente.
+   `+ Add a document`Haz clic * ****
+   `Upload a file`Seleccionar `Link a document`* ** para elegir uno de su ordenador o ****** para elegir uno de la biblioteca de documentos. Si sube un documento desde su computadora, puede agregar una descripción (opcional).
+   <figure><img src="https://304570660-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fuys4bnfAs7Oe2yWUUh3p%2Fuploads%2Fgit-blob-f6b16c526bd32fccf1688f9951f6bcaa444ca4c1%2Fkb-add-doc.png?alt=media" alt=""><figcaption><p>Cargar un documento</p></figcaption></figure>
+   <figure><img src="https://304570660-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fuys4bnfAs7Oe2yWUUh3p%2Fuploads%2Fgit-blob-d2346d4f2ffd430587119ae907d8bbbbf37f1bc0%2Fkb-link-doc.png?alt=media" alt=""><figcaption><p>Enlazar un documento existente</p></figcaption></figure>
+2. **Desvincular**
+   `Unlink`Para desvincular un documento, haga clic en la "X" que aparece junto al documento, y luego haga clic en. * ****.
+   <figure><img src="https://304570660-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fuys4bnfAs7Oe2yWUUh3p%2Fuploads%2Fgit-blob-00096b0416c81e6c5b130c2e0c6a6707067a4367%2Fkb-unlink-doc.png?alt=media" alt=""><figcaption></figcaption></figure>
 
 ### Enlazar / Desenlazar un elemento
 
-{% stepper %}
-{% step %}
-
-#### Enlace
-
-Es posible vincular un elemento de GLPI (aplicación, ordenador, incidencia, etc.).
-
-`Link to another`Haz clic * **** elemento
-{% hint style="info" %}Seleccione el elemento deseado de la lista desplegable.
-
-{% endhint %}
-Puede vincular varios elementos de diferentes tipos.
-* 
-
-<figure><img src="https://304570660-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fuys4bnfAs7Oe2yWUUh3p%2Fuploads%2Fgit-blob-f952f97732088521100117ad10a93f4880ff55c7%2Fkb-link-element.png?alt=media" alt=""><figcaption><p>Enlazar un elemento</p></figcaption></figure>
-{% endstep %}
-
-{% step %}
-
-#### Desvincular
-
-`Unlink`Para desvincular un elemento, haga clic en la "X" que aparece junto al elemento en cuestión, y luego haga clic en. * ****.
-
-<figure><img src="https://304570660-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fuys4bnfAs7Oe2yWUUh3p%2Fuploads%2Fgit-blob-83c3a61db94353ece566749ff08e8121b2e037cb%2Fkb-unlink-element.png?alt=media" alt=""><figcaption><p>desvincular un elemento</p></figcaption></figure>
-{% endstep %}
-{% endstepper %}
+1. **Enlace**
+   Es posible vincular un elemento de GLPI (aplicación, ordenador, incidencia, etc.).
+   `Link to another`Haz clic * **** elemento
+   !!! info
+       Seleccione el elemento deseado de la lista desplegable.
+   Puede vincular varios elementos de diferentes tipos.
+   * 
+   <figure><img src="https://304570660-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fuys4bnfAs7Oe2yWUUh3p%2Fuploads%2Fgit-blob-f952f97732088521100117ad10a93f4880ff55c7%2Fkb-link-element.png?alt=media" alt=""><figcaption><p>Enlazar un elemento</p></figcaption></figure>
+2. **Desvincular**
+   `Unlink`Para desvincular un elemento, haga clic en la "X" que aparece junto al elemento en cuestión, y luego haga clic en. * ****.
+   <figure><img src="https://304570660-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fuys4bnfAs7Oe2yWUUh3p%2Fuploads%2Fgit-blob-83c3a61db94353ece566749ff08e8121b2e037cb%2Fkb-unlink-element.png?alt=media" alt=""><figcaption><p>desvincular un elemento</p></figcaption></figure>
 
 ### Agregar / Eliminar una traducción
 
-{% stepper %}
-{% step %}
-
-#### Agregar
-
-* Para traducir un artículo, haga clic en "Traducción" que se encuentra debajo del título del artículo.
-* Seleccione el idioma deseado.
-* Traduce el título.
-* Proceda con la traducción del documento.
-`Save`Haz clic * ****.
-
-<figure><img src="https://304570660-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fuys4bnfAs7Oe2yWUUh3p%2Fuploads%2Fgit-blob-e887a9abe51bb07937191820c3aba27703006d7a%2Fkb-add-translation.png?alt=media" alt=""><figcaption><p>Añadir una traducción para un artículo</p></figcaption></figure>
-{% endstep %}
-
-{% step %}
-
-#### Eliminar
-
-* Para eliminar una traducción, haga clic en "Traducciones".
-* Seleccione el idioma deseado.
-* Haz clic en el icono de la papelera.
-
-<figure><img src="https://304570660-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fuys4bnfAs7Oe2yWUUh3p%2Fuploads%2Fgit-blob-f0d9c464d0462b38266fe73f13611d9094aa23ba%2Fkb-delete-translation.png?alt=media" alt=""><figcaption><p>Eliminar una traducción para un artículo</p></figcaption></figure>
-{% endstep %}
-{% endstepper %}
+1. **Agregar**
+   * Para traducir un artículo, haga clic en "Traducción" que se encuentra debajo del título del artículo.
+   * Seleccione el idioma deseado.
+   * Traduce el título.
+   * Proceda con la traducción del documento.
+   `Save`Haz clic * ****.
+   <figure><img src="https://304570660-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fuys4bnfAs7Oe2yWUUh3p%2Fuploads%2Fgit-blob-e887a9abe51bb07937191820c3aba27703006d7a%2Fkb-add-translation.png?alt=media" alt=""><figcaption><p>Añadir una traducción para un artículo</p></figcaption></figure>
+2. **Eliminar**
+   * Para eliminar una traducción, haga clic en "Traducciones".
+   * Seleccione el idioma deseado.
+   * Haz clic en el icono de la papelera.
+   <figure><img src="https://304570660-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fuys4bnfAs7Oe2yWUUh3p%2Fuploads%2Fgit-blob-f0d9c464d0462b38266fe73f13611d9094aa23ba%2Fkb-delete-translation.png?alt=media" alt=""><figcaption><p>Eliminar una traducción para un artículo</p></figcaption></figure>
 
 ***
 

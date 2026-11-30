@@ -16,7 +16,7 @@ La primera tabla enumera los cartuchos que son nuevos o están en uso. La segund
     Puede agregar uno o más cartuchos.
 
 !!! info
-    El estado predeterminado de la cartucho es {% endhint %}nuevo**
+    El estado predeterminado de la cartucho es nuevo**
     **
 
     ***

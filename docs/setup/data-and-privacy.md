@@ -28,7 +28,7 @@ Configure cómo mantener los registros históricos de inicio de sesión y sesion
 
 **Log purge**
 
-{% hint style="success" icon="lightbulb-on" %}
+
 El purgado de logs se realiza mediante la acción automática **.
 
 **Importancia del mantenimiento de los registros**

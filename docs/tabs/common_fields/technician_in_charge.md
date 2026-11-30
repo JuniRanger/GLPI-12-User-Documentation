@@ -1,10 +1,9 @@
-{% hint style="info" %}Técnico responsable
+!!! info
+    Técnico responsable
 
-Un técnico responsable puede modificar la información del ordenador y sus elementos (estado, tipo de ordenador, etc.).
+    Un técnico responsable puede modificar la información del ordenador y sus elementos (estado, tipo de ordenador, etc.).
 
-Para usuarios creados a partir de AD/LDAP(S) o SCIM, consulte sus procedimientos internos.
-
-{% endhint %}
+    Para usuarios creados a partir de AD/LDAP(S) o SCIM, consulte sus procedimientos internos.
 Un técnico es una persona con un perfil de técnico o superior.
 
 # 

@@ -250,9 +250,8 @@ Este paso debe repetirse hasta el último aprobador para completar todo el proce
 
 <figure><img src="https://304570660-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2Fuys4bnfAs7Oe2yWUUh3p%2Fuploads%2FCWf0lj2cc5MXkh61qOsX%2Fapproval-multi-level-set.png?alt=media&amp;token=94339869-2ac3-4061-b2c3-f6fad77181f6" alt=""><figcaption><p>Conjunto de reglas de validación</p></figcaption></figure>
 
-{% hint style="success" icon="bullhorn" %}
-**Las reglas deben ejecutarse en orden inverso** (consulte la captura de pantalla anterior: el nivel de validación más alto en la parte superior, luego el primer nivel de validación en la parte inferior). Esto garantiza que se compruebe cada regla para enviar la solicitud de validación al destinatario correcto y evita enviarla simultáneamente a todos los destinatarios.
-{% endhint %}
+!!! tip
+    **Las reglas deben ejecutarse en orden inverso** (consulte la captura de pantalla anterior: el nivel de validación más alto en la parte superior, luego el primer nivel de validación en la parte inferior). Esto garantiza que se compruebe cada regla para enviar la solicitud de validación al destinatario correcto y evita enviarla simultáneamente a todos los destinatarios.
 
 #### Regla de rechazo
 

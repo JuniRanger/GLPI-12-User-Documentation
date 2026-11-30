@@ -15,9 +15,8 @@ Al migrar su instancia de GLPI 10 a GLPI 12, el complemento **objetos genéricos
 php bin/console migration:genericobject_plugin_to_core
 ```
 
-{% hint style="success" icon="lightbulb-on" %}
-Para migraciones de GLPI 11 a GLPI 12, puede realizar una migración estándar.
-{% endhint %}
+!!! tip
+    Para migraciones de GLPI 11 a GLPI 12, puede realizar una migración estándar.
 
 ***
 

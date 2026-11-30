@@ -1,11 +1,11 @@
-{% hint style="info" %}Estado
+!!! info
+    Estado
 
-El estado proporciona información sobre el estado de la máquina. Por defecto, no hay ningún estado. Puede crear tantos estados como desee, que pueden utilizarse en las reglas. También puede añadir estados en 
-# Configuración > Menús desplegables > Comunes > Estados de los elementos**
+    El estado proporciona información sobre el estado de la máquina. Por defecto, no hay ningún estado. Puede crear tantos estados como desee, que pueden utilizarse en las reglas. También puede añadir estados en 
+    # Configuración > Menús desplegables > Comunes > Estados de los elementos**
 
-**
-algunos complementos pueden añadir estados como [Desinstalar](https://glpi-plugins.readthedocs.io/en/latest/uninstall/index.html)
-{% endhint %}
+    **
+    algunos complementos pueden añadir estados como [Desinstalar](https://glpi-plugins.readthedocs.io/en/latest/uninstall/index.html)
 
 ![user](https://content.gitbook.com/content/uys4bnfAs7Oe2yWUUh3p/blobs/yZnQ7E6L27Jr2pH0FZjb/status.png)
 

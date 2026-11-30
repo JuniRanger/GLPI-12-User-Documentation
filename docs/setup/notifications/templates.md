@@ -17,11 +17,11 @@ Primera pestaña.
 * **Nombre**: Nombre del modelo
 * **Tipo**: Tipo de objeto de GLPI al que se aplica la plantilla
 * **Comentarios**: (opcional) Información adicional
-{% hint style="info" %}* CSS**: (opcional) Hoja de estilo utilizada para el modelo en HTML
+!!! info
+    * CSS**: (opcional) Hoja de estilo utilizada para el modelo en HTML
 
-**
-Los plantillas son globales; no están definidas a nivel de entidad, como las notificaciones.
-{% endhint %}
+    **
+    Los plantillas son globales; no están definidas a nivel de entidad, como las notificaciones.
 
 ### Traducción del modelo
 
@@ -30,11 +30,11 @@ Pestaña que enumera las diferentes notificaciones definidas por idioma y permit
 * **Idioma**: Indica el idioma al que se refiere esta traducción. Si no se selecciona ningún idioma en la lista desplegable, esta traducción será la predeterminada para esta plantilla.
 * **Asunto**Asunto del correo electrónico.
 * **Cuerpo del texto de correo electrónico**Texto plano sin formato, utilizado en casos en los que no se permite el uso de HTML. Si el campo está vacío, se genera a partir del texto del cuerpo HTML.
-{% hint style="info" %}* Cuerpo del correo electrónico en formato HTML**: Texto con diseño HTML.
+!!! info
+    * Cuerpo del correo electrónico en formato HTML**: Texto con diseño HTML.
 
-**
-Una traducción predeterminada es aplicable a todos los idiomas de GLPI que no tienen su propia traducción.
-{% endhint %}
+    **
+    Una traducción predeterminada es aplicable a todos los idiomas de GLPI que no tienen su propia traducción.
 
 ### Etiquetas
 

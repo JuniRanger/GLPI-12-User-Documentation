@@ -43,7 +43,7 @@ Es posible modificar las características de un componente solo para la entidad 
 
   *   **Lista de características**: `Element - Component name link tab\` - lista de características de este componente
   *   **Tablero de gestión**: <img src="https://content.gitbook.com/content/uys4bnfAs7Oe2yWUUh3p/blobs/ztRlMD50Md4OrHpMUL0o/component_update.png" alt="Processor component updating" data-size="original"> - para gestionar información financiera y administrativa
-  *   **Tablero de documentos**: {% endhint %} - para gestionar documentos relacionados con el componente
+  *   **Tablero de documentos**:  - para gestionar documentos relacionados con el componente
   *   **Tablero de bloques**: * - para gestionar la seguridad del componente
   *   **Tablero de historial**: ** - para visualizar el historial de cambios realizados en el componente
   *   **Tablero de contratos**: ** - para gestionar los contratos relacionados con el componente
