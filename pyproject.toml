@@ -1,0 +1,14 @@
+[project]
+name = "glpi12-documentacion-es"
+version = "0.1.0"
+description = "Descarga y traducción al español de la documentación de usuario de GLPI 12"
+requires-python = ">=3.11"
+dependencies = [
+  "httpx>=0.27,<1",
+  "openai>=1.30,<3",
+  "python-dotenv>=1,<2",
+  "mkdocs-material>=9.5,<10",
+]
+
+[tool.uv]
+package = false
